@@ -6,3 +6,6 @@
 _autosave-*
 *-backups/
 fp-info-cache
+
+# Local reference clones for research (not part of this project)
+tmp/
