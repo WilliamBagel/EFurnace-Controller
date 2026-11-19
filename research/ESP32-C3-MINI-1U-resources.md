@@ -23,6 +23,42 @@ Sources: [datasheet v2.2 (HTML)](https://documentation.espressif.com/esp32-c3-mi
 [PDF](https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf),
 [Espressif KiCad libraries](https://github.com/espressif/kicad-libraries).
 
+## Official boards and reference designs (public)
+
+- **ESP32-C3-MINI-1U Reference Design v1.1** — listed on Espressif's
+  [technical documents page](https://www.espressif.com/en/support/download/documents/modules)
+  (row "ESP32-C3-MINI-1U Reference Design", 2021-04-16) as schematics, PCB layout,
+  gerber and BOM. Direct download:
+  [ESP32-C3-MINI-1U_Reference_Design.zip](https://www.espressif.com/sites/default/files/documentation/ESP32-C3-MINI-1U_Reference_Design.zip)
+  — the old URL now redirects to Espressif's JS documentation portal, so click it from
+  a browser (plain `curl` gets the portal HTML, not the ZIP). Extracted locally in
+  `tmp/official/`. Contents: `01_Schematic/SCH_ESP32-C3-MINI-1U_V1.1_20210414.pdf`
+  and `.DSN` (OrCAD Capture), `02_PCB/*.pcb` / `.asc` (PADS) / PDF, a full gerber set,
+  and `05_BOM/BOM(V0.2)_ESP32-C3-MINI-1U.xls`. The schematic PDF explicitly shows
+  `ESP32-C3-MINI-1U` and an `IPEX` antenna. **This is the most authoritative -U design
+  available**; it is not a KiCad project, but the schematic and land pattern are the
+  manufacturer's own.
+- **ESP32-C3-DevKitM-1 / -1U** — Espressif's entry-level dev board is sold as
+  `ESP32-C3-DEVKITM-1U` with the U.FL antenna module; see the
+  [user guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/index.html),
+  which states the board is based on `ESP32-C3-MINI-1` or `ESP32-C3-MINI-1U`.
+  Public documents: [schematic PDF](https://dl.espressif.com/dl/schematics/SCH_ESP32-C3-DEVKITM-1_V1_20200915A.pdf),
+  [PCB layout PDF](https://dl.espressif.com/dl/schematics/PCB_ESP32-C3-DEVKITM-1_V1_20200915AA.pdf).
+  Caveat verified by extracting the PDF text: the downloadable schematic is labelled
+  `ESP32-C3-MINI-1` (PCB-antenna), not -U; Espressif has no separately published -U
+  devkit schematic that I could find.
+- **Arduino Portenta C33** — a real production board built on `ESP32-C3-MINI-1U`
+  ([board page](https://docs.arduino.cc/hardware/portenta-c33/),
+  [schematic PDF](https://docs.arduino.cc/resources/schematics/ABX00074-schematics.pdf),
+  [docs source](https://github.com/arduino/docs-content/blob/main/content/hardware/pro/boards/portenta-c33/tutorials/user-manual/content.md)).
+  PDF text confirms `ESP32-C3-MINI-1U` as U3 with EN, USB D± and UART signals. Note it
+  uses the C3 as a Wi-Fi/BLE co-processor to a Renesas RA4M1, not as the main MCU —
+  still useful for seeing how a commercial board hooks up the -U module.
+- The older **ESP32-C3-MINI-1 (non-U) reference design** is also public as a direct ZIP:
+  [esp32-c3-mini-1_reference_design.zip](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c3/_downloads/644c53c1098d6fe9bd456f5016278b77/esp32-c3-mini-1_reference_design.zip)
+  (same file types: OrCAD DSN, PADS PCB/ASC, gerbers, BOM). Saved locally for
+  comparison; do not confuse it with the -U package above.
+
 ## Best example projects — actual `-U` variant in a KiCad schematic
 
 1. **koggertech/Kogger_UART_WiFi_Bridge** — [repo](https://github.com/koggertech/Kogger_UART_WiFi_Bridge),
