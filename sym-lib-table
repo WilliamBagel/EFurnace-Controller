@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "custom-components") (type "KiCad") (uri "${KIPRJMOD}/components/custom_components.kicad_sym") (options "") (descr ""))
+)

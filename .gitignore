@@ -1,0 +1,8 @@
+# KiCad local history (has its own .git)
+.history/
+
+# KiCad autosave / lock / cache files
+*.lck
+_autosave-*
+*-backups/
+fp-info-cache
