@@ -39,7 +39,7 @@
 			)
 			(justify left)
 		)
-		(uuid "80a78aeb-333b-4faf-9dca-8293e3dd9f92")
+		(uuid "9c2fcb15-d64c-4b3f-8979-b800ba15b2a4")
 	)
 	(text "USB-C + 3V3 LDO (flash / OTA)"
 		(exclude_from_sim no)
@@ -50,7 +50,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8795c5cc-fa0c-4ea3-a2b9-37dd9c3d91bc")
+		(uuid "e4ef3f80-2cc2-4d64-a34c-0fd22d668f3a")
 	)
 	(text "ESP32-C3-MINI-1U (1U = ext. antenna)"
 		(exclude_from_sim no)
@@ -61,7 +61,7 @@
 			)
 			(justify left)
 		)
-		(uuid "72e64d71-b7ad-437d-aea5-0dc2083ccc86")
+		(uuid "0334591b-e7a5-448d-988e-7f94733c5226")
 	)
 	(text "THERMOCOUPLE  MAX31855KASA+"
 		(exclude_from_sim no)
@@ -72,7 +72,7 @@
 			)
 			(justify left)
 		)
-		(uuid "09c3187f-9b0d-4e40-97eb-c675f38880ad")
+		(uuid "92f1a8be-0cc2-421e-bff5-1e1391caab0f")
 	)
 	(text "HEATER CONTROL (series-AND low-side)"
 		(exclude_from_sim no)
@@ -83,7 +83,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c3029046-ae22-452f-b598-c3848539e03d")
+		(uuid "2e650966-a1df-473b-93f1-b7c012045702")
 	)
 	(text "BREAKOUT + STATUS LEDs"
 		(exclude_from_sim no)
@@ -94,7 +94,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c4b27d0c-01cd-44bd-b91a-f4097af6df31")
+		(uuid "047c68d1-02e6-4736-b764-bfb81ff08fb2")
 	)
 
 	(label "VIN"
@@ -105,7 +105,7 @@
 			)
 			(justify left)
 		)
-		(uuid "77e46505-dc88-4a81-b22a-bfb4773cae90")
+		(uuid "b9bc8cb6-22e9-48c5-975a-6de5b4f4e0bd")
 	)
 	(label "GND"
 		(at 35.62 47.54 0)
@@ -115,7 +115,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8da616bb-8c03-4ba9-8860-688c326a9ab4")
+		(uuid "3c38a7cb-604e-483f-808f-d18fff8df668")
 	)
 	(label "VIN"
 		(at 22.92 84.0 0)
@@ -125,7 +125,7 @@
 			)
 			(justify right)
 		)
-		(uuid "7460f8eb-00a6-4448-a9d9-3f6b20c62164")
+		(uuid "116ad3c2-5827-4c96-a07f-7f820b0f7f2b")
 	)
 	(label "GND"
 		(at 22.92 86.54 0)
@@ -135,7 +135,7 @@
 			)
 			(justify right)
 		)
-		(uuid "58a69447-7636-48d9-b4d7-292e1d4bd648")
+		(uuid "a99ed26b-cd1e-4983-94f9-bc0631d1df1d")
 	)
 	(label "VIN"
 		(at 72.3 42.46 0)
@@ -145,7 +145,7 @@
 			)
 			(justify right)
 		)
-		(uuid "05641e38-d7c5-4d97-ad9e-4a96823458f4")
+		(uuid "9da76a7e-c86a-4f55-ba34-479e59aecd7a")
 	)
 	(label "SW"
 		(at 97.7 47.54 0)
@@ -155,7 +155,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dcdd351f-0f6a-419f-a691-4e72908d7367")
+		(uuid "dbfe9040-5c11-4ec2-a179-fcbb1d456a48")
 	)
 	(label "GND"
 		(at 85.0 52.62 90)
@@ -165,7 +165,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f3d38687-9f03-4d1d-a731-db37bf9da5e0")
+		(uuid "8426eb59-eb67-41f7-bd33-afd0c1f47a7e")
 	)
 	(label "+3.3V"
 		(at 97.7 42.46 0)
@@ -175,7 +175,7 @@
 			)
 			(justify left)
 		)
-		(uuid "71f0d845-0d07-4771-a9f1-8249244543c1")
+		(uuid "98bdba31-eaa4-469a-b5b9-28cd0cc7b66e")
 	)
 	(label "GND"
 		(at 72.3 47.54 0)
@@ -185,7 +185,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c7f78e38-7746-4db3-bfef-7503b644f1a6")
+		(uuid "6487d8e2-ec42-4a19-96a2-f7d46ea7a727")
 	)
 	(label "SW"
 		(at 115.0 41.19 90)
@@ -195,7 +195,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b8a24267-9a73-4f39-81cb-1a8013c4d2e4")
+		(uuid "6c222595-7ec0-4d2e-8790-82c7f4ea0add")
 	)
 	(label "+3.3V"
 		(at 115.0 48.81 90)
@@ -205,7 +205,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ecea6300-1e49-4610-bda3-8dae132357f4")
+		(uuid "94c6c8dd-e427-403d-adb5-4f62c2614aeb")
 	)
 	(label "SW"
 		(at 111.19 64.0 0)
@@ -215,7 +215,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d21de0c0-490b-4af4-ae53-02c15b02fcf8")
+		(uuid "a1b390c3-e815-4ead-ae3c-2022f46ac4ad")
 	)
 	(label "GND"
 		(at 118.81 64.0 0)
@@ -225,7 +225,7 @@
 			)
 			(justify left)
 		)
-		(uuid "22a5d641-a2c5-4a1b-9f97-e613e55336fd")
+		(uuid "9a10ba87-1bdb-46cd-8261-580355ccaa0a")
 	)
 	(label "VIN"
 		(at 52.0 58.19 90)
@@ -235,7 +235,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b4f0611a-c33f-4315-bb75-acf745241a32")
+		(uuid "176bf267-d723-471d-91ac-a9f23885e2cd")
 	)
 	(label "GND"
 		(at 52.0 65.81 90)
@@ -245,7 +245,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d30e5790-9a67-4c85-973b-ba95e809f98d")
+		(uuid "1ae1a01c-b85a-4572-8b99-5b667f20ebf8")
 	)
 	(label "+3.3V"
 		(at 145.0 56.19 90)
@@ -255,7 +255,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6848d7f5-cbc4-401e-a18a-d293d67a2343")
+		(uuid "3464e27a-01be-4628-8293-1d6361bf22c9")
 	)
 	(label "GND"
 		(at 145.0 63.81 90)
@@ -265,7 +265,7 @@
 			)
 			(justify right)
 		)
-		(uuid "556fe915-30c1-41a1-8a17-fce33c96412a")
+		(uuid "c6b0fae9-c56e-4689-9e96-e749cd0b27f6")
 	)
 	(label "+3.3V"
 		(at 145.0 40.19 90)
@@ -275,7 +275,7 @@
 			)
 			(justify left)
 		)
-		(uuid "29835b5f-6bfb-42bb-8544-fb45a293db2b")
+		(uuid "2272d643-6032-44ef-9b5b-fdff9f70e807")
 	)
 	(label "GND"
 		(at 145.0 47.81 90)
@@ -285,7 +285,7 @@
 			)
 			(justify right)
 		)
-		(uuid "87fc9b1d-1666-4b6b-8f6d-567dc6950247")
+		(uuid "b235ee66-01fc-4d30-a6bb-8f80e3e83cea")
 	)
 	(label "GND"
 		(at 40.0 142.86 90)
@@ -295,7 +295,7 @@
 			)
 			(justify right)
 		)
-		(uuid "413aec1a-5642-4a03-a55c-b262766397c7")
+		(uuid "c49fcb75-edc6-4782-9c03-d9dddb8ed887")
 	)
 	(label "VBUS"
 		(at 55.24 104.76 0)
@@ -305,7 +305,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e858550f-4311-42f7-9c92-3e9e7364ece7")
+		(uuid "f7949e4e-c5d4-4751-8944-a869c370cf41")
 	)
 	(label "CC1"
 		(at 55.24 109.84 0)
@@ -315,7 +315,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6f2cc613-b9a8-4ce5-9b5c-cb6dfe2c6b1a")
+		(uuid "702be655-03dc-41a5-b429-6c829d56b743")
 	)
 	(label "USB_DP"
 		(at 55.24 122.54 0)
@@ -325,7 +325,7 @@
 			)
 			(justify left)
 		)
-		(uuid "fe052446-d064-4560-a2fb-29444bf3fa82")
+		(uuid "7336fb09-dc8e-453a-9342-b155e6876f75")
 	)
 	(label "USB_DM"
 		(at 55.24 117.46 0)
@@ -335,7 +335,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4da8cf41-1bcd-4ec7-82e1-1f858e2a586b")
+		(uuid "ef520400-9920-45b8-b6c7-032fe5746db2")
 	)
 	(label "CC2"
 		(at 55.24 112.38 0)
@@ -345,7 +345,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cad15a0e-6031-4a5f-acaf-7d8ba5cc04ef")
+		(uuid "ab786482-6fef-4e62-9354-dc71262ac3af")
 	)
 	(label "USB_DP"
 		(at 55.24 125.08 0)
@@ -355,7 +355,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6edc8f0c-c694-441b-a773-5fcfdb7c063f")
+		(uuid "a849af56-db49-44ab-b3af-03a9720cb539")
 	)
 	(label "USB_DM"
 		(at 55.24 120.0 0)
@@ -365,7 +365,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6ba22e6e-8467-4a9a-9dd3-f491b4eb2048")
+		(uuid "01412300-7978-44d2-baa9-d9ed9dc80f82")
 	)
 	(label "GND"
 		(at 32.38 142.86 90)
@@ -375,7 +375,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c1958ad3-cc55-4d4f-b7d7-0790edda4e4f")
+		(uuid "3d62999c-eb5c-4230-8d3f-7e0db071d202")
 	)
 	(label "CC1"
 		(at 82.0 98.19 90)
@@ -385,7 +385,7 @@
 			)
 			(justify left)
 		)
-		(uuid "18e003f7-96ac-49cc-9bcb-ab2e22627a89")
+		(uuid "6567693b-1a10-43b6-a7cf-3c6cdb28ed5e")
 	)
 	(label "GND"
 		(at 82.0 105.81 90)
@@ -395,7 +395,7 @@
 			)
 			(justify right)
 		)
-		(uuid "598c8dc4-f5a6-40ae-873f-2ec4f9af5a24")
+		(uuid "31e1b687-51b6-405d-a913-13968ab6cf61")
 	)
 	(label "CC2"
 		(at 92.0 98.19 90)
@@ -405,7 +405,7 @@
 			)
 			(justify left)
 		)
-		(uuid "49b11d5e-e2f0-4f74-adea-254181069e7f")
+		(uuid "f248db0b-d6a2-4811-9025-04b623fbb352")
 	)
 	(label "GND"
 		(at 92.0 105.81 90)
@@ -415,7 +415,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3fe288d0-a4d2-483c-97ce-e9838f915c92")
+		(uuid "7023824a-4f48-42ef-9485-c97b6f6f7963")
 	)
 	(label "VBUS"
 		(at 114.38 99.46 0)
@@ -425,7 +425,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a140e96e-9de7-43a1-8cc5-8c4b10944a4e")
+		(uuid "ffae242e-edd7-454e-b580-e22986b716f2")
 	)
 	(label "GND"
 		(at 122.0 109.62 90)
@@ -435,7 +435,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ca4a77e5-bcb9-426e-8d71-19f906f7483d")
+		(uuid "636a01b6-502a-4fcb-9b59-a0e51ed91a1a")
 	)
 	(label "VBUS"
 		(at 114.38 102.0 0)
@@ -445,7 +445,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c1c50212-c4c4-448a-a2f1-821a87446c44")
+		(uuid "5a4fb823-9378-4c9e-b52c-fa301b1465f2")
 	)
 	(label "LDO_OUT"
 		(at 129.62 99.46 0)
@@ -455,7 +455,7 @@
 			)
 			(justify left)
 		)
-		(uuid "81155117-5319-4399-9f70-f32e1cdef1cf")
+		(uuid "ab34fab8-ede2-4466-b574-dba33e69b4da")
 	)
 	(label "+3.3V"
 		(at 141.19 102.0 0)
@@ -465,7 +465,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4ba34298-47d1-451e-9f31-650eafe8250a")
+		(uuid "bd6dcf7c-18ad-45bf-b5ac-ec8c11285ea1")
 	)
 	(label "LDO_OUT"
 		(at 148.81 102.0 0)
@@ -475,7 +475,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b911041b-b98b-4b26-b71d-dbecfeabe7e5")
+		(uuid "59fdec57-376b-4ca8-a4e7-3ab9ff7a9aec")
 	)
 	(label "VBUS"
 		(at 120.0 120.19 90)
@@ -485,7 +485,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d6e327d5-96fb-4bec-81bc-0356a6930091")
+		(uuid "98b78f0f-bc37-43be-aa13-86e240bd26c7")
 	)
 	(label "GND"
 		(at 120.0 127.81 90)
@@ -495,7 +495,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5f9630af-7337-48af-ad93-e58f23d75c24")
+		(uuid "7cb6869b-2089-4e4f-93f9-a5d8407001e7")
 	)
 	(label "LDO_OUT"
 		(at 140.0 120.19 90)
@@ -505,7 +505,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7c67cea1-5693-4543-8264-b33dd712627d")
+		(uuid "5da41373-875f-4346-b42c-68dce1a13e6f")
 	)
 	(label "GND"
 		(at 140.0 127.81 90)
@@ -515,7 +515,7 @@
 			)
 			(justify right)
 		)
-		(uuid "56f83eef-b035-47f7-b6f4-be5746533733")
+		(uuid "31c3b8b6-a298-4b61-8f37-3506d6b97ac3")
 	)
 	(label "GND"
 		(at 175.0 75.0 0)
@@ -525,7 +525,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5264aa5d-f48c-4f10-aeb5-8a15712ae7d3")
+		(uuid "3caeb372-2c1a-4802-a3fe-35708dc26920")
 	)
 	(label "GND"
 		(at 175.0 77.5 90)
@@ -535,7 +535,7 @@
 			)
 			(justify right)
 		)
-		(uuid "afb0b770-c9b0-4789-8993-1a475756ba85")
+		(uuid "033164f8-e1b9-4969-a296-d0ed0be10729")
 	)
 	(label "+3.3V"
 		(at 175.0 70.0 0)
@@ -545,7 +545,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5b8a54a8-0e83-40fd-8b84-2cd14d7e266f")
+		(uuid "995e0142-e2ef-4fca-a29f-08c8a29fc02a")
 	)
 	(label "IO2"
 		(at 230.0 70.0 0)
@@ -555,7 +555,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6d4e8b37-0882-474d-9185-135a1583774e")
+		(uuid "cf2c968a-aec9-402d-9015-768628c7093e")
 	)
 	(label "HEAT_PWM"
 		(at 230.0 72.5 0)
@@ -565,7 +565,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e6c4d55c-2ab1-4065-999a-4aaaa923a82c")
+		(uuid "ac057dd8-9e81-4624-b84f-d4212f86196d")
 	)
 	(label "EN"
 		(at 175.0 112.5 90)
@@ -575,7 +575,7 @@
 			)
 			(justify right)
 		)
-		(uuid "86fc9bf9-3ee8-42d7-b8e5-44d774d1f0f1")
+		(uuid "304a0c79-e36f-4912-a3ac-c8a1be0ac7ad")
 	)
 	(label "GND"
 		(at 175.0 80.0 90)
@@ -585,7 +585,7 @@
 			)
 			(justify right)
 		)
-		(uuid "eef0ae49-adbb-4a8b-b306-bc36248d7de5")
+		(uuid "7e280699-b579-4947-9550-6f1b5b9f01fe")
 	)
 	(label "IO0"
 		(at 230.0 77.5 0)
@@ -595,7 +595,7 @@
 			)
 			(justify left)
 		)
-		(uuid "64465f10-c5f6-4fcd-8980-b3773fad9424")
+		(uuid "1bf73f21-a9d5-4ddf-aad7-d1907a6a00ba")
 	)
 	(label "IO1"
 		(at 230.0 80.0 0)
@@ -605,7 +605,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6ab0cad3-eed3-4d12-8ab4-093f95bf479b")
+		(uuid "a04e0a51-405e-41db-8888-5d4449ed082a")
 	)
 	(label "GND"
 		(at 175.0 82.5 90)
@@ -615,7 +615,7 @@
 			)
 			(justify right)
 		)
-		(uuid "be6b13c9-a84f-4278-9f9f-b735d52e8309")
+		(uuid "60fc968a-ef68-4397-adef-93c4fc9fe832")
 	)
 	(label "IO10"
 		(at 230.0 85.0 0)
@@ -625,7 +625,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1aa4d0d2-c305-4d90-903e-cc4b24c36058")
+		(uuid "538a1581-a985-4f68-89b8-2417f3f60beb")
 	)
 	(label "TC_SCK"
 		(at 230.0 90.0 0)
@@ -635,7 +635,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a7523efb-a079-43e8-aa90-b77ae2c48471")
+		(uuid "11fb8d84-5c94-4679-8b5b-8fd461bdd3c0")
 	)
 	(label "TC_SO"
 		(at 230.0 92.5 0)
@@ -645,7 +645,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1545737c-c741-4b14-bbb2-a07b696493ff")
+		(uuid "28c21631-c1e3-4b4f-9606-cda69e7477a2")
 	)
 	(label "TC_CS"
 		(at 230.0 95.0 0)
@@ -655,7 +655,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9ad8dbb1-d337-469e-b69e-f9c17713d2f9")
+		(uuid "19f4e276-e6bb-4d1d-b616-e6540cd3f49c")
 	)
 	(label "OPTICAL"
 		(at 230.0 97.5 0)
@@ -665,7 +665,7 @@
 			)
 			(justify left)
 		)
-		(uuid "163da249-fe8d-462d-874b-6066f44dd67f")
+		(uuid "0f5f92ab-84bd-419a-8dbe-2d9d7b0eca5f")
 	)
 	(label "IO8"
 		(at 230.0 100.0 0)
@@ -675,7 +675,7 @@
 			)
 			(justify left)
 		)
-		(uuid "30f6d844-a60e-414c-8bbf-bae372cfa043")
+		(uuid "6f830e24-342d-47c9-91f6-4218fbe51169")
 	)
 	(label "BOOT"
 		(at 230.0 102.5 0)
@@ -685,7 +685,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5eeb046e-9670-4460-8526-ebbb00485863")
+		(uuid "ff478c22-a1ae-496e-8ac6-4afa005f4806")
 	)
 	(label "USB_DM_MCU"
 		(at 230.0 107.5 0)
@@ -695,7 +695,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c4a2c061-35a2-47db-8c10-6f1f73e29b89")
+		(uuid "9eca2abe-3640-463d-844c-9198571570e4")
 	)
 	(label "USB_DP_MCU"
 		(at 230.0 110.0 0)
@@ -705,7 +705,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9b48ff75-db0c-4a2a-b43c-c01bd3114582")
+		(uuid "4cd3de7f-744c-48e4-86ce-59b046a587db")
 	)
 	(label "IO20"
 		(at 230.0 115.0 0)
@@ -715,7 +715,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9e679484-d112-4f29-81d8-15a9b00512f3")
+		(uuid "35b3fa2a-e7fc-43ae-8535-8ebb3c4dde27")
 	)
 	(label "IO21"
 		(at 230.0 117.5 0)
@@ -725,7 +725,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6f8a52fa-5105-4753-bbb1-584fd20f28cb")
+		(uuid "89a852cf-7f55-416b-8fa1-23edf6cda78a")
 	)
 	(label "GND"
 		(at 175.0 85.0 90)
@@ -735,7 +735,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b7f8d5d7-9ba5-4fcd-a004-c3c047c951d7")
+		(uuid "6b63b1e0-bcaa-454e-b633-8dc19ab11f5d")
 	)
 	(label "GND"
 		(at 175.0 90.0 90)
@@ -745,7 +745,7 @@
 			)
 			(justify right)
 		)
-		(uuid "52038ec0-dd6a-4f4d-8719-6b800a1eb340")
+		(uuid "4234d4b5-e44a-4b07-9f7c-2fabfec81dc2")
 	)
 	(label "GND"
 		(at 175.0 95.0 90)
@@ -755,7 +755,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4c734692-6d14-458b-800e-83808c6fc7b0")
+		(uuid "d6c8e760-49fb-45bd-a132-dd0feaf36228")
 	)
 	(label "GND"
 		(at 175.0 97.5 90)
@@ -765,7 +765,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f7fc25ce-f1e4-4908-b16f-3aea1bcb4c27")
+		(uuid "99571e54-828f-4205-9150-0cdf5dfb4807")
 	)
 	(label "GND"
 		(at 175.0 100.0 90)
@@ -775,7 +775,7 @@
 			)
 			(justify right)
 		)
-		(uuid "86f8e0b9-a31e-4097-9c63-b3ee77394faf")
+		(uuid "cd51a5c9-952e-4c07-9bc5-0a41b39049a4")
 	)
 	(label "GND"
 		(at 175.0 102.5 90)
@@ -785,7 +785,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3bd22087-e332-4012-b721-c0eecc6cbe13")
+		(uuid "f7b5a8ce-39d1-4c33-a7be-e6d26aef4d0d")
 	)
 	(label "+3.3V"
 		(at 148.0 84.19 90)
@@ -795,7 +795,7 @@
 			)
 			(justify left)
 		)
-		(uuid "88cc3a1f-2fae-4644-83e1-5158532788d1")
+		(uuid "bb80f128-32eb-407d-947d-118b820bfe1d")
 	)
 	(label "EN"
 		(at 148.0 91.81 90)
@@ -805,7 +805,7 @@
 			)
 			(justify right)
 		)
-		(uuid "474202e7-f1f3-409f-87c9-254abfb8ecbd")
+		(uuid "88dd7ea2-eda3-45a1-a389-b8d917db3015")
 	)
 	(label "EN"
 		(at 156.0 91.19 90)
@@ -815,7 +815,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6f01f5d2-992b-434f-bc78-8e020bcd5ca9")
+		(uuid "ce62aa4a-4b31-4451-82db-9681bfcdaba1")
 	)
 	(label "GND"
 		(at 156.0 98.81 90)
@@ -825,7 +825,7 @@
 			)
 			(justify right)
 		)
-		(uuid "90936fe3-605a-46c9-96c3-561429fa3f73")
+		(uuid "5c0c0b58-0131-4c28-af3b-3785a0e82d94")
 	)
 	(label "EN"
 		(at 142.92 106.0 0)
@@ -835,7 +835,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5701b74d-dbef-46f1-ba98-39f24a6d0bd5")
+		(uuid "d306a650-0081-4c92-a8f9-afc4580361d5")
 	)
 	(label "GND"
 		(at 153.08 106.0 0)
@@ -845,7 +845,7 @@
 			)
 			(justify left)
 		)
-		(uuid "336807c8-d6a1-48a9-bdaf-f73af73ccabc")
+		(uuid "70510a8f-70b8-4c79-a2ec-bf7b505904bb")
 	)
 	(label "+3.3V"
 		(at 148.0 118.19 90)
@@ -855,7 +855,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7ad1754b-6557-4a80-a478-22a239f8deb7")
+		(uuid "4945e1af-0be8-4c90-8e81-381475a9136c")
 	)
 	(label "BOOT"
 		(at 148.0 125.81 90)
@@ -865,7 +865,7 @@
 			)
 			(justify right)
 		)
-		(uuid "99c4ceec-286e-4738-b8f8-53d7642d3f3a")
+		(uuid "7e48acfa-f95e-4e3c-9a9b-98c697231722")
 	)
 	(label "BOOT"
 		(at 156.92 122.0 0)
@@ -875,7 +875,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5fab02f4-3675-46ad-86bc-cdcc2c1aa276")
+		(uuid "1d8af245-a538-4d8c-9d10-d0a9e5c228d5")
 	)
 	(label "GND"
 		(at 167.08 122.0 0)
@@ -885,7 +885,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0e9c01d5-5f4e-495c-8a73-9cb803828866")
+		(uuid "f4ddc09b-6790-4317-ad19-f28e4272c750")
 	)
 	(label "+3.3V"
 		(at 272.0 76.19 90)
@@ -895,7 +895,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e7138bbc-d040-4d14-9575-6a12035347ad")
+		(uuid "2baf4300-404b-4385-ace4-007a958e677f")
 	)
 	(label "IO8"
 		(at 272.0 83.81 90)
@@ -905,7 +905,7 @@
 			)
 			(justify right)
 		)
-		(uuid "072c01b7-9d63-46f3-a5de-d28b6eb1e2aa")
+		(uuid "deef2820-b3fb-415b-a693-bfa292095d6c")
 	)
 	(label "+3.3V"
 		(at 272.0 88.19 90)
@@ -915,7 +915,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a55bd2b2-9bd8-434e-a6ca-773961d3aeb1")
+		(uuid "f61ccd7e-cb6c-464b-a925-5ff6a1e6838d")
 	)
 	(label "IO2"
 		(at 272.0 95.81 90)
@@ -925,7 +925,7 @@
 			)
 			(justify right)
 		)
-		(uuid "da3dc6a4-ff68-4df1-a8be-0a6ec7cb7728")
+		(uuid "902c5738-9018-4204-9dc3-7be59041e8b8")
 	)
 	(label "USB_DM_MCU"
 		(at 272.0 104.19 90)
@@ -935,7 +935,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b28347a8-f05b-4814-92f4-46b31cc9a9b1")
+		(uuid "c16dc398-2175-430d-9256-81447a93b8ef")
 	)
 	(label "USB_DM"
 		(at 272.0 111.81 90)
@@ -945,7 +945,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a68c91fb-5138-4bc3-bd95-6de366dbc8c4")
+		(uuid "15daabe7-168f-4341-81e1-a20ddce6fa4c")
 	)
 	(label "USB_DP_MCU"
 		(at 272.0 116.19 90)
@@ -955,7 +955,7 @@
 			)
 			(justify left)
 		)
-		(uuid "073c4ec4-a3db-4919-a2a5-b2799701660e")
+		(uuid "31136cfa-d71d-4233-80ab-385037657ef3")
 	)
 	(label "USB_DP"
 		(at 272.0 123.81 90)
@@ -965,7 +965,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ac778e3d-10dd-4696-bbda-afa06e3ad495")
+		(uuid "72668773-e201-4931-b3f2-0bfee7d39f04")
 	)
 	(label "+3.3V"
 		(at 148.0 138.19 90)
@@ -975,7 +975,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4db2f219-2ea5-4866-9735-d41ffef831be")
+		(uuid "7a6ae8d6-7c56-4af3-833a-e052c7299126")
 	)
 	(label "GND"
 		(at 148.0 145.81 90)
@@ -985,7 +985,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1ec08bf3-aa49-4b99-a058-8e77b6ef43e3")
+		(uuid "291af6c5-42a6-4e7f-8a7c-b174ede43fce")
 	)
 	(label "+3.3V"
 		(at 156.0 138.19 90)
@@ -995,7 +995,7 @@
 			)
 			(justify left)
 		)
-		(uuid "78c266d1-dc2f-4cd3-bc63-6ea1f93c2cfd")
+		(uuid "fba62820-051e-4c02-a83e-3d54e47fcbba")
 	)
 	(label "GND"
 		(at 156.0 145.81 90)
@@ -1005,7 +1005,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f361db80-a231-4116-9e66-ea10a2091781")
+		(uuid "0e060af1-5b23-4a4e-a796-df2ec3517bfb")
 	)
 	(label "GND"
 		(at 100.0 207.62 90)
@@ -1015,7 +1015,7 @@
 			)
 			(justify right)
 		)
-		(uuid "78c0cb52-1eeb-4236-a00f-6edfb54c4a7d")
+		(uuid "2cb29071-18a9-4d95-aea1-30d0eee3b196")
 	)
 	(label "TC_TN"
 		(at 89.84 202.54 0)
@@ -1025,7 +1025,7 @@
 			)
 			(justify right)
 		)
-		(uuid "42ac842b-6ced-402f-bc3f-ddb0e20a1486")
+		(uuid "bf756d31-dc85-49bf-948e-57ca3cb703ac")
 	)
 	(label "TC_TP"
 		(at 89.84 197.46 0)
@@ -1035,7 +1035,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c48339ee-aec9-455f-b75c-673f8f255519")
+		(uuid "179ab858-2aff-4f15-9c40-d64f2ca47052")
 	)
 	(label "+3.3V"
 		(at 100.0 189.84 90)
@@ -1045,7 +1045,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a43eb3f3-0092-4d3e-8a39-099df48d856c")
+		(uuid "2f13991f-ca87-47e5-a01f-bfd50961c360")
 	)
 	(label "TC_SCK"
 		(at 110.16 194.92 0)
@@ -1055,7 +1055,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ddd308a4-b244-4a39-b715-e673064a9681")
+		(uuid "ce3aac41-a52a-4397-994b-1c578fd8afeb")
 	)
 	(label "TC_CS"
 		(at 110.16 202.54 0)
@@ -1065,7 +1065,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4ab84bab-873b-4180-8a0d-2b25e08ea408")
+		(uuid "5681182d-6e9d-4e17-81de-ad0cd475f736")
 	)
 	(label "TC_SO"
 		(at 110.16 197.46 0)
@@ -1075,7 +1075,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a4bbfea6-7066-443a-85c3-80b6388a9306")
+		(uuid "d52cb2f7-d82d-47eb-ad4c-069c48f38341")
 	)
 	(label "+3.3V"
 		(at 87.0 212.19 90)
@@ -1085,7 +1085,7 @@
 			)
 			(justify left)
 		)
-		(uuid "be02728c-2961-475c-912d-3e1cef7b319a")
+		(uuid "509d1b28-d1ad-40f8-8e09-6d99edc51482")
 	)
 	(label "GND"
 		(at 87.0 219.81 90)
@@ -1095,7 +1095,7 @@
 			)
 			(justify right)
 		)
-		(uuid "7cad41bb-f6a2-4595-923a-01625547443a")
+		(uuid "84e97ab7-d6d2-47e7-aa4b-70a03ade4533")
 	)
 	(label "TC_TP"
 		(at 68.0 178.19 90)
@@ -1105,7 +1105,7 @@
 			)
 			(justify left)
 		)
-		(uuid "806d3c2d-d254-435c-960d-96e8b613363a")
+		(uuid "8758bc05-bf25-485f-8539-714eacb6877d")
 	)
 	(label "TC_TP_F"
 		(at 68.0 185.81 90)
@@ -1115,7 +1115,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8bbbc9f1-7b0e-4521-a520-79b216e44a67")
+		(uuid "64006e0b-3c49-4b44-803b-cbf0eb4cfa16")
 	)
 	(label "TC_TN"
 		(at 68.0 192.19 90)
@@ -1125,7 +1125,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3093bf5f-508f-4b7a-9b44-01802f654f17")
+		(uuid "ac4e108c-c3ec-4ac8-bf40-88f9f5719ac3")
 	)
 	(label "TC_TN_F"
 		(at 68.0 199.81 90)
@@ -1135,7 +1135,7 @@
 			)
 			(justify right)
 		)
-		(uuid "08c220ba-5f17-4d8a-8315-9205de6d0d9a")
+		(uuid "78ef28ec-5508-44d2-866a-9053124ad3fd")
 	)
 	(label "TC_TP"
 		(at 57.0 208.19 90)
@@ -1145,7 +1145,7 @@
 			)
 			(justify left)
 		)
-		(uuid "af370dad-0439-4319-bd64-1eebaecc5e75")
+		(uuid "2fbeeac7-6639-4b43-89e4-9d47510c491d")
 	)
 	(label "TC_TN"
 		(at 57.0 215.81 90)
@@ -1155,7 +1155,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ea1db55d-2c5c-40d0-8950-3da176abab9b")
+		(uuid "b49be6d6-8976-4cac-b651-bc2b7fcc762d")
 	)
 	(label "TC_TP_F"
 		(at 42.92 190.0 0)
@@ -1165,7 +1165,7 @@
 			)
 			(justify right)
 		)
-		(uuid "39307a9a-1e1d-450c-af78-c36f33888141")
+		(uuid "a67a1902-385a-41e1-bec7-ad374ff32890")
 	)
 	(label "TC_TN_F"
 		(at 42.92 192.54 0)
@@ -1175,7 +1175,7 @@
 			)
 			(justify right)
 		)
-		(uuid "cb262488-ccb0-4c74-8d62-6861bf53143a")
+		(uuid "60d5d817-fc06-490f-aadc-0188160a938e")
 	)
 	(label "HEAT_GATE"
 		(at 184.92 220.0 0)
@@ -1185,7 +1185,7 @@
 			)
 			(justify right)
 		)
-		(uuid "70891848-90cc-4dff-8e2e-c934cd54817a")
+		(uuid "49a213c8-f166-4f7c-a6cd-5484ba7c0fda")
 	)
 	(label "SERIES_MID"
 		(at 192.54 225.08 90)
@@ -1195,7 +1195,7 @@
 			)
 			(justify right)
 		)
-		(uuid "beb9bbc2-3787-4832-8192-dfe08928dcd3")
+		(uuid "1bee95a2-b78d-40e6-9548-7d438363017b")
 	)
 	(label "SSR_MINUS"
 		(at 192.54 214.92 90)
@@ -1205,7 +1205,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d283dcda-5abc-475a-b012-f90f1d4dcd25")
+		(uuid "5ab94435-05ff-4dd4-abb1-0dd42c1e91a1")
 	)
 	(label "MANUAL_GATE"
 		(at 202.92 220.0 0)
@@ -1215,7 +1215,7 @@
 			)
 			(justify right)
 		)
-		(uuid "64079176-1d26-4ce6-a956-8da1542b435b")
+		(uuid "f2c5e1d2-ddcc-45a9-966b-06d0eb79faab")
 	)
 	(label "GND"
 		(at 210.54 225.08 90)
@@ -1225,7 +1225,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d0bb5e5f-fab4-4392-b634-2d04dcc2280c")
+		(uuid "c336ffc1-21a3-43b1-a719-03d21220e5eb")
 	)
 	(label "SERIES_MID"
 		(at 210.54 214.92 90)
@@ -1235,7 +1235,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9dec461a-0a3e-426d-a641-99e9b3a65bc7")
+		(uuid "559770bb-818e-4841-8737-5c3f66908b9c")
 	)
 	(label "HEAT_GATE"
 		(at 173.0 208.19 90)
@@ -1245,7 +1245,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0ce51848-f586-457f-9f25-700c4fccab9e")
+		(uuid "40a14ee2-110a-49ec-ae4b-a1fc2d20e7cf")
 	)
 	(label "GND"
 		(at 173.0 215.81 90)
@@ -1255,7 +1255,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5667dbf7-57c1-43a6-ab09-5f8570e1e414")
+		(uuid "a1f3ea95-fcd6-4375-8262-190c85738c1a")
 	)
 	(label "HEAT_PWM"
 		(at 173.0 194.19 90)
@@ -1265,7 +1265,7 @@
 			)
 			(justify left)
 		)
-		(uuid "36db9103-c79c-4180-81b0-15b197199df2")
+		(uuid "eaa4eeb7-24ac-44bf-b1e0-4fb5bce9aa13")
 	)
 	(label "HEAT_GATE"
 		(at 173.0 201.81 90)
@@ -1275,7 +1275,7 @@
 			)
 			(justify right)
 		)
-		(uuid "fc2302e9-cd83-4fe9-b403-8085f18feee2")
+		(uuid "80d74a7a-3ac1-43d8-90f4-9ff08bf97309")
 	)
 	(label "MANUAL_GATE"
 		(at 226.0 208.19 90)
@@ -1285,7 +1285,7 @@
 			)
 			(justify left)
 		)
-		(uuid "df62c894-b26c-4dde-9492-e190aadd4e47")
+		(uuid "9de953df-0200-41eb-911e-1f4414740f99")
 	)
 	(label "GND"
 		(at 226.0 215.81 90)
@@ -1295,7 +1295,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9077d755-17c1-49bc-abcd-a289e2e8678e")
+		(uuid "e988102a-2ab2-4437-9a94-e974864b85e9")
 	)
 	(label "MANUAL_SW_IN"
 		(at 226.0 194.19 90)
@@ -1305,7 +1305,7 @@
 			)
 			(justify left)
 		)
-		(uuid "afec9208-1d25-411d-8d0b-47006a525751")
+		(uuid "5df6c22b-f887-47fe-b00d-bc506efe7934")
 	)
 	(label "MANUAL_GATE"
 		(at 226.0 201.81 90)
@@ -1315,7 +1315,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f761dd3a-256b-4f55-b4bc-287e684f569a")
+		(uuid "36beaaad-2317-4ba8-b859-993d5db2abb0")
 	)
 	(label "VIN"
 		(at 166.92 250.0 0)
@@ -1325,7 +1325,7 @@
 			)
 			(justify right)
 		)
-		(uuid "dac665cb-bb91-497b-a71f-30819dc96523")
+		(uuid "e0f56949-67fa-4dee-9d1b-a7416de9c2f0")
 	)
 	(label "SSR_MINUS"
 		(at 166.92 252.54 0)
@@ -1335,7 +1335,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3f7cc953-80fc-4bd0-8c6a-6614f0e6cf9b")
+		(uuid "486e5f14-2fc0-4a4b-88a4-875a7c0361e4")
 	)
 	(label "+3.3V"
 		(at 222.92 250.0 0)
@@ -1345,7 +1345,7 @@
 			)
 			(justify right)
 		)
-		(uuid "31969c0d-ed46-4cbb-abca-7ee22eb41ac8")
+		(uuid "6915f4ed-80a6-4a27-a93e-473614a116ac")
 	)
 	(label "MANUAL_SW_IN"
 		(at 222.92 252.54 0)
@@ -1355,7 +1355,7 @@
 			)
 			(justify right)
 		)
-		(uuid "975ef1e2-c171-4403-b8c5-95b0031726de")
+		(uuid "df155629-fdc6-4df1-9164-f790b4aef4a5")
 	)
 	(label "+3.3V"
 		(at 294.92 179.92 0)
@@ -1365,7 +1365,7 @@
 			)
 			(justify right)
 		)
-		(uuid "07a8a1c0-8193-4380-92f9-6ad2b202e0b4")
+		(uuid "e137acf8-df53-4aed-9bde-97efca68a796")
 	)
 	(label "GND"
 		(at 294.92 182.46 0)
@@ -1375,7 +1375,7 @@
 			)
 			(justify right)
 		)
-		(uuid "e842e5d2-6f94-4e64-8a73-624fe3e6e35b")
+		(uuid "401f32a7-b1f5-4c8c-9870-d91301b9e131")
 	)
 	(label "IO10"
 		(at 294.92 185.0 0)
@@ -1385,7 +1385,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ff01ce9b-0c74-478c-9101-4ca4effc1b6d")
+		(uuid "d5e27d9e-cfdb-44cd-a924-d40fd8bbd43e")
 	)
 	(label "IO20"
 		(at 294.92 187.54 0)
@@ -1395,7 +1395,7 @@
 			)
 			(justify right)
 		)
-		(uuid "85861f81-f8ac-415f-a8e4-3caf018dfddf")
+		(uuid "90cd3d13-901a-49ef-bcb0-e8bfde9647cb")
 	)
 	(label "IO21"
 		(at 294.92 190.08 0)
@@ -1405,7 +1405,7 @@
 			)
 			(justify right)
 		)
-		(uuid "352ca06e-08ce-436c-ba37-3e706594b081")
+		(uuid "316cad62-23b4-4983-8434-2da0dd74d937")
 	)
 	(label "+3.3V"
 		(at 294.92 200.46 0)
@@ -1415,7 +1415,7 @@
 			)
 			(justify right)
 		)
-		(uuid "de14e651-ca7c-4da0-85c5-25d45912313b")
+		(uuid "5c0c7455-4030-4369-b3cf-7a3a1649f5a7")
 	)
 	(label "GND"
 		(at 294.92 203.0 0)
@@ -1425,7 +1425,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6e058a1c-c161-4199-9692-1f1076192949")
+		(uuid "1ee3e1b0-0608-40ee-8be4-9c09755dbf2e")
 	)
 	(label "IO2"
 		(at 294.92 205.54 0)
@@ -1435,7 +1435,7 @@
 			)
 			(justify right)
 		)
-		(uuid "388c7262-bd97-4fb3-ac91-a3f532ebcf6d")
+		(uuid "308d0937-4223-448a-946d-7909c6e5a10b")
 	)
 	(label "IO8"
 		(at 294.92 208.08 0)
@@ -1445,7 +1445,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b7f521f8-4c08-4e6c-bd37-bc872a16fe35")
+		(uuid "1bda84f5-dc76-4cd6-af4d-73f552268136")
 	)
 	(label "+3.3V"
 		(at 294.92 218.46 0)
@@ -1455,7 +1455,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b439572d-9d91-4d8e-8f44-b27d92b1604b")
+		(uuid "2cb34707-112b-40a2-8e98-871ddc1f95e4")
 	)
 	(label "OPTICAL"
 		(at 294.92 221.0 0)
@@ -1465,7 +1465,7 @@
 			)
 			(justify right)
 		)
-		(uuid "32fc0a0b-c655-4011-8f2d-cd5695081b68")
+		(uuid "27c50cb4-8c69-4834-aca7-634b358f69bc")
 	)
 	(label "GND"
 		(at 294.92 223.54 0)
@@ -1475,7 +1475,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6604fe53-e5a0-4b1f-8ff3-3006adea5318")
+		(uuid "80d8107f-03bd-40b9-ae02-42eb92ef64bb")
 	)
 	(label "GND"
 		(at 351.19 180.0 0)
@@ -1485,7 +1485,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f87c557b-c2a3-46e5-9771-2776282fb223")
+		(uuid "22bae4e8-0846-4f80-8fbe-4899c51387f3")
 	)
 	(label "LED_PWR"
 		(at 358.81 180.0 0)
@@ -1495,7 +1495,7 @@
 			)
 			(justify left)
 		)
-		(uuid "69d0125e-8913-4f36-912b-4ccadd6ad805")
+		(uuid "4018d230-c01e-476b-824e-d62e9657f180")
 	)
 	(label "+3.3V"
 		(at 355.0 168.19 90)
@@ -1505,7 +1505,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7f98f4f4-7dad-44a9-a1b4-5187c6715d25")
+		(uuid "145516a7-70d0-4eba-bebc-0cc131d88c3f")
 	)
 	(label "LED_PWR"
 		(at 355.0 175.81 90)
@@ -1515,7 +1515,7 @@
 			)
 			(justify right)
 		)
-		(uuid "84b14dfa-6f7d-48ed-9919-ab09ceca2ef9")
+		(uuid "13080acf-089f-4834-9423-a3c15e9514c3")
 	)
 	(label "GND"
 		(at 351.19 196.0 0)
@@ -1525,7 +1525,7 @@
 			)
 			(justify right)
 		)
-		(uuid "95fe1502-41e3-4643-9605-e26f1a48a18c")
+		(uuid "3d8becc4-63b4-4e2d-a5b0-84d265246574")
 	)
 	(label "LED_EN"
 		(at 358.81 196.0 0)
@@ -1535,7 +1535,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2316f667-8e9a-4f6f-87c0-32541eb36ac0")
+		(uuid "8e9bf9f4-5488-44c1-9f59-923846f4952e")
 	)
 	(label "IO0"
 		(at 355.0 184.19 90)
@@ -1545,7 +1545,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ab4a32a3-23c0-4ba1-ab2d-1819f00aab99")
+		(uuid "23543eb9-4905-4b97-a505-3b9b8260feba")
 	)
 	(label "LED_EN"
 		(at 355.0 191.81 90)
@@ -1555,7 +1555,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3633257b-d4b1-48d0-8289-24a74623b466")
+		(uuid "7f807713-fa19-4da4-9f44-75c7351de0f2")
 	)
 	(label "GND"
 		(at 351.19 212.0 0)
@@ -1565,7 +1565,7 @@
 			)
 			(justify right)
 		)
-		(uuid "57173e05-ab81-4eb4-8c40-e8b61c06491b")
+		(uuid "b2952aff-bbf4-49e7-ae0e-b6bcef0ffe24")
 	)
 	(label "LED_HEAT"
 		(at 358.81 212.0 0)
@@ -1575,7 +1575,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3edb4af8-07b5-49cc-a203-0ad40fec7e03")
+		(uuid "6279769e-870a-4fdd-82f6-616cd9b8e2ce")
 	)
 	(label "IO1"
 		(at 355.0 200.19 90)
@@ -1585,7 +1585,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3801bdc6-e2da-4a18-835e-7744209a8712")
+		(uuid "00496697-3fad-407c-a2df-15ff53fe3682")
 	)
 	(label "LED_HEAT"
 		(at 355.0 207.81 90)
@@ -1595,7 +1595,7 @@
 			)
 			(justify right)
 		)
-		(uuid "649b98d4-9505-4393-a630-e316c5f6e49d")
+		(uuid "2fb885d6-0b22-427a-9d81-dd6d36714f55")
 	)
 	(label "GND"
 		(at 150.0 160.54 90)
@@ -1605,7 +1605,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c90549cb-c7db-457e-909f-88a02c4efa76")
+		(uuid "d6bfbd49-e8c6-4842-8a24-e43b883531ad")
 	)
 	(label "GND"
 		(at 165.0 160.54 90)
@@ -1615,7 +1615,7 @@
 			)
 			(justify right)
 		)
-		(uuid "0f55b1db-33ea-49f9-abb7-b8b612018a48")
+		(uuid "69372b7c-d516-4cd4-a8ed-2b2bc356a701")
 	)
 	(label "+3.3V"
 		(at 180 25 90)
@@ -1625,7 +1625,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d6ca0419-d814-49f7-bec1-18b94ffea173")
+		(uuid "e34030cd-a1ee-475e-b725-4f83bcd7f70c")
 	)
 	(label "GND"
 		(at 195 25 90)
@@ -1635,7 +1635,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3149b670-f29d-4b89-8f12-194902b846a0")
+		(uuid "1c36ecd3-52cb-401e-90de-8851b36d0c3e")
 	)
 	(label "VIN"
 		(at 210 25 90)
@@ -1645,7 +1645,7 @@
 			)
 			(justify right)
 		)
-		(uuid "dd298bf0-8615-4757-b0b1-a2c53ad1b211")
+		(uuid "e5670c93-5777-4112-a477-19e7e3be27b1")
 	)
 	(label "VBUS"
 		(at 225 25 90)
@@ -1655,27 +1655,27 @@
 			)
 			(justify right)
 		)
-		(uuid "fd5fe25f-51bf-4f74-9619-497c74f4ca24")
+		(uuid "e27295f6-c217-4bef-abb0-512d2e8594e8")
 	)
 	(no_connect
 		(at 127.08 102.0)
-		(uuid "ec02ee9b-681a-4bb7-bca7-2c5bf780653b")
+		(uuid "61cdb28a-cb8a-45cd-b4e6-e239cf7c092c")
 	)
 	(no_connect
 		(at 92.38 194.92)
-		(uuid "633699be-2bec-4085-b4f7-2e5967db5193")
+		(uuid "6572a462-2619-4f13-8d65-f919ab47f43f")
 	)
 	(no_connect
 		(at 55.24 132.7)
-		(uuid "3044e984-0d07-4b84-b69f-525cfb0ceb92")
+		(uuid "25526251-abdb-4893-a9d8-edea55e239a3")
 	)
 	(no_connect
 		(at 55.24 135.24)
-		(uuid "1e201a6e-51f9-4123-8e57-4b1084332224")
+		(uuid "18c77710-63cb-4ca5-8131-6ee800303a69")
 	)
 	(no_connect
 		(at 35.62 45.0)
-		(uuid "6dc86200-f1f5-4453-8750-5c4d9003e367")
+		(uuid "6bdeca3d-1528-4750-b7fa-129e2dd00322")
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack_Switch")
@@ -1688,7 +1688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0c45d7aa-0d26-4929-b79f-52d77e1e061f")
+		(uuid "f16d9a69-08f7-423b-bbc5-1aca34ee58f8")
 		(property "Reference" "J1"
 			(at 22 37 0)
 			(show_name no)
@@ -1751,13 +1751,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "767ef79f-de4d-4a20-95da-d9122cbda4cb")
+			(uuid "d60be9ea-46a9-4d22-90ed-4ebe776b99cd")
 		)
 		(pin "2"
-			(uuid "47a7cedd-a10e-4a6e-9d7a-9b5515086cb1")
+			(uuid "b29cc6e8-d6c3-4353-bac0-5d8b4ab56eee")
 		)
 		(pin "3"
-			(uuid "d64aeaf7-0b58-485c-ad5f-a875733f0a7b")
+			(uuid "23c3c2ce-ac9d-4f98-84b6-12540c8bae89")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -1779,7 +1779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1e1eb165-a795-408e-ac14-aa09295b203e")
+		(uuid "1e19ca5a-e768-47f9-8f32-225431ccc5d6")
 		(property "Reference" "J6"
 			(at 22 76 0)
 			(show_name no)
@@ -1842,10 +1842,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b09123c9-093c-4a9b-aec2-387c63ba18bd")
+			(uuid "54093375-6320-457b-a685-d9177ed2d721")
 		)
 		(pin "2"
-			(uuid "ad0a808e-9c7a-45c3-84dc-de57ad3c4d64")
+			(uuid "e7aaf843-a7a8-4c91-b246-7ae6d5b9fa84")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -1867,7 +1867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b68aec24-1cfb-4d21-8ca8-2c9cfb0f1e4d")
+		(uuid "cf08071c-fe08-4bd4-b899-6334315603a3")
 		(property "Reference" "U2"
 			(at 79 37 0)
 			(show_name no)
@@ -1930,19 +1930,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "80d49a5b-d93f-44d0-9c75-d01c9197abc6")
+			(uuid "0ab8f7b5-d702-4d2b-a406-80e722f8239a")
 		)
 		(pin "2"
-			(uuid "87046619-b80f-4ab4-93c8-d64eb4c183a3")
+			(uuid "ae238d02-5d80-4d96-ad80-55f9cc56befc")
 		)
 		(pin "3"
-			(uuid "0150aa1c-45d9-40e0-b2f8-cb1c0cbc2cb4")
+			(uuid "b94758ea-6687-4aa7-ad56-05e21df5bc44")
 		)
 		(pin "4"
-			(uuid "d2342d73-f090-41fa-913b-0fc3333f34cc")
+			(uuid "b772bedc-1151-4795-a4a2-7fcb63ac4c23")
 		)
 		(pin "5"
-			(uuid "b730a27c-21c7-4d9d-8b8c-9cf1e8a863b0")
+			(uuid "88c36308-6b7d-4499-9362-f45428a661bc")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -1964,7 +1964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "02c41300-8d76-49b0-8fac-9cf27bbc84c6")
+		(uuid "7c653901-d631-4e42-b6cf-6890fc0e8d57")
 		(property "Reference" "L1"
 			(at 109 37 0)
 			(show_name no)
@@ -2027,10 +2027,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bac51347-f37c-403b-ab88-b5009451307d")
+			(uuid "73b9d826-5582-4644-a777-26b97705e727")
 		)
 		(pin "2"
-			(uuid "98459ae9-5287-43b5-9dd2-2f12d965316f")
+			(uuid "e41eeee0-d3f4-46d3-9d20-1314b2f4471b")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2052,7 +2052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "320f2e6e-58c8-479a-9c59-2437470c47ba")
+		(uuid "0040d60c-822c-4c68-95ce-a76b45c91b73")
 		(property "Reference" "D1"
 			(at 109 56 0)
 			(show_name no)
@@ -2115,10 +2115,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7bf9f3f3-2fea-4d92-b98d-222b6c9ad317")
+			(uuid "34997de3-f2a8-448e-8ae9-6f6c7a86aa81")
 		)
 		(pin "2"
-			(uuid "1ffde593-98a5-443b-9a40-9fd0dcba274a")
+			(uuid "c39e9619-f01c-4445-b38f-3a6d6580c5a6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2140,7 +2140,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e1429bac-07f7-4408-b9bf-13a2f2126eb7")
+		(uuid "5e8376d5-905f-41f3-b8b3-25ec62be0432")
 		(property "Reference" "C1"
 			(at 46 54 0)
 			(show_name no)
@@ -2203,10 +2203,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0122c0b5-f240-4d2c-aef2-3957c5525781")
+			(uuid "27f7e7f5-a80f-46ef-964a-c3bfe6ba9b78")
 		)
 		(pin "2"
-			(uuid "e54d1fc6-226c-4609-9ac3-2dc046435441")
+			(uuid "060149e9-fea4-44dc-856a-3f992ac311b6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2228,7 +2228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b5aa36f6-567a-471f-8b99-70000bbf0bf8")
+		(uuid "7190603b-4542-442d-886a-ed89ca339e85")
 		(property "Reference" "C2"
 			(at 139 52 0)
 			(show_name no)
@@ -2291,10 +2291,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "10c42f2d-328e-4720-ba2f-74e90e04eeca")
+			(uuid "5594874b-1007-4b9c-a752-e6b444cc12b7")
 		)
 		(pin "2"
-			(uuid "378750c0-f090-4d65-9058-bd1fdd8aad6d")
+			(uuid "226b2f0c-ad76-436e-bd71-ee016445e6fa")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2316,7 +2316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "80aab5a7-c9a5-4262-8465-51a9f07921eb")
+		(uuid "4abe621f-1007-4aca-a26e-b61f3bb82b8a")
 		(property "Reference" "C3"
 			(at 139 36 0)
 			(show_name no)
@@ -2379,10 +2379,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0893f5cb-8b15-42c3-9d3b-ac710ab37ac5")
+			(uuid "0951d6fd-b6ce-4af6-855e-11e4858a7e1f")
 		)
 		(pin "2"
-			(uuid "63479793-e01f-4752-98ce-2d7a860e20f1")
+			(uuid "dac273b8-09b9-43a5-8ffc-bf007e38f3ca")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2404,7 +2404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8c97e997-8300-4a17-aa54-d90bd6a3b69b")
+		(uuid "230d1c8e-665c-420a-ac5f-0a1858dad6d8")
 		(property "Reference" "J2"
 			(at 34 112 0)
 			(show_name no)
@@ -2467,55 +2467,55 @@
 			)
 		)
 		(pin "A1"
-			(uuid "643d2814-442e-4b63-9bd8-8f466b2aea12")
+			(uuid "7b353501-1f6e-4511-b435-7ae604860b7f")
 		)
 		(pin "A12"
-			(uuid "95aafe38-2c31-498b-bbda-e2703426acaf")
+			(uuid "48da6c1e-4785-4428-aa97-31704957476e")
 		)
 		(pin "A4"
-			(uuid "b4058a40-bf00-4392-9e65-a404b57aa87d")
+			(uuid "c6256c93-3594-48e5-9dbc-2f6ff253da3e")
 		)
 		(pin "A5"
-			(uuid "c83a7ba9-153d-40a4-97bf-a5ec14a93c44")
+			(uuid "96dbcf96-53c1-45cf-aa85-3f261b44ee73")
 		)
 		(pin "A6"
-			(uuid "4bab9a99-1df3-4ed9-b962-cb1dcc1fb1a2")
+			(uuid "2e0e0d44-5f71-4768-b328-090911c72f37")
 		)
 		(pin "A7"
-			(uuid "4ab8bc57-6109-45ef-93ef-e843575cd3fa")
+			(uuid "7fb119ae-6717-42ab-9d27-b6e2f37cdfef")
 		)
 		(pin "A8"
-			(uuid "127da998-f728-4b28-aef9-b21ba05ad9c4")
+			(uuid "9d10d835-bf3b-404b-a1c7-f2774a0b8aca")
 		)
 		(pin "A9"
-			(uuid "7d084341-cafe-4a4e-bbde-d27b6420cf7b")
+			(uuid "856213c7-8b9b-4a1e-a84e-a609a9d3fb95")
 		)
 		(pin "B1"
-			(uuid "4853d050-3c21-49f1-8df4-0e4536cca001")
+			(uuid "a1218190-d572-4877-bd0f-5b0387087417")
 		)
 		(pin "B12"
-			(uuid "4072a287-8ca1-461e-beb9-a20d67a119e0")
+			(uuid "508c2978-a861-4754-b6a8-a712dd59db64")
 		)
 		(pin "B4"
-			(uuid "d94a9aac-7119-4e2a-ab50-740cd0328f95")
+			(uuid "c96fbe3e-0e88-46eb-87a3-1c7ae30a4b9f")
 		)
 		(pin "B5"
-			(uuid "d441dbbb-0c79-4850-88fa-3a219b6be70c")
+			(uuid "320a7380-9a4a-4d83-b3b2-3cd370141ee7")
 		)
 		(pin "B6"
-			(uuid "08e4942b-3cd9-4ff5-8e96-af5888bb1322")
+			(uuid "533ebb12-6c77-4902-9507-689bc16a0b0b")
 		)
 		(pin "B7"
-			(uuid "6da1f54e-317e-439a-998b-54bda6772af2")
+			(uuid "50aceb39-fb1d-4473-8c57-59f8cf6b2983")
 		)
 		(pin "B8"
-			(uuid "c6624d7a-5879-4024-b5e3-836a48d2fd7f")
+			(uuid "58831557-56d6-4933-ac5f-2db00e03faed")
 		)
 		(pin "B9"
-			(uuid "da5dd080-3239-4437-bfc4-d900f93c7504")
+			(uuid "5846d6d2-b593-4d6d-9231-35270dfa2137")
 		)
 		(pin "SH"
-			(uuid "a9ef7949-c83a-4d95-a88b-be6bdc7f25c4")
+			(uuid "94ca720a-649c-410f-8fcf-91a74b2a163b")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2537,7 +2537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d1d8c8cf-b96e-4880-9c32-1ab6afee3f2e")
+		(uuid "70f42285-a2f6-4b7f-9388-5af63d5c146f")
 		(property "Reference" "R11"
 			(at 76 94 0)
 			(show_name no)
@@ -2600,10 +2600,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f60c28ba-7408-4fe5-9e49-a69bd3aa54f6")
+			(uuid "bb363b4f-3366-46e8-b52f-fbd7b8008e4d")
 		)
 		(pin "2"
-			(uuid "a87aadd0-3132-444d-942b-180de96a9540")
+			(uuid "09b3e53e-a398-41d5-9e6d-e20b7e00f0db")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2625,7 +2625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5ae9fd8a-c552-4cba-8c7b-d104d9e4e077")
+		(uuid "b6ed702b-fd81-4bab-a706-75ec4777e52f")
 		(property "Reference" "R12"
 			(at 86 94 0)
 			(show_name no)
@@ -2688,10 +2688,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f752f7c-b393-4f21-a331-3f82daffc28c")
+			(uuid "8b0b40ff-da37-40f7-b25a-d2799c152aa0")
 		)
 		(pin "2"
-			(uuid "484102ec-8233-44ba-8274-f3a63ba24806")
+			(uuid "029f149a-6413-436d-8935-e1aa9f7f128e")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2713,7 +2713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c6e2e5f8-8f98-4871-ba52-6ed166c0dea0")
+		(uuid "9d0ed231-308a-4328-af8e-bdbc8661e2ff")
 		(property "Reference" "U3"
 			(at 116 94 0)
 			(show_name no)
@@ -2776,19 +2776,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "df4ef395-b77d-4551-8106-aa072ae6bb02")
+			(uuid "656727c1-db98-4612-8405-6399883fc643")
 		)
 		(pin "2"
-			(uuid "72308543-c137-4fc3-9ff8-374fe9a1c250")
+			(uuid "05976184-ea9f-4f7d-a234-a14e809187a6")
 		)
 		(pin "3"
-			(uuid "b54711a3-a48d-463b-acc6-92ddbc1700df")
+			(uuid "c0ddc4d3-77b6-4829-a37a-a081dda6e3ad")
 		)
 		(pin "4"
-			(uuid "e482883b-8343-498d-845d-caf50ac3aae6")
+			(uuid "a02e0623-161f-4d14-84c9-01840b40466a")
 		)
 		(pin "5"
-			(uuid "4c27c1d3-6f17-4ca4-852e-802bab25e8d0")
+			(uuid "1790f5ee-2649-4ac9-ad98-23d4f24f9d8a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2810,7 +2810,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "121a5355-12b2-405b-9e1b-906aa63577b9")
+		(uuid "083e6eb3-41a8-4972-b0ea-b9ea5cb73406")
 		(property "Reference" "D2"
 			(at 139 94 0)
 			(show_name no)
@@ -2873,10 +2873,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "71516af9-ba44-45fd-8788-fc3a2e8a0dc1")
+			(uuid "2de782a5-47fb-4ede-97df-7012d1ebaaf6")
 		)
 		(pin "2"
-			(uuid "8c0bc0c7-1f4c-41cc-b0eb-72836a7c0c7c")
+			(uuid "9888dd78-0596-4a97-a664-6cd709fd053f")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2898,7 +2898,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "52bf299c-c7d5-4f7f-9c63-c56c23da6d68")
+		(uuid "59649fc1-b729-4481-961e-9fd044bc593b")
 		(property "Reference" "C4"
 			(at 114 116 0)
 			(show_name no)
@@ -2961,10 +2961,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "79a635d6-ffde-4b10-8060-0fc7a5e5aef0")
+			(uuid "49d883b5-49cd-45fd-9549-c9e63d03f10f")
 		)
 		(pin "2"
-			(uuid "06abbbf2-5eed-4d91-a8a9-c564f8198ca9")
+			(uuid "acac868d-8480-4fb5-90c7-0b855a30d498")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2986,7 +2986,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "63043a96-934b-4cfb-a456-2f4b77f7d493")
+		(uuid "21cacff5-8a52-42ba-af9e-980ec34bb87f")
 		(property "Reference" "C5"
 			(at 134 116 0)
 			(show_name no)
@@ -3049,10 +3049,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cbef0b96-805a-4141-af53-2efc1dc50d5a")
+			(uuid "42fde25f-890a-4bbb-8523-f4924a5ad129")
 		)
 		(pin "2"
-			(uuid "40c9d47e-bde3-46ec-afef-2a195fb31aa1")
+			(uuid "cabfe263-0583-4e49-a469-37225f12709c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3074,7 +3074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b24680c2-8a63-43f3-9419-18af92bbc290")
+		(uuid "98e39d88-357b-459c-8004-e7b8a39968dc")
 		(property "Reference" "U1"
 			(at 174 62 0)
 			(show_name no)
@@ -3137,121 +3137,121 @@
 			)
 		)
 		(pin "1"
-			(uuid "c550a95e-d5ea-421c-94dd-b279d98c592b")
+			(uuid "c064396f-0241-4201-938b-3418dd7fe03c")
 		)
 		(pin "11"
-			(uuid "b4f651a1-cd81-4595-84f0-dc201ef49afd")
+			(uuid "120c6511-b115-42a5-ae37-c8b94346712a")
 		)
 		(pin "12"
-			(uuid "7bc2824d-fd79-4966-955a-f2c7acf9c8e4")
+			(uuid "aab83b90-39d6-4cd4-aeee-296ea09a97bf")
 		)
 		(pin "13"
-			(uuid "6ed51d13-4cb6-476b-b9a6-89bedb51a461")
+			(uuid "d8acd5d3-f347-40a0-8729-12f886e86432")
 		)
 		(pin "14"
-			(uuid "83406373-b4ad-458e-b644-606ae96bad21")
+			(uuid "08f5e379-db5b-48cd-a8aa-1ff553ebf33b")
 		)
 		(pin "16"
-			(uuid "3478cce0-7e29-48e3-bde8-232c379e9da4")
+			(uuid "f1c0657f-5a60-4b49-b270-f0fe940c3c40")
 		)
 		(pin "18"
-			(uuid "b2494c79-9381-434d-9dbe-34292d337871")
+			(uuid "74919d3a-3044-4f8c-aaec-6225b1a35f74")
 		)
 		(pin "19"
-			(uuid "5f8c0053-5d64-4985-a419-2549d14a4707")
+			(uuid "54d994be-ea82-47a7-8de7-aba369907c29")
 		)
 		(pin "2"
-			(uuid "fdbd7773-edee-4378-a4c1-3749473f3c83")
+			(uuid "3c62aa92-e59f-4bf2-9b9b-368fb5d99ffe")
 		)
 		(pin "20"
-			(uuid "740533e1-d836-40a3-8490-a7ffb7cd761a")
+			(uuid "37af492b-2510-429c-a0e2-3328bb2f2480")
 		)
 		(pin "21"
-			(uuid "38168082-11c8-4b55-a1f1-f5520e6207fa")
+			(uuid "7025a4e9-c0e4-4e61-a90b-9f33376e5f09")
 		)
 		(pin "22"
-			(uuid "f9852376-6cfa-4e71-a233-85fa06bfae11")
+			(uuid "2cc2156d-46b0-4288-a9b3-14f120641cf7")
 		)
 		(pin "23"
-			(uuid "9872cada-9704-41ea-bfc5-c349dc68eb6e")
+			(uuid "a176f7df-46bf-4937-88ff-d9e36ae453b5")
 		)
 		(pin "26"
-			(uuid "98e6f720-58ab-4dab-8dfd-a7fd96cb7d97")
+			(uuid "0013cec3-d23c-4373-8894-6a66398c8be8")
 		)
 		(pin "27"
-			(uuid "93bdeea2-2474-40b2-bc46-cc71f4709f26")
+			(uuid "95cf57c2-3b38-4ac7-8eb9-10427555746c")
 		)
 		(pin "3"
-			(uuid "4b62de32-c550-497c-91a8-9142d3907a8e")
+			(uuid "2e3be4ba-e991-4044-839d-64fb5a9472a7")
 		)
 		(pin "30"
-			(uuid "a6a6ff40-7a27-4fe6-9bd0-15c8e5fb59e7")
+			(uuid "777f2bca-7321-447b-9733-6b4755b4c4ae")
 		)
 		(pin "31"
-			(uuid "f70b842f-1e12-4a2c-9106-b8ad1c542b7b")
+			(uuid "cd8e3343-5b5e-454c-9d98-2a5f7ccfc195")
 		)
 		(pin "36"
-			(uuid "37655606-4843-4728-aa17-ef189e7522ec")
+			(uuid "35e78ef8-17fa-46ea-acdd-105819173655")
 		)
 		(pin "37"
-			(uuid "f736bf3e-c350-4cdf-bf92-5c5ed4f51a38")
+			(uuid "ea88a215-979d-4ac2-a78a-6310aa201934")
 		)
 		(pin "38"
-			(uuid "dcbaf808-7b8d-4ec2-afba-2a09520157a1")
+			(uuid "7d0c5707-3c73-444c-93ea-79985f9bf319")
 		)
 		(pin "39"
-			(uuid "cfa6f900-d70c-4062-b2c8-12ea20facf45")
+			(uuid "cacd3afd-d243-4a98-9ece-03ce9cdd3f13")
 		)
 		(pin "40"
-			(uuid "9eaa262b-1000-4389-b8ad-72aa8efb2621")
+			(uuid "622ace5a-9664-4880-900d-9515c2d60971")
 		)
 		(pin "41"
-			(uuid "0682821e-55b5-467d-aef0-cd70327eee4b")
+			(uuid "4195e7dd-47ca-4fe6-a310-e16b044e6a05")
 		)
 		(pin "42"
-			(uuid "8f8fe090-910d-4f3a-ae4d-07cadc5cf5b9")
+			(uuid "0b5ba15e-1c13-47d4-8140-41e8616d1e7d")
 		)
 		(pin "43"
-			(uuid "3a366be7-6b16-458d-abf9-782766c9b560")
+			(uuid "cf592cd5-1af8-4074-bce8-64b614112249")
 		)
 		(pin "44"
-			(uuid "d6a6cf49-23a3-4755-8675-9fe3536bf79a")
+			(uuid "358b8051-a375-47e4-a450-46178eb2dbe9")
 		)
 		(pin "45"
-			(uuid "4507b5fa-6581-482c-ba18-8c2646b846a6")
+			(uuid "938ab0ac-8eff-498a-b67d-953791c8b614")
 		)
 		(pin "46"
-			(uuid "e8f9b740-516d-4f41-94a1-92f7387a6013")
+			(uuid "539dce80-11f3-4f21-be9c-b1c668b6f1f5")
 		)
 		(pin "47"
-			(uuid "ca685a62-edf7-422f-8221-8bfd2994d502")
+			(uuid "2ca838d1-fcdf-4e3f-8a0e-2a64bcd848ec")
 		)
 		(pin "48"
-			(uuid "d00340b6-d9d8-42db-b542-912a4d7a35a0")
+			(uuid "4c09b99c-19ed-49cf-aa5d-527a63306d3c")
 		)
 		(pin "49"
-			(uuid "671ee8a5-61dc-4d04-a0c8-37245c72d011")
+			(uuid "b240ffc9-1b7a-4c55-ac51-427ae1905169")
 		)
 		(pin "5"
-			(uuid "2d33884f-bf82-4ed2-86e4-9389e81e39d7")
+			(uuid "b846671b-1236-400f-8582-fe9a4f199703")
 		)
 		(pin "50"
-			(uuid "a88b7992-7e50-4c5c-9c3d-49d85f22eb2f")
+			(uuid "b4d58151-2a12-453c-a682-27435e04a38a")
 		)
 		(pin "51"
-			(uuid "c433f64a-a603-4aa9-8713-08b4724a376a")
+			(uuid "b9cbcc6e-d9cf-4481-81c9-7395dcfd51fb")
 		)
 		(pin "52"
-			(uuid "d1da1060-3b8b-45be-8832-974eca51c46f")
+			(uuid "0d7817eb-62f1-492d-830a-2a653cd95f5d")
 		)
 		(pin "53"
-			(uuid "6db990ea-68bd-41b9-816b-070e8c6802b2")
+			(uuid "20a83443-125b-4761-9862-9c70d3f0a164")
 		)
 		(pin "6"
-			(uuid "c7fb856c-43e8-48ac-8207-a02d518ea8ee")
+			(uuid "d0e2e0d0-328e-46ac-b393-b19d9893e43a")
 		)
 		(pin "8"
-			(uuid "5e8b8038-f192-4246-85b0-58215f6b85f4")
+			(uuid "75a12584-0699-4367-b6b2-f4d7bf035549")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3273,7 +3273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "775dce5b-c3c6-4747-a98c-11f91b7215b2")
+		(uuid "d6b54051-125e-4123-91bd-877dcf91b966")
 		(property "Reference" "R1"
 			(at 142 80 0)
 			(show_name no)
@@ -3336,10 +3336,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0e445b2-a581-4dee-ab4c-fce3aba9e310")
+			(uuid "f70e85b7-17e8-4675-9384-691bf4bc4f29")
 		)
 		(pin "2"
-			(uuid "e028c2be-6d02-42a5-a97d-1edb43122fa1")
+			(uuid "050f7ca9-48f7-4d05-bf85-770608f37601")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3361,7 +3361,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ae502ed0-1a68-4439-ace8-338c40401bcc")
+		(uuid "dc1f6ff6-4d16-4ce1-bdc6-76403898e844")
 		(property "Reference" "C8"
 			(at 150 87 0)
 			(show_name no)
@@ -3424,10 +3424,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d5ae7350-7049-4101-90d1-335155a654cc")
+			(uuid "8ba3f22e-0176-48db-a156-981b4b3020b9")
 		)
 		(pin "2"
-			(uuid "60636241-d127-4d82-9fc4-c944457fb9b6")
+			(uuid "b62dc379-6bc0-4990-870f-a959b49e6453")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3449,7 +3449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "41a80a70-5ae3-449c-9c94-933b30b29bd4")
+		(uuid "52ad327e-2c97-4299-b381-4336b4181d40")
 		(property "Reference" "SW1"
 			(at 142 98 0)
 			(show_name no)
@@ -3512,10 +3512,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "09d4c6bf-9139-46fd-ade6-7e2f109e6bde")
+			(uuid "72615c1a-207e-41c3-8544-110b2094fa67")
 		)
 		(pin "2"
-			(uuid "3fa4c489-0b33-4b89-897f-45078f3a02d0")
+			(uuid "a890457a-4722-4ae4-b376-f6aea40a3cb3")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3537,7 +3537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b144a383-33be-414b-8b37-229eb3d2607c")
+		(uuid "90e967b4-f7c0-45af-919e-aaa593590235")
 		(property "Reference" "R2"
 			(at 142 114 0)
 			(show_name no)
@@ -3600,10 +3600,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6074fd94-547a-472f-9167-272a0f0ed3ad")
+			(uuid "998e1e59-6ae2-4b61-b3ac-673ec67891ac")
 		)
 		(pin "2"
-			(uuid "1b5b1410-74fe-48db-b740-877e9495e101")
+			(uuid "7341b100-9db3-483a-b298-3ecdfc77ad42")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3625,7 +3625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "296c3dcc-1fbb-4485-89c7-eb76ce3c9f0a")
+		(uuid "4702be5b-b23f-4d09-ba5c-0b5ff2872508")
 		(property "Reference" "SW2"
 			(at 156 114 0)
 			(show_name no)
@@ -3688,10 +3688,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "24247dfc-1490-4527-b04b-b324cbaa8b79")
+			(uuid "e97a4494-ed26-4a4c-a814-017accd3f152")
 		)
 		(pin "2"
-			(uuid "a27af118-60c5-4b43-b8bd-ea46ac53f5ba")
+			(uuid "7a3ed26d-fe02-4463-bc20-e0d0a7ff9a6d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3713,7 +3713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "11a5ac78-3bfa-4a2b-9c5e-e107542f003f")
+		(uuid "63a0b6be-6a78-48e5-ba09-53ba42ab2e5b")
 		(property "Reference" "R3"
 			(at 266 72 0)
 			(show_name no)
@@ -3776,10 +3776,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5acd3e0f-9323-438f-bee7-08b83eead4e6")
+			(uuid "38183cb8-a1be-4b24-86d3-3917a419c47e")
 		)
 		(pin "2"
-			(uuid "a3e73a8a-d289-4989-a1c1-f602ac539ba4")
+			(uuid "55aa0636-3f7b-4924-ab0f-12cecdf477c6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3801,7 +3801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a99a0798-4054-46a6-a7c9-654a5d70c412")
+		(uuid "c4051471-2013-44b4-843e-099dab63d0e3")
 		(property "Reference" "R4"
 			(at 266 84 0)
 			(show_name no)
@@ -3864,10 +3864,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca887278-3fef-494d-b621-a355c402d7e6")
+			(uuid "d9cc1e31-ec9e-4f20-96ad-44b4ebbe787f")
 		)
 		(pin "2"
-			(uuid "cda77f96-68c5-45a2-8712-ab63ed66df73")
+			(uuid "27b11336-0801-4beb-8727-0a2dbaa979b8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3889,7 +3889,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7140e6bb-0a56-4dfa-930a-62c95b896059")
+		(uuid "96f84d8e-1ef6-43a7-9865-d71fc25db282")
 		(property "Reference" "R13"
 			(at 266 100 0)
 			(show_name no)
@@ -3952,10 +3952,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "99c523a0-5ef2-40de-8a95-bc1bb304aeec")
+			(uuid "974820f2-b12a-4663-aa03-54cfd5ed1ef5")
 		)
 		(pin "2"
-			(uuid "da08c691-50a3-4104-bc4e-526077089cae")
+			(uuid "20ca5dea-fdb9-4e02-a85c-bfb4ea0df657")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3977,7 +3977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "df1d3b3a-a0dd-4a95-9ecd-b5fd93f06493")
+		(uuid "26986a25-ce98-4c89-9d92-c1a291c12743")
 		(property "Reference" "R14"
 			(at 266 112 0)
 			(show_name no)
@@ -4040,10 +4040,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "57372484-6e24-44e0-8946-b4c2a5d0d55e")
+			(uuid "4cfc3cde-11ea-4788-b90b-21b91dbaf8b5")
 		)
 		(pin "2"
-			(uuid "6f59e077-f354-489d-8f28-c85ca073f197")
+			(uuid "9833396d-57ee-4038-9f5e-af59733bc9b5")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4065,7 +4065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6c196ce1-dd50-427a-bcb8-654e4d634b3f")
+		(uuid "f83e1a42-4c38-4c30-a1af-9bd1e965df5b")
 		(property "Reference" "C11"
 			(at 142 134 0)
 			(show_name no)
@@ -4128,10 +4128,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c045650-8fcd-445c-9695-9aa55efd120e")
+			(uuid "951f58cc-8034-42a9-8938-0f0c22159f08")
 		)
 		(pin "2"
-			(uuid "f3f98462-5f68-434b-9ee4-f43e7ef50a95")
+			(uuid "a6388212-08a8-438f-93e6-f791302c7b2d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4153,7 +4153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a5a1a105-e6f6-40ff-b1f1-cb2a8a3fe1ea")
+		(uuid "3642badd-ee14-4fcc-856d-612de0f6dba1")
 		(property "Reference" "C12"
 			(at 150 134 0)
 			(show_name no)
@@ -4216,10 +4216,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "94ed3069-deaf-4c2d-94dd-fe705859ed58")
+			(uuid "986a6826-f8cc-46e0-a529-cc12502a9ff4")
 		)
 		(pin "2"
-			(uuid "3b7d6d62-e6aa-415f-ab4c-eba8aa2ffcd6")
+			(uuid "88e403d3-104e-405b-afed-039b7f2c5a07")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4241,7 +4241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "941edeeb-3bb3-4d76-850a-77e4e2b60959")
+		(uuid "2faf6dcd-35d4-420f-a29a-6f829fb4e3be")
 		(property "Reference" "U4"
 			(at 94 192 0)
 			(show_name no)
@@ -4304,28 +4304,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd22017f-cb83-462c-8330-cfeaff97c271")
+			(uuid "3326146c-412d-4cb5-8402-3d12270e16d6")
 		)
 		(pin "2"
-			(uuid "2e5c9839-6599-4cd0-b95f-cec55282ff46")
+			(uuid "d2d03e94-e02c-4626-8caf-d9f9b793ea7c")
 		)
 		(pin "3"
-			(uuid "87cba7c7-f909-430d-883c-eaf2a6e21bd7")
+			(uuid "06927c03-6ba7-4376-b62c-24e0b3e411dc")
 		)
 		(pin "4"
-			(uuid "2f514847-27f0-45b4-a403-e9bda4cb5a05")
+			(uuid "ff08d194-2145-4371-8f31-673255b245be")
 		)
 		(pin "5"
-			(uuid "a72878f3-72ae-4742-a568-36ada90a51d5")
+			(uuid "0211a6d9-fd58-43a2-bc94-ac5b2a2d5007")
 		)
 		(pin "6"
-			(uuid "b437c3c3-c5b7-49d7-bbe2-348f592b8a74")
+			(uuid "c19b2775-588e-4f38-9ad1-d32ba4a5863d")
 		)
 		(pin "7"
-			(uuid "fc26f73a-df2f-4b7c-bea3-cee19228ae2f")
+			(uuid "2add07ad-4e4e-4b32-9f29-41dee2e1342a")
 		)
 		(pin "8"
-			(uuid "3e93ad33-f217-488d-a2c7-e454421d97db")
+			(uuid "42e4cfa7-4156-4301-83a9-58bdefebe1e4")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4347,7 +4347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c7e8b738-efc0-4d31-a07c-40040eed9836")
+		(uuid "c502650d-fe99-411e-9b8d-fb9640db0ddd")
 		(property "Reference" "C9"
 			(at 81 208 0)
 			(show_name no)
@@ -4410,10 +4410,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "607c5886-d1c3-4153-a98d-a47afb41504d")
+			(uuid "c15035c4-ad64-4b0f-8231-5cc1862e436f")
 		)
 		(pin "2"
-			(uuid "062cdf3c-da31-43ed-b511-ddf127688135")
+			(uuid "abb3ecb7-ee36-4104-8267-f7820f430339")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4435,7 +4435,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c824f5d7-3f5d-40c7-af41-e61468069f20")
+		(uuid "1ef394c4-7ca7-461c-87db-694aa1f8f21e")
 		(property "Reference" "R5"
 			(at 62 174 0)
 			(show_name no)
@@ -4498,10 +4498,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "38480f10-46a0-48f7-9dfa-8867d429bb25")
+			(uuid "27cdc0cb-1bba-44a0-878d-52e4b2d0a582")
 		)
 		(pin "2"
-			(uuid "9e30fae7-a2c8-40c3-b6d4-e8b4d630d971")
+			(uuid "7ef31f41-b188-45f2-9e61-a667bd3686e0")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4523,7 +4523,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3ceae991-c34a-4ddf-958f-46144d506f43")
+		(uuid "ff69a2d7-5c7e-4288-90ce-4a998808b40d")
 		(property "Reference" "R6"
 			(at 62 188 0)
 			(show_name no)
@@ -4586,10 +4586,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "05587bb6-2180-42e7-afa8-256a51df11e0")
+			(uuid "65732401-f9d0-43e1-afee-d85c2b59fa7a")
 		)
 		(pin "2"
-			(uuid "d1b49ce5-6aa8-43e3-a094-68e17d030912")
+			(uuid "81783eb4-f474-4159-92ea-ff973e108926")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4611,7 +4611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f0f3496d-841a-4e5d-928a-de0db459bf4d")
+		(uuid "3272378a-7806-46eb-bf25-b1867be52ee5")
 		(property "Reference" "C10"
 			(at 51 204 0)
 			(show_name no)
@@ -4674,10 +4674,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bd2160da-693b-45b3-a317-44d7c872a83c")
+			(uuid "c340c145-058d-4432-a984-501e568ca500")
 		)
 		(pin "2"
-			(uuid "090f4bb6-8427-4507-82b5-f381ddf34b67")
+			(uuid "4ad3c0cd-e5dc-463e-9615-b4f4ca60835f")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4699,7 +4699,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2e2d8673-dff5-40e4-ae34-9ea786df3ca8")
+		(uuid "0f3849a2-0992-47ad-ac07-dced3b8a7ca5")
 		(property "Reference" "J3"
 			(at 42 182 0)
 			(show_name no)
@@ -4724,7 +4724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
 			(at 48 190 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4762,10 +4762,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "09e092e7-4f3b-43c9-bb77-a39c73d4ee0f")
+			(uuid "5343c23e-7b06-4b79-85c7-6cdc71c70a2b")
 		)
 		(pin "2"
-			(uuid "942c8d11-26de-490c-988e-fd2f4e32d533")
+			(uuid "10b84798-b1f6-4445-bdbe-5895f9bcb19a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4787,7 +4787,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "47858d5e-ce31-4bd4-80a9-f11d606498df")
+		(uuid "8d908d9b-9d6b-48cd-9b34-870453694fa3")
 		(property "Reference" "Q1"
 			(at 184 212 0)
 			(show_name no)
@@ -4850,13 +4850,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "6dc5507f-6bf1-4569-9b7a-03f1db5d93fd")
+			(uuid "5168862f-09b8-4306-bb98-314a36bdb5f8")
 		)
 		(pin "2"
-			(uuid "49dc882f-4f96-40a7-940e-5fa955815bdd")
+			(uuid "832bf380-2c10-49f0-a806-48fb9fef6f5d")
 		)
 		(pin "3"
-			(uuid "ef565608-7852-43d3-b5d2-093a3707fb9c")
+			(uuid "24d91b09-efa8-4313-a3d3-48d552fe6443")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4878,7 +4878,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9d7984c8-b0d7-48bb-9313-df92faaeb50e")
+		(uuid "9c39ad4f-9d03-4ec3-93b8-b1ff46cd534a")
 		(property "Reference" "Q2"
 			(at 202 212 0)
 			(show_name no)
@@ -4941,13 +4941,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "6acf2108-c0a9-4652-ac4f-11fac00e7b04")
+			(uuid "2e8422a3-ebe6-4943-8bc2-38a038bb136b")
 		)
 		(pin "2"
-			(uuid "9964bc93-1713-49ab-a756-26a676238509")
+			(uuid "de78bbfa-36c9-45af-b4f9-df8b8a9f048c")
 		)
 		(pin "3"
-			(uuid "f5df481e-e897-42f5-be74-44debea38fce")
+			(uuid "a3f46d41-6baa-4b48-ac09-64d36ae57590")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4969,7 +4969,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d5a62ef8-94d3-408a-8bbf-e3f6ab7b4186")
+		(uuid "00295fbc-7836-4884-854a-4bdc924c1324")
 		(property "Reference" "R7"
 			(at 167 204 0)
 			(show_name no)
@@ -5032,10 +5032,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "68f516fe-e166-43bd-8792-988ab2a0e13d")
+			(uuid "30a4e41c-debc-4a7a-b40f-b6050104a66b")
 		)
 		(pin "2"
-			(uuid "528d8d70-620e-41f3-9760-2625e8e6f72a")
+			(uuid "60379828-2054-49ae-a0c7-72e6e6ec5fa5")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5057,7 +5057,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bdd59fb4-ef9c-4375-aa53-dba4460fa099")
+		(uuid "b7311f1a-398c-43d2-af94-7680b8484d75")
 		(property "Reference" "R8"
 			(at 167 190 0)
 			(show_name no)
@@ -5120,10 +5120,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "57bacd9a-6d11-49c9-b659-ad44b130677f")
+			(uuid "3a89aa08-2dd1-4a2f-b1ad-9200b41e37f7")
 		)
 		(pin "2"
-			(uuid "ca208953-48b8-4807-99fc-8fe7f50a3ec4")
+			(uuid "2cd58ee8-2a1c-4dd4-9f34-4bd5642f23ed")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5145,7 +5145,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d2d6dd83-8d29-4d7f-80db-aa653b7d7b78")
+		(uuid "c2d0f323-4177-40e3-a140-4ebb874c789f")
 		(property "Reference" "R9"
 			(at 220 204 0)
 			(show_name no)
@@ -5208,10 +5208,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8da47420-fba1-41a0-b7a4-9afe02baef26")
+			(uuid "5d221e4e-aa08-481b-a3ce-19721c018afa")
 		)
 		(pin "2"
-			(uuid "776ddfce-ed90-426a-9a1d-66cd815035f5")
+			(uuid "4336ec14-b734-49a6-8575-0a728ab09d6e")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5233,7 +5233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "db334925-d9ff-47c4-8a26-82a4d0b203ce")
+		(uuid "a8ec57b3-4bc1-4b29-9d13-a8c04d717cc0")
 		(property "Reference" "R10"
 			(at 220 190 0)
 			(show_name no)
@@ -5296,10 +5296,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "35b754a0-087e-49d7-838e-1da59aeeffed")
+			(uuid "f85192bc-f05f-4c7b-965d-47cfed88371c")
 		)
 		(pin "2"
-			(uuid "43668bb9-07e7-4eb2-8f6b-42eef5cfe5f2")
+			(uuid "5e4132e7-04c6-4a25-8921-0ab4c4b8be3d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5321,7 +5321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "51b7db71-712b-498a-b990-0cbc474bfb23")
+		(uuid "0d2dc825-9aa5-4671-abcc-1adb62a597e2")
 		(property "Reference" "J4"
 			(at 166 242 0)
 			(show_name no)
@@ -5346,7 +5346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
 			(at 172 250 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5384,10 +5384,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9267e586-a8cf-4017-9713-fa051ae91f8b")
+			(uuid "cfa1db04-36e7-4b4c-b018-be03bba488e3")
 		)
 		(pin "2"
-			(uuid "b43fc97b-e906-4f37-bb2e-8864fe1efd4e")
+			(uuid "984a7f65-e98a-472f-888d-f47ecb6f8cef")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5409,7 +5409,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3e6765bb-36c4-47fd-a837-a9404e8a6bc9")
+		(uuid "b2946b16-fe0e-4403-a2c7-935309ebd8ed")
 		(property "Reference" "J5"
 			(at 222 242 0)
 			(show_name no)
@@ -5434,7 +5434,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
 			(at 228 250 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5472,10 +5472,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0e0f1337-f966-47e6-8aaa-088a94578cbb")
+			(uuid "8e2c2621-315f-42ce-9e07-777aaf37fc6d")
 		)
 		(pin "2"
-			(uuid "e3abdcd6-dac5-46c6-b614-555cb2aae6a0")
+			(uuid "2a02e2b1-d284-4c58-b1c7-9951d444b9d2")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5497,7 +5497,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a312f678-eb1e-47e1-a99e-732fef9d96a3")
+		(uuid "36032c6c-e3ab-436b-8176-949f9e24b95d")
 		(property "Reference" "J7"
 			(at 294 177 0)
 			(show_name no)
@@ -5522,7 +5522,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-05P_1x05_P5.00mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-5-3.81_1x05_P3.81mm_Horizontal"
 			(at 300 185 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5560,19 +5560,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "49553701-86ae-4b74-a673-74ec0b317e32")
+			(uuid "1eb06367-8b23-4c2d-bf61-8b5c1775bfb1")
 		)
 		(pin "2"
-			(uuid "a1117a46-4743-4f35-991f-9560bf1e52f9")
+			(uuid "70520866-d29a-4e92-b19a-0875b947c536")
 		)
 		(pin "3"
-			(uuid "5b0895d1-ba6d-40b4-81d8-79384d42b725")
+			(uuid "89ddd51e-9ffc-4100-9bb6-bfddee88765f")
 		)
 		(pin "4"
-			(uuid "5e7aa8e7-2c22-4e80-a4cc-010fc4d63437")
+			(uuid "a0ab715b-6b63-42d3-9582-0d5ddd08ec93")
 		)
 		(pin "5"
-			(uuid "a84dccbb-b5be-4666-a9c3-98395019815a")
+			(uuid "6f6fc0d4-5653-412b-8b6c-71b386f64e72")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5594,7 +5594,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3fbb4b89-b6fb-4a92-bc7b-8895f353790e")
+		(uuid "d6d05685-60f5-4f10-8792-2012421ef2c6")
 		(property "Reference" "J8"
 			(at 294 195 0)
 			(show_name no)
@@ -5619,7 +5619,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-04P_1x04_P5.00mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-4-3.81_1x04_P3.81mm_Horizontal"
 			(at 300 203 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5657,16 +5657,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "9e5ae356-df66-4db0-9010-00763f46ef7e")
+			(uuid "34e99998-6d9b-43c6-ad0d-517a79f2f280")
 		)
 		(pin "2"
-			(uuid "484d16b7-371b-41b9-8bda-0c34cdeb8bb6")
+			(uuid "d383b113-c4a1-4b84-bf06-e4062e4dfd2a")
 		)
 		(pin "3"
-			(uuid "6a002edf-c6aa-4da0-ae61-b38f0897be73")
+			(uuid "597d7b77-ec54-4139-8366-106a23b03fe4")
 		)
 		(pin "4"
-			(uuid "85cdb7cd-1214-4b43-8a69-1b369cfe7cc8")
+			(uuid "67654106-e241-4ab0-8deb-4e09b0ff6429")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5688,7 +5688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4be1d085-41f9-4fc5-b696-5bb2dd24146b")
+		(uuid "f7360770-4a2a-45c5-a766-07198adef4d0")
 		(property "Reference" "J9"
 			(at 294 213 0)
 			(show_name no)
@@ -5713,7 +5713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal"
 			(at 300 221 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5751,13 +5751,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "6d0232c7-8ee1-48ef-9ea1-dad112c8809c")
+			(uuid "610a0308-1d65-463b-8518-d1d02655c0e8")
 		)
 		(pin "2"
-			(uuid "20bda3c4-7f28-4507-96c3-e00029f90d41")
+			(uuid "12157af1-e79a-4d39-9a3f-67aad096bac7")
 		)
 		(pin "3"
-			(uuid "ff10a254-bf99-4dbf-9760-e6eb9d3d923e")
+			(uuid "e0e01403-7296-4ea6-a333-45973bcff0f3")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5779,7 +5779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b05567aa-ff76-46a2-9f30-249441d7cba5")
+		(uuid "fc6c486f-446a-4a9a-b915-9a9ed3faf3cc")
 		(property "Reference" "D3"
 			(at 349 172 0)
 			(show_name no)
@@ -5842,10 +5842,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b410330-4db4-4936-9ed9-52c333c3b16d")
+			(uuid "cf7ba212-b0b8-49a8-95e0-288a23d2d8e9")
 		)
 		(pin "2"
-			(uuid "39e30a54-22cb-4794-91cf-e04535ed6cb4")
+			(uuid "83d1481a-6adc-4af4-9066-97b766eae8db")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5867,7 +5867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cebd2ea2-3585-48d5-8e27-64488871e0e9")
+		(uuid "3516b387-2466-4dcc-8539-c2d8f60047bb")
 		(property "Reference" "R15"
 			(at 349 164 0)
 			(show_name no)
@@ -5930,10 +5930,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7fa0e7c7-b2d4-4bca-af9b-e7daf8693ec4")
+			(uuid "c1e1f1ce-a23a-4c87-9f57-e282369af29f")
 		)
 		(pin "2"
-			(uuid "3b2271be-9206-401f-9152-f4d6c8e10f68")
+			(uuid "55137230-207d-45f6-a871-aab0eb4e00b7")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5955,7 +5955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dd850dfa-4556-46a8-891a-841c03d39acd")
+		(uuid "049cc4c8-90fa-45cd-9ad8-63ae7abec2a4")
 		(property "Reference" "D4"
 			(at 349 188 0)
 			(show_name no)
@@ -6018,10 +6018,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "403b2ec9-8973-4d8a-8335-ea6ab3f1d32c")
+			(uuid "f83fb539-2eee-4087-8ad6-81a4e66da041")
 		)
 		(pin "2"
-			(uuid "3fb4b16d-ccc4-49ee-b73a-b121742859d7")
+			(uuid "2a6c60ea-bc04-4040-a61b-86af655fed88")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6043,7 +6043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1c4038e5-02e3-4e20-85e8-34610a3e2baf")
+		(uuid "2cef4f70-4c13-4a71-8fb6-214fe8286674")
 		(property "Reference" "R16"
 			(at 349 180 0)
 			(show_name no)
@@ -6106,10 +6106,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f06d163c-84fa-4ebb-b71c-1e086cca780f")
+			(uuid "62574318-8b71-439c-b8e5-bd24e572d5eb")
 		)
 		(pin "2"
-			(uuid "239bb0db-5be3-44a4-9ce4-1286daf68d56")
+			(uuid "7333f69a-4990-4e64-97f2-b5ce56a95ccd")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6131,7 +6131,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c9c9a3b5-1044-4531-8eca-3b6c0948292d")
+		(uuid "b34fceb4-fa7e-4f79-ba20-61666975b3d8")
 		(property "Reference" "D5"
 			(at 349 204 0)
 			(show_name no)
@@ -6194,10 +6194,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "266b196c-59df-4d3b-a48c-6afe334dacc4")
+			(uuid "57ca1a20-f098-4300-b75b-6c5909d241f1")
 		)
 		(pin "2"
-			(uuid "d1fe8a1f-cdb2-46ec-9d97-ae56df98656f")
+			(uuid "b67c2362-478c-41d4-bf36-2fba939c50a3")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6219,7 +6219,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "76b03e30-1ece-43ac-af89-d87253f4b788")
+		(uuid "8cba163b-9519-4a65-8dec-1d701f2acce4")
 		(property "Reference" "R17"
 			(at 349 196 0)
 			(show_name no)
@@ -6282,10 +6282,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c07e3f0-1426-40a3-b51a-51b5e6e04d9f")
+			(uuid "21f94e7a-bfa9-47c5-90e8-05a03c0ae90b")
 		)
 		(pin "2"
-			(uuid "13914ca6-1b66-426d-b470-718458ab548b")
+			(uuid "73eb2f6c-f8ea-4d60-8634-0aeeb1aa4c04")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6307,7 +6307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "17bc6084-a5cf-4fe0-a15c-ff8ca22be5e4")
+		(uuid "6b4ceec9-65ee-4f31-b293-4f0ab8c13912")
 		(property "Reference" "H1"
 			(at 144 150 0)
 			(show_name no)
@@ -6370,7 +6370,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "346c1bcc-7c12-4b89-9a49-7ea3c63c4c53")
+			(uuid "bc8d79e0-1ec5-498f-8902-fc956768eb7f")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6392,7 +6392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cfb13932-4ae1-401a-be4f-312dde631a8d")
+		(uuid "3be2e7dc-81d0-4f6c-bfd2-bcbc1aa98ecf")
 		(property "Reference" "H2"
 			(at 159 150 0)
 			(show_name no)
@@ -6455,7 +6455,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "da01ad6c-f49f-4955-958d-50b33621b64a")
+			(uuid "2325116d-e49c-4815-9fcb-ee7bf9c5d648")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6477,7 +6477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "33cc8cef-44bc-4f92-8f0f-d1510d033365")
+		(uuid "9de3b702-67aa-4a14-b3d2-d5baed6ada24")
 		(property "Reference" "#FLG00"
 			(at 180 20 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -6494,7 +6494,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "5c289e03-86fa-4ed5-bb6e-d367a378a36b")
+			(uuid "01c9edf5-ac5e-474d-b995-a85455df2473")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6516,7 +6516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "55539d0a-8fff-4e29-adc1-72f4fbbb8006")
+		(uuid "0ffe7dae-2078-4cc0-99c0-279096634484")
 		(property "Reference" "#FLG01"
 			(at 195 20 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -6533,7 +6533,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f804613b-aa07-470d-8121-b18f62bd9133")
+			(uuid "c0ac08f9-1825-4c51-a7a0-a998c3d878c2")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6555,7 +6555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "320bb1c3-7a90-4c4e-a31a-a07bf491f810")
+		(uuid "cc43296f-47c9-4d82-8e27-1b851a44f166")
 		(property "Reference" "#FLG02"
 			(at 210 20 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -6572,7 +6572,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "4fa47e77-1026-410b-a85f-db64a6a9728d")
+			(uuid "d84b12eb-9bd5-4b50-a2a3-397b11ad8d1c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6594,7 +6594,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "28af8554-9909-432d-9377-08695a38ae8f")
+		(uuid "a9cf113f-2c8e-4e3a-b29a-7794bd308ac8")
 		(property "Reference" "#FLG03"
 			(at 225 20 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -6611,7 +6611,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f37ff2fd-1b46-4909-8654-30dd6d038ba9")
+			(uuid "abfdbeca-f352-4f4a-9cd5-afccfca369c3")
 		)
 		(instances
 			(project "EFurnace-Controller"
