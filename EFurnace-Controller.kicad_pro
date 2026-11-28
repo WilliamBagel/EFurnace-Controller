@@ -517,46 +517,23 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.3,
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "+3.3V",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.2,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.3,
-        "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "+5V",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.2,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.3,
-        "diff_pair_width": 0.2,
+        "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.2,
+        "track_width": 0.4,
         "tuning_profile": "",
         "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_drill": 0.3,
+        "wire_width": 6
       },
       {
         "bus_width": 12,
@@ -567,9 +544,9 @@
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Power",
+        "name": "HighCurrent",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2147483647,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.8,
         "tuning_profile": "",
@@ -578,18 +555,23 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.3,
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
+        "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "VIN",
+        "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.2,
+        "track_width": 0.5,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -597,11 +579,35 @@
     },
     "net_colors": {},
     "netclass_assignments": {
-      "/VIN": [
+      "+3.3V": [
+        "Power"
+      ],
+      "+5V": [
+        "HighCurrent"
+      ],
+      "/+5V_BUCK": [
+        "HighCurrent"
+      ],
+      "/MANUAL_SW_IN": [
+        "Power"
+      ],
+      "/SSR1_MINUS": [
+        "Power"
+      ],
+      "/SSR2_MINUS": [
+        "Power"
+      ],
+      "/SW": [
+        "HighCurrent"
+      ],
+      "GND": [
+        "GND"
+      ],
+      "VBUS": [
         "Power"
       ],
       "VIN": [
-        "Power"
+        "HighCurrent"
       ]
     },
     "netclass_patterns": []
@@ -779,7 +785,7 @@
         "uuid": "814b2c39-5b39-4809-bf79-e9775b8ddbae"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-25,C1-2,D1-3,H1-4,J1-9,L1,Q1-3,R1-8,U1-2,V1",
+    "used_designators": "#FLG1-4,#PWR1-41,C1-5,C8-18,D1-9,H1-2,J1-11,L1,Q1-3,R1-28,SW1-2,U1-5",
     "variants": []
   },
   "sheets": [
