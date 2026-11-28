@@ -35,1651 +35,2476 @@
 		(at 22 32 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "9c2fcb15-d64c-4b3f-8979-b800ba15b2a4")
+		(uuid "0a2d007c-3be5-4720-8e96-26d7cb33025b")
 	)
-	(text "USB-C + 3V3 LDO (flash / OTA)"
+	(text "USB-C + 3V3 LDO"
 		(exclude_from_sim no)
-		(at 26 98 0)
+		(at 187 32 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "e4ef3f80-2cc2-4d64-a34c-0fd22d668f3a")
+		(uuid "28a0271a-5a88-47dd-bd82-7ba5a91144ac")
 	)
-	(text "ESP32-C3-MINI-1U (1U = ext. antenna)"
+	(text "ESP32-C3-MINI-1U"
 		(exclude_from_sim no)
-		(at 150 58 0)
+		(at 22 134 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "0334591b-e7a5-448d-988e-7f94733c5226")
+		(uuid "bb3b5978-331a-4a18-89de-9c077b681e40")
 	)
-	(text "THERMOCOUPLE  MAX31855KASA+"
+	(text "THERMOCOUPLE MAX31855KASA+"
 		(exclude_from_sim no)
-		(at 22 172 0)
+		(at 182 134 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "92f1a8be-0cc2-421e-bff5-1e1391caab0f")
+		(uuid "13131187-1a37-4d1c-a0ba-ee58286c626f")
 	)
 	(text "HEATER CONTROL (series-AND low-side)"
 		(exclude_from_sim no)
-		(at 150 182 0)
+		(at 22 229 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "2e650966-a1df-473b-93f1-b7c012045702")
+		(uuid "1e2ff80b-b139-42b9-a374-4567880e7b07")
 	)
 	(text "BREAKOUT + STATUS LEDs"
 		(exclude_from_sim no)
-		(at 282 172 0)
+		(at 212 217 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "047c68d1-02e6-4736-b764-bfb81ff08fb2")
+		(uuid "8cb28f4b-9b6e-4365-9eb8-c94fc963d107")
 	)
-
+	(wire
+		(pts
+			(xy 48.62 43.46) (xy 83.3 43.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "026be85a-af18-4856-9476-bc8e6f5385a0")
+	)
+	(wire
+		(pts
+			(xy 68 43.46) (xy 68.0 54.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5cff6ef-c747-4084-8502-7369a8cbd529")
+	)
+	(wire
+		(pts
+			(xy 26 80.0) (xy 30.92 80.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "359aa26c-99ba-4562-851d-ae98c3f8ea07")
+	)
+	(wire
+		(pts
+			(xy 26 80.0) (xy 26 43.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "928f109c-d537-458f-9b2c-4418a8ead6a9")
+	)
+	(wire
+		(pts
+			(xy 26 43.46) (xy 48.62 43.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b223757-22be-4b64-af89-00dbb3010284")
+	)
+	(wire
+		(pts
+			(xy 24 43.46) (xy 26 43.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00313f96-0c09-4f1c-8766-b3441af9747a")
+	)
+	(wire
+		(pts
+			(xy 30.92 84) (xy 160 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48aec21d-c1f1-4f75-9cb8-0266efd2fda4")
+	)
+	(wire
+		(pts
+			(xy 30.92 82.54) (xy 30.92 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52e7df95-8a5c-4462-843d-b860d0bc03ac")
+	)
+	(wire
+		(pts
+			(xy 48.62 48.54) (xy 48.62 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b062ed11-d863-45a6-a8ff-e3d63d00d054")
+	)
+	(wire
+		(pts
+			(xy 68.0 61.81) (xy 68.0 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e32cd4e6-4598-4935-bfe8-f4ee975f4b9b")
+	)
+	(wire
+		(pts
+			(xy 83.3 48.54) (xy 83.3 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8abf414-94c2-4320-8896-c444bf2574bb")
+	)
+	(wire
+		(pts
+			(xy 96.0 53.62) (xy 96.0 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc8d7f26-7df0-4848-9f56-7bbc38e37906")
+	)
+	(wire
+		(pts
+			(xy 127.81 60.0) (xy 127.81 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fda80d4-e6be-4e02-a716-c4ff01f03f8d")
+	)
+	(wire
+		(pts
+			(xy 144.0 49.81) (xy 144.0 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f4769d-8dfc-4b49-bfcd-0f7ab54378cb")
+	)
+	(wire
+		(pts
+			(xy 154.0 61.81) (xy 154.0 84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4322f044-93a0-4940-b4fe-facaaa04d33f")
+	)
+	(wire
+		(pts
+			(xy 108.7 48.54) (xy 120.19 48.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "479faf28-1978-44d8-9df4-6a66f0c18bb1")
+	)
+	(wire
+		(pts
+			(xy 120.19 48.54) (xy 120.19 60.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80eb58ef-f987-4ca7-a1ef-2ecd48876775")
+	)
+	(wire
+		(pts
+			(xy 124.0 49.81) (xy 124 48.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7fe069e-5ae9-46f4-b1ba-2da6be34075b")
+	)
+	(wire
+		(pts
+			(xy 124 48.54) (xy 124.0 49.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d01f5ab-e1ad-49dc-a1ec-4f3759d2a0dc")
+	)
+	(wire
+		(pts
+			(xy 124 48.54) (xy 120.19 48.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ce6d52-4118-4c99-addd-fd845d69f4a2")
+	)
+	(wire
+		(pts
+			(xy 108.7 40) (xy 154 40)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58e1fc79-47be-43cb-99c6-5a7ef99c5b56")
+	)
+	(wire
+		(pts
+			(xy 108.7 43.46) (xy 108.7 40)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73d704e-e187-4da4-8345-0a869165e386")
+	)
+	(wire
+		(pts
+			(xy 124.0 42.19) (xy 124.0 40)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2118e51-1aca-4f4a-9b9d-81fbfc346b73")
+	)
+	(wire
+		(pts
+			(xy 144.0 42.19) (xy 144.0 40)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a9ab8bd-2f45-4f20-b86d-4d3767434490")
+	)
+	(wire
+		(pts
+			(xy 154.0 54.19) (xy 154.0 40)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c7d5af-9058-4364-b3b4-f762669f4e1e")
+	)
+	(polyline
+		(pts
+			(xy 20 28) (xy 182 28) (xy 182 92) (xy 20 92) (xy 20 28)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8f8ae74b-c0cc-49f6-a5b1-e09622227fff")
+	)
+	(wire
+		(pts
+			(xy 224.24 33.76) (xy 256.38 33.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9139bda-fcc8-4b7c-91ba-69589175da8d")
+	)
+	(wire
+		(pts
+			(xy 256.38 33.76) (xy 256.38 46.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c38596-71d0-4def-90d8-5cd902bf895d")
+	)
+	(wire
+		(pts
+			(xy 256.38 46.46) (xy 256.38 49.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b4efd35-c1c9-47e1-93c5-6dfdfcce1531")
+	)
+	(wire
+		(pts
+			(xy 247 33.76) (xy 247.0 72.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "973679d9-12fc-48ce-a7b8-119e37e84e73")
+	)
+	(wire
+		(pts
+			(xy 224.24 38.84) (xy 237 38.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc756e1f-2826-4ef6-9858-ae245ce46f04")
+	)
+	(wire
+		(pts
+			(xy 237 38.84) (xy 237.0 56.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b29f7026-3f18-462e-ae6a-67dc478cb183")
+	)
+	(wire
+		(pts
+			(xy 224.24 41.38) (xy 245 41.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa41f50-3839-48cf-b650-1fa0ca6197c3")
+	)
+	(wire
+		(pts
+			(xy 245 41.38) (xy 245.0 56.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4bc0be5-08a3-425f-99a4-90267ddf1f13")
+	)
+	(wire
+		(pts
+			(xy 224.24 51.54) (xy 224.24 54.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f43fc26-18b0-4cf8-af2e-c050e03086ef")
+	)
+	(wire
+		(pts
+			(xy 224.24 46.46) (xy 224.24 49.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26262d26-36ed-4ce7-9ba3-f8a817454bf1")
+	)
+	(wire
+		(pts
+			(xy 201.38 71.86) (xy 209.0 71.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dc65e17-c484-4439-92a4-613e5f830ff4")
+	)
+	(wire
+		(pts
+			(xy 201.38 86) (xy 275 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac6a95c4-8b21-4751-bf5d-aa2fd53dd06b")
+	)
+	(wire
+		(pts
+			(xy 209.0 71.86) (xy 209.0 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "106385f7-0c6d-4664-90a1-01c11e270d41")
+	)
+	(wire
+		(pts
+			(xy 264.0 56.62) (xy 264.0 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd7402a5-675e-4032-8601-2f1cd1ab7703")
+	)
+	(wire
+		(pts
+			(xy 247.0 79.81) (xy 247.0 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "817fd459-e841-4c15-9a6f-6ca1324d04a5")
+	)
+	(wire
+		(pts
+			(xy 275.0 63.81) (xy 275.0 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "989463e8-8a31-4ceb-81b2-9a01f216d20d")
+	)
+	(wire
+		(pts
+			(xy 237.0 63.81) (xy 237.0 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8f7f60e-8fd8-4774-a70b-a512bdd45841")
+	)
+	(wire
+		(pts
+			(xy 245.0 63.81) (xy 245.0 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf13548-5c93-4737-a777-5711a5868ae9")
+	)
+	(wire
+		(pts
+			(xy 271.62 46.46) (xy 271.62 52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0365790-5476-48b5-bd36-aa72d19255a4")
+	)
+	(wire
+		(pts
+			(xy 271.62 52) (xy 284.81 52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdde3dc0-448c-4bca-86d5-bf53406ac03b")
+	)
+	(wire
+		(pts
+			(xy 284.81 52) (xy 284.81 46.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e71128ff-321b-4c03-8da5-b95085bb9d5b")
+	)
+	(wire
+		(pts
+			(xy 275 52) (xy 275.0 56.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3901a217-bad6-499b-abc0-c94c2dd58632")
+	)
+	(wire
+		(pts
+			(xy 277.19 46.0) (xy 277.19 38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a04fbc49-29d2-4a59-92ae-03478811466c")
+	)
+	(polyline
+		(pts
+			(xy 185 28) (xy 309 28) (xy 309 94) (xy 185 94) (xy 185 28)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c6793c3f-9a11-46ec-9ff3-bf642b00a439")
+	)
+	(wire
+		(pts
+			(xy 59 145) (xy 59 172.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcb569d7-20a4-4a16-92cd-9a2dafcabe36")
+	)
+	(wire
+		(pts
+			(xy 64.0 145.0) (xy 59 145.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28d24a63-8772-42f3-b91b-e4a17e2c7d2a")
+	)
+	(wire
+		(pts
+			(xy 64.0 147.5) (xy 59 147.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec39030-9990-4b52-ab9d-81ec1d246384")
+	)
+	(wire
+		(pts
+			(xy 64.0 150.0) (xy 59 150.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6e788ce-333f-47c3-b871-eaf69c30305e")
+	)
+	(wire
+		(pts
+			(xy 64.0 152.5) (xy 59 152.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a0244e-324e-4f2a-8175-ed36d2c242ec")
+	)
+	(wire
+		(pts
+			(xy 64.0 155.0) (xy 59 155.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7d6bc08-5f69-4ea8-96c3-bf5bef149900")
+	)
+	(wire
+		(pts
+			(xy 64.0 160.0) (xy 59 160.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4add7c9-b0f8-4597-b7fd-2f96562a3f11")
+	)
+	(wire
+		(pts
+			(xy 64.0 165.0) (xy 59 165.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d53a8ec3-3625-485c-a966-c23275c8afc2")
+	)
+	(wire
+		(pts
+			(xy 64.0 167.5) (xy 59 167.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a547f304-a37a-4f9a-bb45-6ddb20f83199")
+	)
+	(wire
+		(pts
+			(xy 64.0 170.0) (xy 59 170.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38ee79a3-1516-4b8e-b339-9b266cffbd61")
+	)
+	(wire
+		(pts
+			(xy 64.0 172.5) (xy 59 172.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d614754a-64e2-4ac0-b0f9-6618948f4bce")
+	)
+	(wire
+		(pts
+			(xy 64.0 140.0) (xy 59 140)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a4fcc1-f4f5-44cd-828f-b2b912397262")
+	)
+	(wire
+		(pts
+			(xy 29 187) (xy 46.92 187)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6782d1d-64a5-4c9c-b05c-535a9cad3f6a")
+	)
+	(wire
+		(pts
+			(xy 46.92 187) (xy 62 187)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11b23cbc-283b-4295-bb90-3f4fe69cc470")
+	)
+	(wire
+		(pts
+			(xy 62 187) (xy 62 182.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04d33976-5758-4ba7-a837-e99c0910159a")
+	)
+	(wire
+		(pts
+			(xy 62 182.5) (xy 64.0 182.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "789658ea-7927-4a98-bf90-ad0c96bfb6bb")
+	)
+	(wire
+		(pts
+			(xy 29 202) (xy 46.92 202)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d09faf6-2cc3-4d0a-a6b0-6934607f211b")
+	)
+	(wire
+		(pts
+			(xy 132.0 173.81) (xy 128 173.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce05dfa1-3850-4dfb-8d65-000f9cead34d")
+	)
+	(wire
+		(pts
+			(xy 128 173.81) (xy 128 170)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff79871-d049-49b2-bbd4-af354cd22284")
+	)
+	(wire
+		(pts
+			(xy 128 170) (xy 119.0 170.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5413a946-9b3d-4a36-931b-81b53d0c0d10")
+	)
+	(wire
+		(pts
+			(xy 132.0 143.81) (xy 128 143.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ef85c2-e828-412b-b70c-a3493cf525e7")
+	)
+	(wire
+		(pts
+			(xy 128 143.81) (xy 128 140)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "404e55db-8757-4db1-a2d4-e7cc40a09400")
+	)
+	(wire
+		(pts
+			(xy 128 140) (xy 119.0 140.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64de6139-6553-4234-bbce-31151a63575e")
+	)
+	(wire
+		(pts
+			(xy 119.0 177.5) (xy 126 177.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "300ec0f2-e93f-48c5-bdc7-9f162ee4b7af")
+	)
+	(wire
+		(pts
+			(xy 126 177.5) (xy 126 176.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09a915ec-5851-40fd-8638-24b0f6c5fc56")
+	)
+	(wire
+		(pts
+			(xy 126 176.19) (xy 132.0 176.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb8d853b-316e-44dd-83ef-12aebd4cd10e")
+	)
+	(wire
+		(pts
+			(xy 132.0 183.81) (xy 140 183.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a8732fb-7fff-4d6f-aade-f25364e0c0f1")
+	)
+	(wire
+		(pts
+			(xy 119.0 180.0) (xy 123 180)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c283e87e-f2b1-4b69-a1ce-dc0e6db78c0a")
+	)
+	(wire
+		(pts
+			(xy 123 180) (xy 123 186.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5392426-beb8-42de-ba26-731ee242b8bd")
+	)
+	(wire
+		(pts
+			(xy 123 186.19) (xy 136.0 186.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0fb704c-351c-4274-a8e8-e680398f8886")
+	)
+	(wire
+		(pts
+			(xy 136.0 193.81) (xy 144 193.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cde76e9-98bd-4942-bb15-a7b2e2e86c7d")
+	)
+	(polyline
+		(pts
+			(xy 20 130) (xy 164 130) (xy 164 212) (xy 20 212) (xy 20 130)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "09297e73-36fc-43ee-a9ea-2fec03bf86ff")
+	)
+	(wire
+		(pts
+			(xy 258.84 146.46) (xy 224 146.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11a1af0-5849-41de-88cd-510d815a49b1")
+	)
+	(wire
+		(pts
+			(xy 224 146.46) (xy 244.0 146.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a227946a-1a55-45dc-8f98-18b34eb42c70")
+	)
+	(wire
+		(pts
+			(xy 224 146.46) (xy 224.0 145.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a10730dc-9929-418a-aaed-235ebbb924bb")
+	)
+	(wire
+		(pts
+			(xy 258.84 151.54) (xy 224 151.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d57df0d-42af-46d5-87d8-0f57ba8c63a3")
+	)
+	(wire
+		(pts
+			(xy 224 151.54) (xy 244.0 151.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "033455c0-0420-474d-957c-d351507148ad")
+	)
+	(wire
+		(pts
+			(xy 224.0 152.81) (xy 224 151.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4e15f11-1366-4e13-9274-4f214becd8f4")
+	)
+	(wire
+		(pts
+			(xy 244.0 154.08) (xy 252 154.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdd30adb-7d1d-416a-a448-156e81011c52")
+	)
+	(wire
+		(pts
+			(xy 252 154.08) (xy 252 179)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0289e28f-416d-46b5-bfd3-127638529599")
+	)
+	(wire
+		(pts
+			(xy 252 179) (xy 193.92 179.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "243e723d-1863-40e0-8cf6-e5feea71e832")
+	)
+	(wire
+		(pts
+			(xy 244.0 159.16) (xy 256 159.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc16129-8e31-40cc-b074-ffafce00fa96")
+	)
+	(wire
+		(pts
+			(xy 256 159.16) (xy 256 181.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c95f7e2-5b0b-42fa-9474-be214fa71ca8")
+	)
+	(wire
+		(pts
+			(xy 256 181.54) (xy 193.92 181.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32ca8113-ff58-423a-a7a5-f46764f87588")
+	)
+	(polyline
+		(pts
+			(xy 180 130) (xy 318 130) (xy 318 190) (xy 180 190) (xy 180 130)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5e2163dc-ef5d-48f0-8c47-e699ccdbf3fa")
+	)
+	(wire
+		(pts
+			(xy 34.0 241.81) (xy 34 243)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f66a780-ad77-4bd1-bda0-c44b9916f641")
+	)
+	(wire
+		(pts
+			(xy 34 243) (xy 68.92 243.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6685536-e159-4eb5-a794-f10b79bbfb27")
+	)
+	(wire
+		(pts
+			(xy 49 243) (xy 49.0 244.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20e40a2b-d826-439f-91ce-9d90f3c77532")
+	)
+	(wire
+		(pts
+			(xy 134.0 241.81) (xy 134 243)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c292309-5cd7-4c00-bafa-712092a3c35a")
+	)
+	(wire
+		(pts
+			(xy 134 243) (xy 98.92 243.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c998dabb-787f-4593-b3a4-1ef9a1bcc5f6")
+	)
+	(wire
+		(pts
+			(xy 119 243) (xy 119.0 244.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68fb42f8-f34e-4e35-91ea-61fab3eeee39")
+	)
+	(wire
+		(pts
+			(xy 106.54 237.92) (xy 106.54 231)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f91ff7e0-53a6-46a9-91a3-6dfc86ccc7d3")
+	)
+	(wire
+		(pts
+			(xy 106.54 231) (xy 82 231)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f8d628e-96c9-4a76-9f33-d4b546234606")
+	)
+	(wire
+		(pts
+			(xy 82 231) (xy 82 248.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82e4e586-a598-43fb-b7c2-507d6170f831")
+	)
+	(wire
+		(pts
+			(xy 82 248.08) (xy 76.54 248.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbd716df-ddab-4b30-b6f3-43825a2d3b35")
+	)
+	(wire
+		(pts
+			(xy 76.54 237.92) (xy 59 237.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579d0054-e501-4433-98bb-f216311d664d")
+	)
+	(wire
+		(pts
+			(xy 59 237.92) (xy 59 270.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d8189c5-d93d-4f15-bf5a-d14ed587643c")
+	)
+	(wire
+		(pts
+			(xy 59 270.54) (xy 128.92 270.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72f254a-d539-4352-83e8-faec8e62d95a")
+	)
+	(wire
+		(pts
+			(xy 49 258) (xy 119 258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "951919a0-d472-454c-80e7-af4114e63d76")
+	)
+	(wire
+		(pts
+			(xy 49.0 251.81) (xy 49.0 258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bdc4fe-cf46-4bb4-ba8d-29b077b3e1fc")
+	)
+	(wire
+		(pts
+			(xy 119.0 251.81) (xy 119.0 258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "615cc048-fea7-45c8-8a22-243f4d8c155b")
+	)
+	(wire
+		(pts
+			(xy 106.54 248.08) (xy 106.54 258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7788b121-4a38-4630-b79a-0ac0b76ad995")
+	)
+	(polyline
+		(pts
+			(xy 20 225) (xy 194 225) (xy 194 279) (xy 20 279) (xy 20 225)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1232c43b-ccb1-4ae8-9775-b0d70004d9c0")
+	)
+	(wire
+		(pts
+			(xy 212.0 233.81) (xy 228 233.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2177f4f7-7b4e-43f7-b8a9-fdbde6b98954")
+	)
+	(wire
+		(pts
+			(xy 228 233.81) (xy 228 237.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8e1cdd7-9f12-4a72-a42f-dc74f7f8f7a3")
+	)
+	(wire
+		(pts
+			(xy 228 237.0) (xy 225.81 237.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4359e3c9-ed2e-47aa-b719-0482f18395fa")
+	)
+	(wire
+		(pts
+			(xy 212.0 253.81) (xy 228 253.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaed4ba9-e1ac-41e1-9cee-82d776f55e5a")
+	)
+	(wire
+		(pts
+			(xy 228 253.81) (xy 228 257.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d28cd79-ccf9-42fd-96fe-a50cfcdcd289")
+	)
+	(wire
+		(pts
+			(xy 228 257.0) (xy 225.81 257.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d349ae7-312b-4631-b93d-6d9e913f6459")
+	)
+	(wire
+		(pts
+			(xy 212.0 273.81) (xy 228 273.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3487ee1-9a83-46de-810b-f7619c28c0f9")
+	)
+	(wire
+		(pts
+			(xy 228 273.81) (xy 228 277.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2bd269c-28f7-4ad2-a68c-8e0d69720399")
+	)
+	(wire
+		(pts
+			(xy 228 277.0) (xy 225.81 277.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63652c6c-a2d1-48e1-941d-cafa14277213")
+	)
+	(polyline
+		(pts
+			(xy 210 225) (xy 286 225) (xy 286 289) (xy 210 289) (xy 210 225)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d230b814-0e4d-470f-a828-f2ca24a63d9a")
+	)
+	(junction
+		(at 29 187)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13a556da-3f47-4355-9b66-15867cf63b39")
+	)
+	(junction
+		(at 29 202)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad2e1a52-c8de-4a4b-bd9a-09d921852e5e")
+	)
+	(junction
+		(at 30.92 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7ad93fd-3272-4cc7-9492-92469dc64c97")
+	)
+	(junction
+		(at 39 187)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e8aafdb-f7a7-46b3-8e22-dff8db7cefc9")
+	)
+	(junction
+		(at 48.62 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50008f85-b361-44ad-b176-70557800bb2c")
+	)
+	(junction
+		(at 49 243)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21e4c149-408b-4e24-aa53-e95d8f7d3c03")
+	)
+	(junction
+		(at 49.0 258)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a28ab48d-6471-4f51-9d3d-fbd1f6f913a2")
+	)
+	(junction
+		(at 59 145.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94dd001a-467c-4223-b3ff-bd21781c5bc5")
+	)
+	(junction
+		(at 59 147.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6516fc64-9f7f-41df-995c-7933d8a5b191")
+	)
+	(junction
+		(at 59 150.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12622c16-a6e1-499e-a09f-1651ccfbcb6c")
+	)
+	(junction
+		(at 59 152.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e05e916-bed5-4678-8426-cb0cfb2a15b0")
+	)
+	(junction
+		(at 59 155.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8047b85-048c-474b-b371-4360d3a99505")
+	)
+	(junction
+		(at 59 160.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3bf918d-b0f3-438d-b134-07ab7f786ad2")
+	)
+	(junction
+		(at 59 165.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39783d5f-f013-4902-86d3-82dec07ad950")
+	)
+	(junction
+		(at 59 167.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "48196691-d23c-4044-8122-21cc95b57d07")
+	)
+	(junction
+		(at 59 170.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ccd315f-6c22-48de-9834-1fe589997074")
+	)
+	(junction
+		(at 59 172.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "722490d0-466c-471b-b072-e09de1d2c6cf")
+	)
+	(junction
+		(at 68 43.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abb11e3f-448b-40e5-8c62-bc52c3bfa645")
+	)
+	(junction
+		(at 68.0 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce398a35-12b4-4995-aa0d-e9f70ac828ed")
+	)
+	(junction
+		(at 83.3 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cee452ab-4e0d-4c10-85d4-ecb165cc2622")
+	)
+	(junction
+		(at 96.0 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d75201d7-f676-4c3f-9860-25d90e5f286d")
+	)
+	(junction
+		(at 106.54 258)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "202d313c-b939-4ffb-97e2-30e5baf5afcb")
+	)
+	(junction
+		(at 108.7 40)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2943cf9-df0f-459c-b2e0-d2e5c59de832")
+	)
+	(junction
+		(at 119 243)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "206dfb96-2d0c-4448-b8b5-38920a675292")
+	)
+	(junction
+		(at 119.0 258)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1729240-5af6-41e5-9863-2669c84933a4")
+	)
+	(junction
+		(at 120.19 48.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff6f1952-dfe6-4a81-bc76-3ab74516f00c")
+	)
+	(junction
+		(at 124.0 40)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15eff068-214a-4b53-b627-9ba4fab188e7")
+	)
+	(junction
+		(at 124 48.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee31d589-9b6a-415c-b8ee-d4414d59bb57")
+	)
+	(junction
+		(at 127.81 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc484f6c-f594-4396-9ff7-9e81d2f5ff90")
+	)
+	(junction
+		(at 144.0 40)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbe4d56b-b5f3-4663-b94c-b2a11d02fb65")
+	)
+	(junction
+		(at 144.0 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4594d009-63c4-4087-9eda-e703c9fb30c0")
+	)
+	(junction
+		(at 154.0 40)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac69ab3a-eb0c-4be0-9c44-92168ee5494c")
+	)
+	(junction
+		(at 154.0 84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36088118-2bed-4b5c-896f-ad21eaf1030c")
+	)
+	(junction
+		(at 209.0 86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edd79677-c9ca-4adf-8018-b2393f6c47b2")
+	)
+	(junction
+		(at 237.0 86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "508c34cb-97a9-4c96-83ed-909102c1797c")
+	)
+	(junction
+		(at 244 146.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a57f3a9c-8176-45dc-8355-dd6a708510d9")
+	)
+	(junction
+		(at 244 151.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21c1af3e-4e3d-492b-8af1-2abfb537f353")
+	)
+	(junction
+		(at 245.0 86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f094fba-9ae2-4691-87bf-addf12085296")
+	)
+	(junction
+		(at 247 33.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24b05f29-96a1-4c71-b510-5914fcd5ab67")
+	)
+	(junction
+		(at 247.0 86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da630ad6-8ca7-4ad1-866d-912ad35934db")
+	)
+	(junction
+		(at 264.0 86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4af083fc-fabc-4899-8ff2-4c68f85a4eed")
+	)
+	(junction
+		(at 275 52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3536bfed-afba-4726-bcf1-2b20ee9ba4ea")
+	)
+	(junction
+		(at 275.0 86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be55251f-e027-4f3b-96dc-13b0074b68af")
+	)
 	(label "VIN"
-		(at 35.62 42.46 0)
+		(at 26 43.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b9bc8cb6-22e9-48c5-975a-6de5b4f4e0bd")
+		(uuid "219fe7ba-ea62-4db0-80da-223903f42b91")
 	)
 	(label "GND"
-		(at 35.62 47.54 0)
+		(at 30.92 84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "3c38a7cb-604e-483f-808f-d18fff8df668")
-	)
-	(label "VIN"
-		(at 22.92 84.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "116ad3c2-5827-4c96-a07f-7f820b0f7f2b")
-	)
-	(label "GND"
-		(at 22.92 86.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a99ed26b-cd1e-4983-94f9-bc0631d1df1d")
-	)
-	(label "VIN"
-		(at 72.3 42.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9da76a7e-c86a-4f55-ba34-479e59aecd7a")
+		(uuid "73588e4f-1de6-4e7b-87d8-5ef14edd9728")
 	)
 	(label "SW"
-		(at 97.7 47.54 0)
+		(at 114 48.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "dbfe9040-5c11-4ec2-a179-fcbb1d456a48")
-	)
-	(label "GND"
-		(at 85.0 52.62 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8426eb59-eb67-41f7-bd33-afd0c1f47a7e")
+		(uuid "3e488364-8492-4b39-8202-74b89e97f39a")
 	)
 	(label "+3.3V"
-		(at 97.7 42.46 0)
+		(at 152 40 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "98bdba31-eaa4-469a-b5b9-28cd0cc7b66e")
-	)
-	(label "GND"
-		(at 72.3 47.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6487d8e2-ec42-4a19-96a2-f7d46ea7a727")
-	)
-	(label "SW"
-		(at 115.0 41.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c222595-7ec0-4d2e-8790-82c7f4ea0add")
-	)
-	(label "+3.3V"
-		(at 115.0 48.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "94c6c8dd-e427-403d-adb5-4f62c2614aeb")
-	)
-	(label "SW"
-		(at 111.19 64.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a1b390c3-e815-4ead-ae3c-2022f46ac4ad")
-	)
-	(label "GND"
-		(at 118.81 64.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9a10ba87-1bdb-46cd-8261-580355ccaa0a")
-	)
-	(label "VIN"
-		(at 52.0 58.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "176bf267-d723-471d-91ac-a9f23885e2cd")
-	)
-	(label "GND"
-		(at 52.0 65.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1ae1a01c-b85a-4572-8b99-5b667f20ebf8")
-	)
-	(label "+3.3V"
-		(at 145.0 56.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3464e27a-01be-4628-8293-1d6361bf22c9")
-	)
-	(label "GND"
-		(at 145.0 63.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c6b0fae9-c56e-4689-9e96-e749cd0b27f6")
-	)
-	(label "+3.3V"
-		(at 145.0 40.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2272d643-6032-44ef-9b5b-fdff9f70e807")
-	)
-	(label "GND"
-		(at 145.0 47.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b235ee66-01fc-4d30-a6bb-8f80e3e83cea")
-	)
-	(label "GND"
-		(at 40.0 142.86 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c49fcb75-edc6-4782-9c03-d9dddb8ed887")
+		(uuid "e91d2afc-11af-4d08-9c20-29f3e8591363")
 	)
 	(label "VBUS"
-		(at 55.24 104.76 0)
+		(at 231 33.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f7949e4e-c5d4-4751-8944-a869c370cf41")
+		(uuid "7f6f19ac-e1af-426a-9cd9-051398b3eb26")
 	)
 	(label "CC1"
-		(at 55.24 109.84 0)
+		(at 231 38.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "702be655-03dc-41a5-b429-6c829d56b743")
-	)
-	(label "USB_DP"
-		(at 55.24 122.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7336fb09-dc8e-453a-9342-b155e6876f75")
-	)
-	(label "USB_DM"
-		(at 55.24 117.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ef520400-9920-45b8-b6c7-032fe5746db2")
+		(uuid "9ca2dec9-fce3-41f5-996d-20dc1cf3c176")
 	)
 	(label "CC2"
-		(at 55.24 112.38 0)
+		(at 231 41.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "ab786482-6fef-4e62-9354-dc71262ac3af")
+		(uuid "fdea5950-4da1-4489-9e22-52e03ac502db")
 	)
 	(label "USB_DP"
-		(at 55.24 125.08 0)
+		(at 224.24 52.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a849af56-db49-44ab-b3af-03a9720cb539")
+		(uuid "8f3d1304-cc36-4637-8d8a-57851201dc06")
 	)
 	(label "USB_DM"
-		(at 55.24 120.0 0)
+		(at 224.24 47.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "01412300-7978-44d2-baa9-d9ed9dc80f82")
+		(uuid "ce493837-79c0-44b4-90c0-2dfb1854547a")
 	)
 	(label "GND"
-		(at 32.38 142.86 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3d62999c-eb5c-4230-8d3f-7e0db071d202")
-	)
-	(label "CC1"
-		(at 82.0 98.19 90)
+		(at 201.38 86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "6567693b-1a10-43b6-a7cf-3c6cdb28ed5e")
-	)
-	(label "GND"
-		(at 82.0 105.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "31e1b687-51b6-405d-a913-13968ab6cf61")
-	)
-	(label "CC2"
-		(at 92.0 98.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f248db0b-d6a2-4811-9025-04b623fbb352")
-	)
-	(label "GND"
-		(at 92.0 105.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7023824a-4f48-42ef-9485-c97b6f6f7963")
-	)
-	(label "VBUS"
-		(at 114.38 99.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ffae242e-edd7-454e-b580-e22986b716f2")
-	)
-	(label "GND"
-		(at 122.0 109.62 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "636a01b6-502a-4fcb-9b59-a0e51ed91a1a")
-	)
-	(label "VBUS"
-		(at 114.38 102.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a4fb823-9378-4c9e-b52c-fa301b1465f2")
+		(uuid "fb717853-2eaf-40a9-9503-47f26c3c9f8f")
 	)
 	(label "LDO_OUT"
-		(at 129.62 99.46 0)
+		(at 271.62 52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "ab34fab8-ede2-4466-b574-dba33e69b4da")
+		(uuid "a42e335c-fdef-4db4-ac43-afa6c881c6fe")
 	)
 	(label "+3.3V"
-		(at 141.19 102.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bd6dcf7c-18ad-45bf-b5ac-ec8c11285ea1")
-	)
-	(label "LDO_OUT"
-		(at 148.81 102.0 0)
+		(at 277.19 38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "59fdec57-376b-4ca8-a4e7-3ab9ff7a9aec")
+		(uuid "473827a5-a3f6-45ee-b0d8-f769ff954190")
 	)
-	(label "VBUS"
-		(at 120.0 120.19 90)
+	(label "GND"
+		(at 59 150 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "98b78f0f-bc37-43be-aa13-86e240bd26c7")
-	)
-	(label "GND"
-		(at 120.0 127.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7cb6869b-2089-4e4f-93f9-a5d8407001e7")
-	)
-	(label "LDO_OUT"
-		(at 140.0 120.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5da41373-875f-4346-b42c-68dce1a13e6f")
-	)
-	(label "GND"
-		(at 140.0 127.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "31c3b8b6-a298-4b61-8f37-3506d6b97ac3")
-	)
-	(label "GND"
-		(at 175.0 75.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3caeb372-2c1a-4802-a3fe-35708dc26920")
-	)
-	(label "GND"
-		(at 175.0 77.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "033164f8-e1b9-4969-a296-d0ed0be10729")
+		(uuid "165fcb57-8145-4010-88a2-5b11d2ff60f3")
 	)
 	(label "+3.3V"
-		(at 175.0 70.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "995e0142-e2ef-4fca-a29f-08c8a29fc02a")
-	)
-	(label "IO2"
-		(at 230.0 70.0 0)
+		(at 59 140 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "cf2c968a-aec9-402d-9015-768628c7093e")
+		(uuid "04e92df7-531b-4024-b9fd-01f2947561ca")
 	)
-	(label "HEAT_PWM"
-		(at 230.0 72.5 0)
+	(label "+3.3V"
+		(at 24.0 151.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "ac057dd8-9e81-4624-b84f-d4212f86196d")
+		(uuid "48fdad82-42a4-47e1-a3dd-774b0d038251")
+	)
+	(label "GND"
+		(at 24.0 158.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f72d355f-e1e6-4844-8ab4-aec48f3b3d0a")
+	)
+	(label "+3.3V"
+		(at 34.0 151.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a0783d83-d5f2-4b7a-92e9-24893181650e")
+	)
+	(label "GND"
+		(at 34.0 158.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "015f4b22-34b3-4be9-b972-64aaac93629c")
+	)
+	(label "GND"
+		(at 39.0 194.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9acff366-161c-4487-8cb0-cad1156331e9")
 	)
 	(label "EN"
-		(at 175.0 112.5 90)
+		(at 32 187 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "304a0c79-e36f-4912-a3ac-c8a1be0ac7ad")
+		(uuid "62f44eec-027f-4feb-86fc-b0bdae81cdc8")
+	)
+	(label "+3.3V"
+		(at 29 179.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "75f873a9-67be-48df-8f29-f208bd6671e2")
 	)
 	(label "GND"
-		(at 175.0 80.0 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7e280699-b579-4947-9550-6f1b5b9f01fe")
-	)
-	(label "IO0"
-		(at 230.0 77.5 0)
+		(at 57.08 187.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "1bf73f21-a9d5-4ddf-aad7-d1907a6a00ba")
+		(uuid "ecf43514-aab3-4fa9-9229-46573228ca1d")
 	)
-	(label "IO1"
-		(at 230.0 80.0 0)
+	(label "+3.3V"
+		(at 29 194.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a04e0a51-405e-41db-8888-5d4449ed082a")
+		(uuid "f492b2b4-45c8-4446-9853-43745dc689fb")
+	)
+	(label "BOOT"
+		(at 46.92 202.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4a235e1-dfc8-4ad8-a821-14a4ea8017ca")
 	)
 	(label "GND"
-		(at 175.0 82.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "60fc968a-ef68-4397-adef-93c4fc9fe832")
-	)
-	(label "IO10"
-		(at 230.0 85.0 0)
+		(at 57.08 202.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "538a1581-a985-4f68-89b8-2417f3f60beb")
-	)
-	(label "TC_SCK"
-		(at 230.0 90.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "11fb8d84-5c94-4679-8b5b-8fd461bdd3c0")
-	)
-	(label "TC_SO"
-		(at 230.0 92.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "28c21631-c1e3-4b4f-9606-cda69e7477a2")
-	)
-	(label "TC_CS"
-		(at 230.0 95.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "19f4e276-e6bb-4d1d-b616-e6540cd3f49c")
-	)
-	(label "OPTICAL"
-		(at 230.0 97.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0f5f92ab-84bd-419a-8dbe-2d9d7b0eca5f")
+		(uuid "aa916ee6-b827-4bd5-b053-447f1bd059fe")
 	)
 	(label "IO8"
-		(at 230.0 100.0 0)
+		(at 128 170 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "6f830e24-342d-47c9-91f6-4218fbe51169")
-	)
-	(label "BOOT"
-		(at 230.0 102.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ff478c22-a1ae-496e-8ac6-4afa005f4806")
-	)
-	(label "USB_DM_MCU"
-		(at 230.0 107.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9eca2abe-3640-463d-844c-9198571570e4")
-	)
-	(label "USB_DP_MCU"
-		(at 230.0 110.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4cd3de7f-744c-48e4-86ce-59b046a587db")
-	)
-	(label "IO20"
-		(at 230.0 115.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "35b3fa2a-e7fc-43ae-8535-8ebb3c4dde27")
-	)
-	(label "IO21"
-		(at 230.0 117.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "89a852cf-7f55-416b-8fa1-23edf6cda78a")
-	)
-	(label "GND"
-		(at 175.0 85.0 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6b63b1e0-bcaa-454e-b633-8dc19ab11f5d")
-	)
-	(label "GND"
-		(at 175.0 90.0 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4234d4b5-e44a-4b07-9f7c-2fabfec81dc2")
-	)
-	(label "GND"
-		(at 175.0 95.0 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d6c8e760-49fb-45bd-a132-dd0feaf36228")
-	)
-	(label "GND"
-		(at 175.0 97.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "99571e54-828f-4205-9150-0cdf5dfb4807")
-	)
-	(label "GND"
-		(at 175.0 100.0 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cd51a5c9-952e-4c07-9bc5-0a41b39049a4")
-	)
-	(label "GND"
-		(at 175.0 102.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f7b5a8ce-39d1-4c33-a7be-e6d26aef4d0d")
+		(uuid "e690a276-0a16-42fc-b498-d4debcf00c6f")
 	)
 	(label "+3.3V"
-		(at 148.0 84.19 90)
+		(at 132 166.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "bb80f128-32eb-407d-947d-118b820bfe1d")
-	)
-	(label "EN"
-		(at 148.0 91.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "88dd7ea2-eda3-45a1-a389-b8d917db3015")
-	)
-	(label "EN"
-		(at 156.0 91.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ce62aa4a-4b31-4451-82db-9681bfcdaba1")
-	)
-	(label "GND"
-		(at 156.0 98.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5c0c0b58-0131-4c28-af3b-3785a0e82d94")
-	)
-	(label "EN"
-		(at 142.92 106.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d306a650-0081-4c92-a8f9-afc4580361d5")
-	)
-	(label "GND"
-		(at 153.08 106.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "70510a8f-70b8-4c79-a2ec-bf7b505904bb")
-	)
-	(label "+3.3V"
-		(at 148.0 118.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4945e1af-0be8-4c90-8e81-381475a9136c")
-	)
-	(label "BOOT"
-		(at 148.0 125.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7e48acfa-f95e-4e3c-9a9b-98c697231722")
-	)
-	(label "BOOT"
-		(at 156.92 122.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1d8af245-a538-4d8c-9d10-d0a9e5c228d5")
-	)
-	(label "GND"
-		(at 167.08 122.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f4ddc09b-6790-4317-ad19-f28e4272c750")
-	)
-	(label "+3.3V"
-		(at 272.0 76.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2baf4300-404b-4385-ace4-007a958e677f")
-	)
-	(label "IO8"
-		(at 272.0 83.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "deef2820-b3fb-415b-a693-bfa292095d6c")
-	)
-	(label "+3.3V"
-		(at 272.0 88.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f61ccd7e-cb6c-464b-a925-5ff6a1e6838d")
+		(uuid "7ae5db48-33f0-4f35-bb4e-f7ca954ea807")
 	)
 	(label "IO2"
-		(at 272.0 95.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "902c5738-9018-4204-9dc3-7be59041e8b8")
-	)
-	(label "USB_DM_MCU"
-		(at 272.0 104.19 90)
+		(at 128 140 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c16dc398-2175-430d-9256-81447a93b8ef")
+		(uuid "e66808fa-2312-464d-a8bf-dd44a863b459")
+	)
+	(label "+3.3V"
+		(at 132 136.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "664d45c3-90ee-4957-9ae3-d491016396e6")
+	)
+	(label "USB_DM_MCU"
+		(at 126 177.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0837cc30-0890-4c95-9f6a-4dc76e971e85")
 	)
 	(label "USB_DM"
-		(at 272.0 111.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "15daabe7-168f-4341-81e1-a20ddce6fa4c")
-	)
-	(label "USB_DP_MCU"
-		(at 272.0 116.19 90)
+		(at 140 183.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "31136cfa-d71d-4233-80ab-385037657ef3")
+		(uuid "f4197e19-c528-43c0-aa1b-5dd9f0471fde")
+	)
+	(label "USB_DP_MCU"
+		(at 123 180 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1c40eeac-8d70-4935-977f-903d66ea3a5c")
 	)
 	(label "USB_DP"
-		(at 272.0 123.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "72668773-e201-4931-b3f2-0bfee7d39f04")
-	)
-	(label "+3.3V"
-		(at 148.0 138.19 90)
+		(at 144 193.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "7a6ae8d6-7c56-4af3-833a-e052c7299126")
-	)
-	(label "GND"
-		(at 148.0 145.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "291af6c5-42a6-4e7f-8a7c-b174ede43fce")
-	)
-	(label "+3.3V"
-		(at 156.0 138.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fba62820-051e-4c02-a83e-3d54e47fcbba")
-	)
-	(label "GND"
-		(at 156.0 145.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0e060af1-5b23-4a4e-a796-df2ec3517bfb")
-	)
-	(label "GND"
-		(at 100.0 207.62 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2cb29071-18a9-4d95-aea1-30d0eee3b196")
-	)
-	(label "TC_TN"
-		(at 89.84 202.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bf756d31-dc85-49bf-948e-57ca3cb703ac")
-	)
-	(label "TC_TP"
-		(at 89.84 197.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "179ab858-2aff-4f15-9c40-d64f2ca47052")
-	)
-	(label "+3.3V"
-		(at 100.0 189.84 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2f13991f-ca87-47e5-a01f-bfd50961c360")
-	)
-	(label "TC_SCK"
-		(at 110.16 194.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ce3aac41-a52a-4397-994b-1c578fd8afeb")
-	)
-	(label "TC_CS"
-		(at 110.16 202.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5681182d-6e9d-4e17-81de-ad0cd475f736")
-	)
-	(label "TC_SO"
-		(at 110.16 197.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d52cb2f7-d82d-47eb-ad4c-069c48f38341")
-	)
-	(label "+3.3V"
-		(at 87.0 212.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "509d1b28-d1ad-40f8-8e09-6d99edc51482")
-	)
-	(label "GND"
-		(at 87.0 219.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "84e97ab7-d6d2-47e7-aa4b-70a03ade4533")
-	)
-	(label "TC_TP"
-		(at 68.0 178.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8758bc05-bf25-485f-8539-714eacb6877d")
-	)
-	(label "TC_TP_F"
-		(at 68.0 185.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "64006e0b-3c49-4b44-803b-cbf0eb4cfa16")
-	)
-	(label "TC_TN"
-		(at 68.0 192.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ac4e108c-c3ec-4ac8-bf40-88f9f5719ac3")
-	)
-	(label "TC_TN_F"
-		(at 68.0 199.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "78ef28ec-5508-44d2-866a-9053124ad3fd")
-	)
-	(label "TC_TP"
-		(at 57.0 208.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2fbeeac7-6639-4b43-89e4-9d47510c491d")
-	)
-	(label "TC_TN"
-		(at 57.0 215.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b49be6d6-8976-4cac-b651-bc2b7fcc762d")
-	)
-	(label "TC_TP_F"
-		(at 42.92 190.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a67a1902-385a-41e1-bec7-ad374ff32890")
-	)
-	(label "TC_TN_F"
-		(at 42.92 192.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "60d5d817-fc06-490f-aadc-0188160a938e")
-	)
-	(label "HEAT_GATE"
-		(at 184.92 220.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "49a213c8-f166-4f7c-a6cd-5484ba7c0fda")
-	)
-	(label "SERIES_MID"
-		(at 192.54 225.08 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1bee95a2-b78d-40e6-9548-7d438363017b")
-	)
-	(label "SSR_MINUS"
-		(at 192.54 214.92 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5ab94435-05ff-4dd4-abb1-0dd42c1e91a1")
-	)
-	(label "MANUAL_GATE"
-		(at 202.92 220.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f2c5e1d2-ddcc-45a9-966b-06d0eb79faab")
-	)
-	(label "GND"
-		(at 210.54 225.08 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c336ffc1-21a3-43b1-a719-03d21220e5eb")
-	)
-	(label "SERIES_MID"
-		(at 210.54 214.92 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "559770bb-818e-4841-8737-5c3f66908b9c")
-	)
-	(label "HEAT_GATE"
-		(at 173.0 208.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "40a14ee2-110a-49ec-ae4b-a1fc2d20e7cf")
-	)
-	(label "GND"
-		(at 173.0 215.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a1f3ea95-fcd6-4375-8262-190c85738c1a")
+		(uuid "14a9006c-eb37-476a-b5df-793c35cf69c2")
 	)
 	(label "HEAT_PWM"
-		(at 173.0 194.19 90)
+		(at 119.0 142.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "eaa4eeb7-24ac-44bf-b1e0-4fb5bce9aa13")
-	)
-	(label "HEAT_GATE"
-		(at 173.0 201.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "80d74a7a-3ac1-43d8-90f4-9ff08bf97309")
-	)
-	(label "MANUAL_GATE"
-		(at 226.0 208.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9de953df-0200-41eb-911e-1f4414740f99")
-	)
-	(label "GND"
-		(at 226.0 215.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e988102a-2ab2-4437-9a94-e974864b85e9")
-	)
-	(label "MANUAL_SW_IN"
-		(at 226.0 194.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5df6c22b-f887-47fe-b00d-bc506efe7934")
-	)
-	(label "MANUAL_GATE"
-		(at 226.0 201.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "36beaaad-2317-4ba8-b859-993d5db2abb0")
-	)
-	(label "VIN"
-		(at 166.92 250.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e0f56949-67fa-4dee-9d1b-a7416de9c2f0")
-	)
-	(label "SSR_MINUS"
-		(at 166.92 252.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "486e5f14-2fc0-4a4b-88a4-875a7c0361e4")
-	)
-	(label "+3.3V"
-		(at 222.92 250.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6915f4ed-80a6-4a27-a93e-473614a116ac")
-	)
-	(label "MANUAL_SW_IN"
-		(at 222.92 252.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "df155629-fdc6-4df1-9164-f790b4aef4a5")
-	)
-	(label "+3.3V"
-		(at 294.92 179.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e137acf8-df53-4aed-9bde-97efca68a796")
-	)
-	(label "GND"
-		(at 294.92 182.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "401f32a7-b1f5-4c8c-9870-d91301b9e131")
-	)
-	(label "IO10"
-		(at 294.92 185.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d5e27d9e-cfdb-44cd-a924-d40fd8bbd43e")
-	)
-	(label "IO20"
-		(at 294.92 187.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "90cd3d13-901a-49ef-bcb0-e8bfde9647cb")
-	)
-	(label "IO21"
-		(at 294.92 190.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "316cad62-23b4-4983-8434-2da0dd74d937")
-	)
-	(label "+3.3V"
-		(at 294.92 200.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5c0c7455-4030-4369-b3cf-7a3a1649f5a7")
-	)
-	(label "GND"
-		(at 294.92 203.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1ee3e1b0-0608-40ee-8be4-9c09755dbf2e")
-	)
-	(label "IO2"
-		(at 294.92 205.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "308d0937-4223-448a-946d-7909c6e5a10b")
-	)
-	(label "IO8"
-		(at 294.92 208.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1bda84f5-dc76-4cd6-af4d-73f552268136")
-	)
-	(label "+3.3V"
-		(at 294.92 218.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2cb34707-112b-40a2-8e98-871ddc1f95e4")
-	)
-	(label "OPTICAL"
-		(at 294.92 221.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "27c50cb4-8c69-4834-aca7-634b358f69bc")
-	)
-	(label "GND"
-		(at 294.92 223.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "80d8107f-03bd-40b9-ae02-42eb92ef64bb")
-	)
-	(label "GND"
-		(at 351.19 180.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "22bae4e8-0846-4f80-8fbe-4899c51387f3")
-	)
-	(label "LED_PWR"
-		(at 358.81 180.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4018d230-c01e-476b-824e-d62e9657f180")
-	)
-	(label "+3.3V"
-		(at 355.0 168.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "145516a7-70d0-4eba-bebc-0cc131d88c3f")
-	)
-	(label "LED_PWR"
-		(at 355.0 175.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "13080acf-089f-4834-9423-a3c15e9514c3")
-	)
-	(label "GND"
-		(at 351.19 196.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3d8becc4-63b4-4e2d-a5b0-84d265246574")
-	)
-	(label "LED_EN"
-		(at 358.81 196.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8e9bf9f4-5488-44c1-9f59-923846f4952e")
+		(uuid "92d4eba4-2ec8-4116-a164-5b2ad9fa8c97")
 	)
 	(label "IO0"
-		(at 355.0 184.19 90)
+		(at 119.0 147.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "23543eb9-4905-4b97-a505-3b9b8260feba")
-	)
-	(label "LED_EN"
-		(at 355.0 191.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7f807713-fa19-4da4-9f44-75c7351de0f2")
-	)
-	(label "GND"
-		(at 351.19 212.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b2952aff-bbf4-49e7-ae0e-b6bcef0ffe24")
-	)
-	(label "LED_HEAT"
-		(at 358.81 212.0 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6279769e-870a-4fdd-82f6-616cd9b8e2ce")
+		(uuid "bf00a8a0-5e19-480b-88bd-8d787a50a039")
 	)
 	(label "IO1"
-		(at 355.0 200.19 90)
+		(at 119.0 150.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "00496697-3fad-407c-a2df-15ff53fe3682")
+		(uuid "7b9e07fc-6028-4bf8-8cc5-ea29a97a456e")
 	)
-	(label "LED_HEAT"
-		(at 355.0 207.81 90)
+	(label "IO10"
+		(at 119.0 155.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "2fb885d6-0b22-427a-9d81-dd6d36714f55")
+		(uuid "391ea855-03e0-4aa1-900a-c5d3bee44da9")
 	)
-	(label "GND"
-		(at 150.0 160.54 90)
+	(label "TC_SCK"
+		(at 119.0 160.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "d6bfbd49-e8c6-4842-8a24-e43b883531ad")
+		(uuid "17295352-d841-4fa1-a0da-0ef53b34e745")
 	)
-	(label "GND"
-		(at 165.0 160.54 90)
+	(label "TC_SO"
+		(at 119.0 162.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "69372b7c-d516-4cd4-a8ed-2b2bc356a701")
+		(uuid "fb359970-1b79-4026-906f-9153c08bc25f")
+	)
+	(label "TC_CS"
+		(at 119.0 165.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "78e5f6fa-3ebb-40f8-9d3b-d0fd88c959f0")
+	)
+	(label "OPTICAL"
+		(at 119.0 167.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "479ad9a9-8bca-439e-82cb-4459d3c5af25")
+	)
+	(label "BOOT"
+		(at 119.0 172.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dae7cada-ef8e-4f76-96ee-fc39da87a512")
+	)
+	(label "IO20"
+		(at 119.0 185.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6ec40830-2ba9-4f04-9680-fbdd31e8de28")
+	)
+	(label "IO21"
+		(at 119.0 187.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8dd808ca-f850-442c-b668-342d2b72914e")
+	)
+	(label "TC_TP"
+		(at 224 146.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe46aedd-1171-421f-8b61-6fdccadb3128")
+	)
+	(label "TC_TN"
+		(at 224 151.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0bc4629b-48f7-4e1c-9a38-c34db5c8d779")
+	)
+	(label "TC_TP_F"
+		(at 252 179 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1655501e-eff4-4446-8e88-a15746b8b349")
+	)
+	(label "TC_TN_F"
+		(at 256 181.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0140bf99-3b48-4a07-92ab-014b7032376d")
+	)
+	(label "TC_SCK"
+		(at 279.16 143.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d8cd59f-c6ff-410e-b4ba-18a34d065dfb")
+	)
+	(label "TC_CS"
+		(at 279.16 151.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "40d95d4f-e6d3-40cf-a9e9-e5969a5c5b78")
+	)
+	(label "TC_SO"
+		(at 279.16 146.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c1926a1-5fd6-4617-8f94-11ed73a540b0")
 	)
 	(label "+3.3V"
-		(at 180 25 90)
+		(at 269.0 138.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "e34030cd-a1ee-475e-b725-4f83bcd7f70c")
+		(uuid "74675148-f3c9-464f-b73e-9bff6084a246")
 	)
 	(label "GND"
-		(at 195 25 90)
+		(at 269.0 156.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "1c36ecd3-52cb-401e-90de-8851b36d0c3e")
+		(uuid "cabf52b6-a022-430d-a7ac-aac8965113e5")
+	)
+	(label "+3.3V"
+		(at 289.0 160.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad8835a0-ff04-481c-8555-41989966f6b5")
+	)
+	(label "GND"
+		(at 289.0 167.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d76c5f4a-9596-450e-ae46-be1394aaf6c9")
+	)
+	(label "HEAT_PWM"
+		(at 34.0 234.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c916f51-1bfb-4f63-987f-f793778b97ea")
+	)
+	(label "HEAT_GATE"
+		(at 40 243 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1a7a6b5-50f5-49b8-995b-3cb600d7dbcb")
+	)
+	(label "MANUAL_SW_IN"
+		(at 134.0 234.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5683b4e6-4371-486d-84ba-d02934227a55")
+	)
+	(label "MANUAL_GATE"
+		(at 110 243 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0d930c8-cc00-44c5-bc7b-85fa33720d59")
+	)
+	(label "SERIES_MID"
+		(at 86 231 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "73412bd8-05c3-4675-9557-606e945b1f68")
+	)
+	(label "SSR_MINUS"
+		(at 59 257 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "16583462-10d7-4cd4-a65b-2d27c139929c")
 	)
 	(label "VIN"
-		(at 210 25 90)
+		(at 128.92 268.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "e5670c93-5777-4112-a477-19e7e3be27b1")
+		(uuid "ceb60cbe-5f83-4e81-a2d0-0564245ce1ee")
 	)
-	(label "VBUS"
-		(at 225 25 90)
+	(label "+3.3V"
+		(at 158.92 268.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "e27295f6-c217-4bef-abb0-512d2e8594e8")
+		(uuid "6f65b8a2-1e61-4acd-bb82-98fb09fecc26")
+	)
+	(label "MANUAL_SW_IN"
+		(at 158.92 270.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e23d7ac-05a0-4086-84b4-82ef6b432b76")
+	)
+	(label "GND"
+		(at 49 258 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33456b8d-1096-4990-97c1-1383c8b1e0b3")
+	)
+	(label "+3.3V"
+		(at 212 226.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7bb7c7a5-fd96-4859-b5d5-c039e21056bf")
+	)
+	(label "GND"
+		(at 218.19 237.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4ea1a0ee-428d-490b-b6e2-c8f6a833355c")
+	)
+	(label "LED_PWR"
+		(at 220 233.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c47b98a2-48ee-42bc-883d-2bfe7d71ea9b")
+	)
+	(label "IO0"
+		(at 212 246.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e97babc4-250d-4e56-93a9-5985d17db0ac")
+	)
+	(label "GND"
+		(at 218.19 257.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ded59c0-af1a-47c4-9713-34a409d7513d")
+	)
+	(label "LED_EN"
+		(at 220 253.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "801f7ab2-3818-4e58-b971-4afaa9bc8e40")
+	)
+	(label "IO1"
+		(at 212 266.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e241e456-af37-4c37-9580-31a8255283fe")
+	)
+	(label "GND"
+		(at 218.19 277.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2de78657-6f7b-49ae-b710-4cbbf4e571e7")
+	)
+	(label "LED_HEAT"
+		(at 220 273.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "278f27cf-ba0a-4279-ae70-3fd939050913")
+	)
+	(label "+3.3V"
+		(at 256.92 231.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48b84e48-1d25-4575-8099-4df5d53bfa51")
+	)
+	(label "GND"
+		(at 256.92 234.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "670ba40b-1120-40db-8587-143d6b406b0b")
+	)
+	(label "IO10"
+		(at 256.92 237.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07d067fb-82de-4018-aed3-750967225d79")
+	)
+	(label "IO20"
+		(at 256.92 239.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2d115b1-4be9-44f8-897c-20631b2c0f82")
+	)
+	(label "IO21"
+		(at 256.92 242.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c88170de-9496-4800-8cb7-053d9f456150")
+	)
+	(label "+3.3V"
+		(at 256.92 254.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e556895c-07a8-4952-badc-f56dd2f9ebe8")
+	)
+	(label "GND"
+		(at 256.92 257.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4102251f-88d3-4a2f-b251-3d6966312e59")
+	)
+	(label "IO2"
+		(at 256.92 259.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71271fd5-eea4-43d5-8673-66f5086dd1f7")
+	)
+	(label "IO8"
+		(at 256.92 262.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68854d68-b527-49d5-97b9-97e15392c19f")
+	)
+	(label "+3.3V"
+		(at 256.92 272.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23c3cb0e-f19d-49a8-a738-146a477105db")
+	)
+	(label "OPTICAL"
+		(at 256.92 275.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "608e4af7-98c7-40d2-a694-f1c7de78d80e")
+	)
+	(label "GND"
+		(at 256.92 277.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22eeb87f-a956-4c67-8334-aab19249030d")
+	)
+	(label "GND"
+		(at 240.0 254.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5561723b-8b44-49cf-a9b1-e5488f0c99f3")
+	)
+	(label "GND"
+		(at 240.0 269.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f1de39d-a14c-44c4-ab00-3a4999dfda40")
 	)
 	(no_connect
-		(at 127.08 102.0)
-		(uuid "61cdb28a-cb8a-45cd-b4e6-e239cf7c092c")
+		(at 224.24 61.7)
+		(uuid "6a98c758-3ca7-4eb8-b435-e6568b47472e")
 	)
 	(no_connect
-		(at 92.38 194.92)
-		(uuid "6572a462-2619-4f13-8d65-f919ab47f43f")
+		(at 224.24 64.24)
+		(uuid "d1a8c407-cd54-4b2a-9185-7d686461a063")
 	)
 	(no_connect
-		(at 55.24 132.7)
-		(uuid "25526251-abdb-4893-a9d8-edea55e239a3")
+		(at 269.08 49.0)
+		(uuid "6105cd4a-6668-4347-bee1-21753ea7ad5f")
 	)
 	(no_connect
-		(at 55.24 135.24)
-		(uuid "18c77710-63cb-4ca5-8131-6ee800303a69")
+		(at 48.62 46.0)
+		(uuid "caeb3bba-0eb3-41e9-aa93-5e43d7f07a9e")
 	)
 	(no_connect
-		(at 35.62 45.0)
-		(uuid "6bdeca3d-1528-4750-b7fa-129e2dd00322")
+		(at 261.38 143.92)
+		(uuid "73ef06ee-e271-4cba-a2c3-48b1b6770183")
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack_Switch")
-		(at 28 45 0)
+		(at 41 46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1688,9 +2513,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f16d9a69-08f7-423b-bbc5-1aca34ee58f8")
+		(uuid "2c5e5904-f038-44a7-8344-4320a0f84263")
 		(property "Reference" "J1"
-			(at 22 37 0)
+			(at 35 38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1702,7 +2527,7 @@
 			)
 		)
 		(property "Value" "VIN_12-24V"
-			(at 22 54 0)
+			(at 35 55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1714,7 +2539,7 @@
 			)
 		)
 		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
-			(at 28 45 0)
+			(at 41 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1727,7 +2552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 28 45 0)
+			(at 41 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1739,7 +2564,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 28 45 0)
+			(at 41 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1751,13 +2576,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "d60be9ea-46a9-4d22-90ed-4ebe776b99cd")
+			(uuid "4b859f67-92cf-44c5-a042-754797371c24")
 		)
 		(pin "2"
-			(uuid "b29cc6e8-d6c3-4353-bac0-5d8b4ab56eee")
+			(uuid "f9a3fd22-8bc8-4373-a2cd-902a24277cc4")
 		)
 		(pin "3"
-			(uuid "23c3c2ce-ac9d-4f98-84b6-12540c8bae89")
+			(uuid "4c334e88-950a-4791-b235-2ee5d3362563")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -1770,7 +2595,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 28 84 0)
+		(at 36 80 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1779,9 +2604,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1e19ca5a-e768-47f9-8f32-225431ccc5d6")
+		(uuid "31c083cb-33f4-4f6e-874f-f4b017067c98")
 		(property "Reference" "J6"
-			(at 22 76 0)
+			(at 30 72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1793,7 +2618,7 @@
 			)
 		)
 		(property "Value" "VIN_to_SKR"
-			(at 22 93 0)
+			(at 30 89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1805,7 +2630,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
-			(at 28 84 0)
+			(at 36 80 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1818,7 +2643,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 28 84 0)
+			(at 36 80 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1830,7 +2655,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 28 84 0)
+			(at 36 80 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1842,10 +2667,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "54093375-6320-457b-a685-d9177ed2d721")
+			(uuid "61538f85-39eb-4981-8ae3-efa999321674")
 		)
 		(pin "2"
-			(uuid "e7aaf843-a7a8-4c91-b246-7ae6d5b9fa84")
+			(uuid "5e0852cf-00e4-42e2-8478-4c7c0cdba114")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -1858,7 +2683,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Switching:LM2596S-3.3")
-		(at 85 45 0)
+		(at 96 46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1867,9 +2692,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cf08071c-fe08-4bd4-b899-6334315603a3")
+		(uuid "274fbe3e-5075-4f48-b5ac-8244a1ff69e9")
 		(property "Reference" "U2"
-			(at 79 37 0)
+			(at 90 38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1881,7 +2706,7 @@
 			)
 		)
 		(property "Value" "LM2596S-3.3"
-			(at 79 54 0)
+			(at 90 55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1893,7 +2718,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 85 45 0)
+			(at 96 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1906,7 +2731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85 45 0)
+			(at 96 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1918,7 +2743,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 85 45 0)
+			(at 96 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1930,19 +2755,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "0ab8f7b5-d702-4d2b-a406-80e722f8239a")
+			(uuid "648f8bcf-1f1c-4653-926e-b402b09061cb")
 		)
 		(pin "2"
-			(uuid "ae238d02-5d80-4d96-ad80-55f9cc56befc")
+			(uuid "af512576-ddba-413d-8ee5-38775cd7d80e")
 		)
 		(pin "3"
-			(uuid "b94758ea-6687-4aa7-ad56-05e21df5bc44")
+			(uuid "d3fb2156-d47e-452b-b478-72d6fb40a67e")
 		)
 		(pin "4"
-			(uuid "b772bedc-1151-4795-a4a2-7fcb63ac4c23")
+			(uuid "6ece0336-5121-4cb6-aeac-bb8950b7be9d")
 		)
 		(pin "5"
-			(uuid "88c36308-6b7d-4499-9362-f45428a661bc")
+			(uuid "fd6638f5-ff3b-482c-99cb-834557bf69d7")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -1955,7 +2780,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 115 45 0)
+		(at 124 46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1964,9 +2789,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7c653901-d631-4e42-b6cf-6890fc0e8d57")
+		(uuid "17cd76c3-3010-4e80-8fd2-43c23ee47ab6")
 		(property "Reference" "L1"
-			(at 109 37 0)
+			(at 118 38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1978,7 +2803,7 @@
 			)
 		)
 		(property "Value" "33uH"
-			(at 109 54 0)
+			(at 118 55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -1990,7 +2815,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_12x12mm_H8mm"
-			(at 115 45 0)
+			(at 124 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2003,7 +2828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115 45 0)
+			(at 124 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2015,7 +2840,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115 45 0)
+			(at 124 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2027,10 +2852,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "73b9d826-5582-4644-a777-26b97705e727")
+			(uuid "97dfc534-ea91-44e1-ad71-6230e7f7b0cb")
 		)
 		(pin "2"
-			(uuid "e41eeee0-d3f4-46d3-9d20-1314b2f4471b")
+			(uuid "6cbc9d53-d7e7-4ba1-8141-9686f7cd8e3e")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2043,7 +2868,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 115 64 0)
+		(at 124 60 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2052,9 +2877,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0040d60c-822c-4c68-95ce-a76b45c91b73")
+		(uuid "e9712674-26f6-4c25-90a8-e06f01bbb135")
 		(property "Reference" "D1"
-			(at 109 56 0)
+			(at 118 52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2066,7 +2891,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 109 73 0)
+			(at 118 69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2078,7 +2903,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 115 64 0)
+			(at 124 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2091,7 +2916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115 64 0)
+			(at 124 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2103,7 +2928,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115 64 0)
+			(at 124 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2115,10 +2940,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "34997de3-f2a8-448e-8ae9-6f6c7a86aa81")
+			(uuid "bcc6319e-c2b0-4a7d-9728-d1327f7a8c1c")
 		)
 		(pin "2"
-			(uuid "c39e9619-f01c-4445-b38f-3a6d6580c5a6")
+			(uuid "e502bbd0-06f9-4132-8a02-37a9e0edb0bf")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2131,7 +2956,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 52 62 0)
+		(at 68 58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2140,9 +2965,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5e8376d5-905f-41f3-b8b3-25ec62be0432")
+		(uuid "8335fa1d-5e99-4595-9a0f-1f91c5fd1dfc")
 		(property "Reference" "C1"
-			(at 46 54 0)
+			(at 62 50 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2154,7 +2979,7 @@
 			)
 		)
 		(property "Value" "100uF/35V"
-			(at 46 71 0)
+			(at 62 67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2166,7 +2991,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-			(at 52 62 0)
+			(at 68 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2179,7 +3004,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52 62 0)
+			(at 68 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2191,7 +3016,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 52 62 0)
+			(at 68 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2203,10 +3028,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "27f7e7f5-a80f-46ef-964a-c3bfe6ba9b78")
+			(uuid "fef680e7-d9fa-4099-9e55-465adf98fc41")
 		)
 		(pin "2"
-			(uuid "060149e9-fea4-44dc-856a-3f992ac311b6")
+			(uuid "e237830f-70dd-4acf-a44b-32706c39acb4")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2219,7 +3044,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 145 60 0)
+		(at 144 46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2228,9 +3053,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7190603b-4542-442d-886a-ed89ca339e85")
+		(uuid "3e6c15b4-3115-4ca1-8fdc-91ad9b07b496")
 		(property "Reference" "C2"
-			(at 139 52 0)
+			(at 138 38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2242,7 +3067,7 @@
 			)
 		)
 		(property "Value" "220uF/10V"
-			(at 139 69 0)
+			(at 138 55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2254,7 +3079,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-			(at 145 60 0)
+			(at 144 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2267,7 +3092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145 60 0)
+			(at 144 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2279,7 +3104,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 145 60 0)
+			(at 144 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2291,10 +3116,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5594874b-1007-4b9c-a752-e6b444cc12b7")
+			(uuid "fe5e8643-a9c9-4790-99d8-dc541286a188")
 		)
 		(pin "2"
-			(uuid "226b2f0c-ad76-436e-bd71-ee016445e6fa")
+			(uuid "817b6949-108f-41b6-87bc-dec9b2c8a983")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2307,7 +3132,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 145 44 0)
+		(at 154 58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2316,9 +3141,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4abe621f-1007-4aca-a26e-b61f3bb82b8a")
+		(uuid "5ec2a72e-013b-4b95-8c8f-0a29d1cf9325")
 		(property "Reference" "C3"
-			(at 139 36 0)
+			(at 148 50 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2330,7 +3155,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 139 53 0)
+			(at 148 67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2342,7 +3167,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 145 44 0)
+			(at 154 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2355,7 +3180,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145 44 0)
+			(at 154 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2367,7 +3192,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 145 44 0)
+			(at 154 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2379,10 +3204,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0951d6fd-b6ce-4af6-855e-11e4858a7e1f")
+			(uuid "0c914862-0770-4284-b769-336cf898c910")
 		)
 		(pin "2"
-			(uuid "dac273b8-09b9-43a5-8ffc-bf007e38f3ca")
+			(uuid "8d903557-7497-4535-a7b6-92d7055d7cd2")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2395,7 +3220,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 40 120 0)
+		(at 209 49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2404,9 +3229,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "230d1c8e-665c-420a-ac5f-0a1858dad6d8")
+		(uuid "5f70c7c6-b872-4567-b89d-e494a1dfd0f3")
 		(property "Reference" "J2"
-			(at 34 112 0)
+			(at 203 41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2418,7 +3243,7 @@
 			)
 		)
 		(property "Value" "USB_C"
-			(at 34 129 0)
+			(at 203 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2430,7 +3255,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
-			(at 40 120 0)
+			(at 209 49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2443,7 +3268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40 120 0)
+			(at 209 49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2455,7 +3280,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 40 120 0)
+			(at 209 49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2467,55 +3292,55 @@
 			)
 		)
 		(pin "A1"
-			(uuid "7b353501-1f6e-4511-b435-7ae604860b7f")
+			(uuid "135c47ff-fab7-4e7e-957c-bfc412762fa4")
 		)
 		(pin "A12"
-			(uuid "48da6c1e-4785-4428-aa97-31704957476e")
+			(uuid "ed205433-c881-4db5-b6e8-dd7df23f9020")
 		)
 		(pin "A4"
-			(uuid "c6256c93-3594-48e5-9dbc-2f6ff253da3e")
+			(uuid "39c3c805-fb05-431d-b189-69ffb991372b")
 		)
 		(pin "A5"
-			(uuid "96dbcf96-53c1-45cf-aa85-3f261b44ee73")
+			(uuid "ffba7a04-77bb-404b-8e35-43bb07860361")
 		)
 		(pin "A6"
-			(uuid "2e0e0d44-5f71-4768-b328-090911c72f37")
+			(uuid "bb250ff5-b3c3-4f22-8927-8d80f350245e")
 		)
 		(pin "A7"
-			(uuid "7fb119ae-6717-42ab-9d27-b6e2f37cdfef")
+			(uuid "69bb7fb5-e1b1-457f-9597-e11e3a7ee10a")
 		)
 		(pin "A8"
-			(uuid "9d10d835-bf3b-404b-a1c7-f2774a0b8aca")
+			(uuid "6a33f955-ed7c-4b25-b90c-2e5ac2b764b9")
 		)
 		(pin "A9"
-			(uuid "856213c7-8b9b-4a1e-a84e-a609a9d3fb95")
+			(uuid "151c8335-227a-4682-9565-4a14ae93c68b")
 		)
 		(pin "B1"
-			(uuid "a1218190-d572-4877-bd0f-5b0387087417")
+			(uuid "038014e2-0bf9-419a-87a3-894abb79a665")
 		)
 		(pin "B12"
-			(uuid "508c2978-a861-4754-b6a8-a712dd59db64")
+			(uuid "ff75ed53-4352-4595-b9e7-cb7bf61824d2")
 		)
 		(pin "B4"
-			(uuid "c96fbe3e-0e88-46eb-87a3-1c7ae30a4b9f")
+			(uuid "069e63f9-6d9f-440c-9473-e39f1c305e35")
 		)
 		(pin "B5"
-			(uuid "320a7380-9a4a-4d83-b3b2-3cd370141ee7")
+			(uuid "b8cff440-cc8b-42e0-bec2-aaff612fa88d")
 		)
 		(pin "B6"
-			(uuid "533ebb12-6c77-4902-9507-689bc16a0b0b")
+			(uuid "c3b5cf3c-b010-4d80-8f37-66d062250847")
 		)
 		(pin "B7"
-			(uuid "50aceb39-fb1d-4473-8c57-59f8cf6b2983")
+			(uuid "00f7a739-90c0-490e-85a8-1d67b001120f")
 		)
 		(pin "B8"
-			(uuid "58831557-56d6-4933-ac5f-2db00e03faed")
+			(uuid "23837d25-1e1c-47ed-8e6f-40e5356552d2")
 		)
 		(pin "B9"
-			(uuid "5846d6d2-b593-4d6d-9231-35270dfa2137")
+			(uuid "102067cb-408d-4874-984c-b2dc535660ad")
 		)
 		(pin "SH"
-			(uuid "94ca720a-649c-410f-8fcf-91a74b2a163b")
+			(uuid "f0c71332-f46b-45de-9f68-f251312f61f9")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2528,7 +3353,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82 102 0)
+		(at 237 60 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2537,9 +3362,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "70f42285-a2f6-4b7f-9388-5af63d5c146f")
+		(uuid "fc241dd9-6002-4b1c-ae79-7de4e712e5a3")
 		(property "Reference" "R11"
-			(at 76 94 0)
+			(at 231 52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2551,7 +3376,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 76 111 0)
+			(at 231 69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2563,7 +3388,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82 102 0)
+			(at 237 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2576,7 +3401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82 102 0)
+			(at 237 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2588,7 +3413,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 82 102 0)
+			(at 237 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2600,10 +3425,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb363b4f-3366-46e8-b52f-fbd7b8008e4d")
+			(uuid "792670fd-a494-439b-852e-0e65802a1f6a")
 		)
 		(pin "2"
-			(uuid "09b3e53e-a398-41d5-9e6d-e20b7e00f0db")
+			(uuid "42ff3b29-e2fa-4bb9-b628-20932a823fbb")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2616,7 +3441,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 92 102 0)
+		(at 245 60 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2625,9 +3450,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b6ed702b-fd81-4bab-a706-75ec4777e52f")
+		(uuid "4186c002-63c1-4f37-8857-f4d7d6b05f8a")
 		(property "Reference" "R12"
-			(at 86 94 0)
+			(at 239 52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2639,7 +3464,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 86 111 0)
+			(at 239 69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2651,7 +3476,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 92 102 0)
+			(at 245 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2664,7 +3489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92 102 0)
+			(at 245 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2676,7 +3501,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 92 102 0)
+			(at 245 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2688,10 +3513,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b0b40ff-da37-40f7-b25a-d2799c152aa0")
+			(uuid "bf58935a-5c28-4ffe-ac3c-c5e3a9b99a6b")
 		)
 		(pin "2"
-			(uuid "029f149a-6413-436d-8935-e1aa9f7f128e")
+			(uuid "597f6770-6060-4fe2-85f7-ee7cfbea1e93")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2704,7 +3529,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
-		(at 122 102 0)
+		(at 264 49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2713,9 +3538,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9d0ed231-308a-4328-af8e-bdbc8661e2ff")
+		(uuid "86958912-8a6c-45f1-ac2c-a2b3491f71d6")
 		(property "Reference" "U3"
-			(at 116 94 0)
+			(at 258 41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2727,7 +3552,7 @@
 			)
 		)
 		(property "Value" "AP2112K-3.3"
-			(at 116 111 0)
+			(at 258 58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2739,7 +3564,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 122 102 0)
+			(at 264 49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2752,7 +3577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 122 102 0)
+			(at 264 49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2764,7 +3589,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 122 102 0)
+			(at 264 49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2776,19 +3601,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "656727c1-db98-4612-8405-6399883fc643")
+			(uuid "451a1fb5-c0d7-443f-a995-153eedf78cbb")
 		)
 		(pin "2"
-			(uuid "05976184-ea9f-4f7d-a234-a14e809187a6")
+			(uuid "b7323cbb-86e8-4235-9aa5-4202d24073b8")
 		)
 		(pin "3"
-			(uuid "c0ddc4d3-77b6-4829-a37a-a081dda6e3ad")
+			(uuid "aa37b723-7936-45a0-a860-6881ae036c37")
 		)
 		(pin "4"
-			(uuid "a02e0623-161f-4d14-84c9-01840b40466a")
+			(uuid "f65cce7c-becb-4cf8-8ee4-43fa1f8badfc")
 		)
 		(pin "5"
-			(uuid "1790f5ee-2649-4ac9-ad98-23d4f24f9d8a")
+			(uuid "934bb0bc-049b-4afa-ac8d-7fb21bf63b3d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2801,7 +3626,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 145 102 0)
+		(at 281 46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2810,9 +3635,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "083e6eb3-41a8-4972-b0ea-b9ea5cb73406")
+		(uuid "5a431d77-bb66-4485-b0ef-cf9b970782c2")
 		(property "Reference" "D2"
-			(at 139 94 0)
+			(at 275 38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2824,7 +3649,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 139 111 0)
+			(at 275 55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2836,7 +3661,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 145 102 0)
+			(at 281 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2849,7 +3674,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145 102 0)
+			(at 281 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2861,7 +3686,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 145 102 0)
+			(at 281 46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2873,10 +3698,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2de782a5-47fb-4ede-97df-7012d1ebaaf6")
+			(uuid "bf0424d6-b2b2-45f2-9150-e4abc5e7d710")
 		)
 		(pin "2"
-			(uuid "9888dd78-0596-4a97-a664-6cd709fd053f")
+			(uuid "a84eb799-99f6-42eb-9b54-5c07e9fe7c83")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2889,7 +3714,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 120 124 0)
+		(at 247 76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2898,9 +3723,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "59649fc1-b729-4481-961e-9fd044bc593b")
+		(uuid "2a63ab44-0322-439e-947b-bb6564e5e83c")
 		(property "Reference" "C4"
-			(at 114 116 0)
+			(at 241 68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2912,7 +3737,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 114 133 0)
+			(at 241 85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -2924,7 +3749,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 120 124 0)
+			(at 247 76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2937,7 +3762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120 124 0)
+			(at 247 76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2949,7 +3774,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120 124 0)
+			(at 247 76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2961,10 +3786,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "49d883b5-49cd-45fd-9549-c9e63d03f10f")
+			(uuid "24b62cd1-caa0-43f6-b5ae-4d3e6c225b77")
 		)
 		(pin "2"
-			(uuid "acac868d-8480-4fb5-90c7-0b855a30d498")
+			(uuid "d1ea68a8-615f-4add-b5e9-5f97beff2d94")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2977,7 +3802,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 140 124 0)
+		(at 275 60 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2986,9 +3811,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "21cacff5-8a52-42ba-af9e-980ec34bb87f")
+		(uuid "c384f26a-eb11-4739-b61f-204f3664ab61")
 		(property "Reference" "C5"
-			(at 134 116 0)
+			(at 269 52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3000,7 +3825,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 134 133 0)
+			(at 269 69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3012,7 +3837,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 140 124 0)
+			(at 275 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3025,7 +3850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140 124 0)
+			(at 275 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3037,7 +3862,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140 124 0)
+			(at 275 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3049,10 +3874,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "42fde25f-890a-4bbb-8523-f4924a5ad129")
+			(uuid "43e13b9b-d23b-4c5f-8c96-ce8591ba24bf")
 		)
 		(pin "2"
-			(uuid "cabfe263-0583-4e49-a469-37225f12709c")
+			(uuid "bcd75da8-2ce6-4f51-9352-5b354334284c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3065,7 +3890,7 @@
 	)
 	(symbol
 		(lib_id "custom-components:ESP32-C3-MINI-1U")
-		(at 180 70 0)
+		(at 69 140 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3074,9 +3899,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "98e39d88-357b-459c-8004-e7b8a39968dc")
+		(uuid "fa6a5482-4a4a-4274-a95c-00a12e1d834a")
 		(property "Reference" "U1"
-			(at 174 62 0)
+			(at 63 132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3088,7 +3913,7 @@
 			)
 		)
 		(property "Value" "ESP32-C3-MINI-1U"
-			(at 174 79 0)
+			(at 63 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3100,7 +3925,7 @@
 			)
 		)
 		(property "Footprint" "custom_components:ESP32-C3-MINI-1U"
-			(at 180 70 0)
+			(at 69 140 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3113,7 +3938,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180 70 0)
+			(at 69 140 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3125,7 +3950,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 180 70 0)
+			(at 69 140 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3137,121 +3962,121 @@
 			)
 		)
 		(pin "1"
-			(uuid "c064396f-0241-4201-938b-3418dd7fe03c")
+			(uuid "2556ca55-4fe5-4e4b-88fe-d347a371a8b8")
 		)
 		(pin "11"
-			(uuid "120c6511-b115-42a5-ae37-c8b94346712a")
+			(uuid "996d0eac-5560-4cac-aa8e-107cec8fe001")
 		)
 		(pin "12"
-			(uuid "aab83b90-39d6-4cd4-aeee-296ea09a97bf")
+			(uuid "98c4ffa9-a9d4-4214-b71c-e304451d8d82")
 		)
 		(pin "13"
-			(uuid "d8acd5d3-f347-40a0-8729-12f886e86432")
+			(uuid "c44cef3e-deb9-47fa-a306-4155936484ef")
 		)
 		(pin "14"
-			(uuid "08f5e379-db5b-48cd-a8aa-1ff553ebf33b")
+			(uuid "8c6d1624-1c3e-4056-9eec-c2a44ecdd361")
 		)
 		(pin "16"
-			(uuid "f1c0657f-5a60-4b49-b270-f0fe940c3c40")
+			(uuid "bcc72069-1b0c-4eb1-b267-f66932c08e2b")
 		)
 		(pin "18"
-			(uuid "74919d3a-3044-4f8c-aaec-6225b1a35f74")
+			(uuid "4a4e75c2-69c7-40cd-8adb-92a1cec514c7")
 		)
 		(pin "19"
-			(uuid "54d994be-ea82-47a7-8de7-aba369907c29")
+			(uuid "8796c9d1-af3a-4cd6-b876-a4963244dbd4")
 		)
 		(pin "2"
-			(uuid "3c62aa92-e59f-4bf2-9b9b-368fb5d99ffe")
+			(uuid "51cd631f-3273-431f-abe0-f4e2dd624813")
 		)
 		(pin "20"
-			(uuid "37af492b-2510-429c-a0e2-3328bb2f2480")
+			(uuid "1ea8a156-0214-4834-a2eb-72478eb23863")
 		)
 		(pin "21"
-			(uuid "7025a4e9-c0e4-4e61-a90b-9f33376e5f09")
+			(uuid "0a679213-995e-47dc-94f2-a37102b99279")
 		)
 		(pin "22"
-			(uuid "2cc2156d-46b0-4288-a9b3-14f120641cf7")
+			(uuid "a10b1b93-b4f8-4053-9cf6-4703e24eed2a")
 		)
 		(pin "23"
-			(uuid "a176f7df-46bf-4937-88ff-d9e36ae453b5")
+			(uuid "f3dfac1b-ae39-4a17-8b3c-7e178e772f34")
 		)
 		(pin "26"
-			(uuid "0013cec3-d23c-4373-8894-6a66398c8be8")
+			(uuid "e03d6c20-b4c8-4e8c-be79-cd8e6156a876")
 		)
 		(pin "27"
-			(uuid "95cf57c2-3b38-4ac7-8eb9-10427555746c")
+			(uuid "f24644c6-1c8b-482c-8616-8b8f3aafc147")
 		)
 		(pin "3"
-			(uuid "2e3be4ba-e991-4044-839d-64fb5a9472a7")
+			(uuid "5c21d956-85ad-4a35-ac3a-7dfa35748868")
 		)
 		(pin "30"
-			(uuid "777f2bca-7321-447b-9733-6b4755b4c4ae")
+			(uuid "cdcf5c44-a64d-4852-a043-79ff88b69140")
 		)
 		(pin "31"
-			(uuid "cd8e3343-5b5e-454c-9d98-2a5f7ccfc195")
+			(uuid "cabca892-244a-4341-8324-8d3827ab81b9")
 		)
 		(pin "36"
-			(uuid "35e78ef8-17fa-46ea-acdd-105819173655")
+			(uuid "c0dcd917-e57d-4445-bf7b-b93e81e5e2e6")
 		)
 		(pin "37"
-			(uuid "ea88a215-979d-4ac2-a78a-6310aa201934")
+			(uuid "c6a14a33-8484-47fd-afaa-75502459b35e")
 		)
 		(pin "38"
-			(uuid "7d0c5707-3c73-444c-93ea-79985f9bf319")
+			(uuid "958d399b-f0a9-4237-bd72-2c95a4903346")
 		)
 		(pin "39"
-			(uuid "cacd3afd-d243-4a98-9ece-03ce9cdd3f13")
+			(uuid "6a9c266c-ff42-4474-b9e1-52ea25c64f07")
 		)
 		(pin "40"
-			(uuid "622ace5a-9664-4880-900d-9515c2d60971")
+			(uuid "106b24f1-81ae-471d-a654-6cbe560df479")
 		)
 		(pin "41"
-			(uuid "4195e7dd-47ca-4fe6-a310-e16b044e6a05")
+			(uuid "54781c0a-5f7f-41a5-93df-0c8d0b364b8a")
 		)
 		(pin "42"
-			(uuid "0b5ba15e-1c13-47d4-8140-41e8616d1e7d")
+			(uuid "83e596dd-f5d2-44b9-8a77-8714715f525f")
 		)
 		(pin "43"
-			(uuid "cf592cd5-1af8-4074-bce8-64b614112249")
+			(uuid "8b69377c-912c-45d4-9916-34e47683e6c4")
 		)
 		(pin "44"
-			(uuid "358b8051-a375-47e4-a450-46178eb2dbe9")
+			(uuid "531ad56c-b347-41a7-936e-9bcc38d4a1f6")
 		)
 		(pin "45"
-			(uuid "938ab0ac-8eff-498a-b67d-953791c8b614")
+			(uuid "17561632-a781-40ff-8e97-03676ee5e4a6")
 		)
 		(pin "46"
-			(uuid "539dce80-11f3-4f21-be9c-b1c668b6f1f5")
+			(uuid "db159225-d550-4833-8a52-aa6095916d9d")
 		)
 		(pin "47"
-			(uuid "2ca838d1-fcdf-4e3f-8a0e-2a64bcd848ec")
+			(uuid "5b94e493-adb6-41ad-87d3-480ab33d9d4a")
 		)
 		(pin "48"
-			(uuid "4c09b99c-19ed-49cf-aa5d-527a63306d3c")
+			(uuid "07ea516e-f50c-4978-933b-84e7309feaca")
 		)
 		(pin "49"
-			(uuid "b240ffc9-1b7a-4c55-ac51-427ae1905169")
+			(uuid "19aac77e-e59d-4e29-b682-15ab729d2a0f")
 		)
 		(pin "5"
-			(uuid "b846671b-1236-400f-8582-fe9a4f199703")
+			(uuid "c0e5694c-236a-4c3c-aa8f-dc11b8e0827d")
 		)
 		(pin "50"
-			(uuid "b4d58151-2a12-453c-a682-27435e04a38a")
+			(uuid "eb3717e5-93a8-40c4-a870-73ab94c01100")
 		)
 		(pin "51"
-			(uuid "b9cbcc6e-d9cf-4481-81c9-7395dcfd51fb")
+			(uuid "8c37e4f9-2471-4ba3-89ef-e3a8c9400a24")
 		)
 		(pin "52"
-			(uuid "0d7817eb-62f1-492d-830a-2a653cd95f5d")
+			(uuid "a448770a-76b7-4af4-86c4-a45522866fcb")
 		)
 		(pin "53"
-			(uuid "20a83443-125b-4761-9862-9c70d3f0a164")
+			(uuid "9f869491-262d-45aa-b011-c90b1f22cefd")
 		)
 		(pin "6"
-			(uuid "d0e2e0d0-328e-46ac-b393-b19d9893e43a")
+			(uuid "15695a8b-679d-45e3-a451-1400e358340a")
 		)
 		(pin "8"
-			(uuid "75a12584-0699-4367-b6b2-f4d7bf035549")
+			(uuid "f8e5f12b-2324-48ba-aafb-ced651466483")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3264,7 +4089,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 148 88 0)
+		(at 29 183.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3273,9 +4098,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d6b54051-125e-4123-91bd-877dcf91b966")
+		(uuid "26405606-63d7-473f-b65d-feb28556ac74")
 		(property "Reference" "R1"
-			(at 142 80 0)
+			(at 23 175.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3287,7 +4112,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 142 97 0)
+			(at 23 192.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3299,7 +4124,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 148 88 0)
+			(at 29 183.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3312,7 +4137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148 88 0)
+			(at 29 183.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3324,7 +4149,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148 88 0)
+			(at 29 183.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3336,10 +4161,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f70e85b7-17e8-4675-9384-691bf4bc4f29")
+			(uuid "cdc97f06-8e93-4445-9d2b-3a14e234353d")
 		)
 		(pin "2"
-			(uuid "050f7ca9-48f7-4d05-bf85-770608f37601")
+			(uuid "fe4903df-cc43-41d8-a052-0969506f1086")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3352,7 +4177,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 156 95 0)
+		(at 39 190.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3361,9 +4186,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dc1f6ff6-4d16-4ce1-bdc6-76403898e844")
+		(uuid "083717fb-9f8b-41bc-a3fd-6f4b5976ca33")
 		(property "Reference" "C8"
-			(at 150 87 0)
+			(at 33 182.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3375,7 +4200,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 150 104 0)
+			(at 33 199.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3387,7 +4212,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 156 95 0)
+			(at 39 190.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3400,7 +4225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156 95 0)
+			(at 39 190.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3412,7 +4237,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 156 95 0)
+			(at 39 190.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3424,10 +4249,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8ba3f22e-0176-48db-a156-981b4b3020b9")
+			(uuid "bfcfbcb5-6f9f-4136-a609-b8c14679f5e7")
 		)
 		(pin "2"
-			(uuid "b62dc379-6bc0-4990-870f-a959b49e6453")
+			(uuid "63d35a10-2627-423e-a5c7-5ac2ad911043")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3440,7 +4265,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 148 106 0)
+		(at 52 187 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3449,9 +4274,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "52ad327e-2c97-4299-b381-4336b4181d40")
+		(uuid "e2e0e455-c856-4dcd-9fe0-a38cfdd227ed")
 		(property "Reference" "SW1"
-			(at 142 98 0)
+			(at 46 179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3463,7 +4288,7 @@
 			)
 		)
 		(property "Value" "RESET"
-			(at 142 115 0)
+			(at 46 196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3475,7 +4300,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 148 106 0)
+			(at 52 187 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3488,7 +4313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148 106 0)
+			(at 52 187 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3500,7 +4325,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148 106 0)
+			(at 52 187 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3512,10 +4337,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "72615c1a-207e-41c3-8544-110b2094fa67")
+			(uuid "5631b5a1-fa5c-4018-96dc-366680e5988b")
 		)
 		(pin "2"
-			(uuid "a890457a-4722-4ae4-b376-f6aea40a3cb3")
+			(uuid "752f4c8b-58fa-4d0b-9e62-ee7e94d302f8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3528,7 +4353,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 148 122 0)
+		(at 29 198.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3537,9 +4362,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "90e967b4-f7c0-45af-919e-aaa593590235")
+		(uuid "bc171b9c-6512-4766-8ca7-22d5ebfba35f")
 		(property "Reference" "R2"
-			(at 142 114 0)
+			(at 23 190.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3551,7 +4376,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 142 131 0)
+			(at 23 207.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3563,7 +4388,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 148 122 0)
+			(at 29 198.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3576,7 +4401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148 122 0)
+			(at 29 198.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3588,7 +4413,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148 122 0)
+			(at 29 198.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3600,10 +4425,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "998e1e59-6ae2-4b61-b3ac-673ec67891ac")
+			(uuid "7ed730f7-7bd5-4ae3-92ec-b4d8e8fc0c07")
 		)
 		(pin "2"
-			(uuid "7341b100-9db3-483a-b298-3ecdfc77ad42")
+			(uuid "8717ed48-4a67-469c-ad6c-7f50548144bf")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3616,7 +4441,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 162 122 0)
+		(at 52 202 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3625,9 +4450,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4702be5b-b23f-4d09-ba5c-0b5ff2872508")
+		(uuid "5ac43fc0-bf27-4a3b-8f6e-63fd3601faff")
 		(property "Reference" "SW2"
-			(at 156 114 0)
+			(at 46 194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3639,7 +4464,7 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at 156 131 0)
+			(at 46 211 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3651,7 +4476,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
-			(at 162 122 0)
+			(at 52 202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3664,7 +4489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162 122 0)
+			(at 52 202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3676,7 +4501,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 162 122 0)
+			(at 52 202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3688,10 +4513,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e97a4494-ed26-4a4c-a814-017accd3f152")
+			(uuid "b2a9827c-70d7-42ea-b725-acddb3b0c008")
 		)
 		(pin "2"
-			(uuid "7a3ed26d-fe02-4463-bc20-e0d0a7ff9a6d")
+			(uuid "1d6cf614-950d-4986-9e0f-2aa6667116a2")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3704,7 +4529,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 272 80 0)
+		(at 132 170 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3713,9 +4538,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "63a0b6be-6a78-48e5-ba09-53ba42ab2e5b")
+		(uuid "1444fed0-c5aa-4a0f-ab3a-ad89014320b7")
 		(property "Reference" "R3"
-			(at 266 72 0)
+			(at 126 162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3727,7 +4552,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 266 89 0)
+			(at 126 179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3739,7 +4564,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 272 80 0)
+			(at 132 170 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3752,7 +4577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 272 80 0)
+			(at 132 170 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3764,7 +4589,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 272 80 0)
+			(at 132 170 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3776,10 +4601,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "38183cb8-a1be-4b24-86d3-3917a419c47e")
+			(uuid "157401e9-22a2-4748-b662-6e373d8760f8")
 		)
 		(pin "2"
-			(uuid "55aa0636-3f7b-4924-ab0f-12cecdf477c6")
+			(uuid "1b36fb32-b26b-4758-9b60-8540496c65f7")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3792,7 +4617,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 272 92 0)
+		(at 132 140 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3801,9 +4626,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c4051471-2013-44b4-843e-099dab63d0e3")
+		(uuid "d08ec19a-efaf-442a-967d-fb43268ba185")
 		(property "Reference" "R4"
-			(at 266 84 0)
+			(at 126 132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3815,7 +4640,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 266 101 0)
+			(at 126 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3827,7 +4652,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 272 92 0)
+			(at 132 140 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3840,7 +4665,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 272 92 0)
+			(at 132 140 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3852,7 +4677,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 272 92 0)
+			(at 132 140 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3864,10 +4689,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d9cc1e31-ec9e-4f20-96ad-44b4ebbe787f")
+			(uuid "dec5cedc-7006-41cb-8a33-e5dcb3bfff59")
 		)
 		(pin "2"
-			(uuid "27b11336-0801-4beb-8727-0a2dbaa979b8")
+			(uuid "474178da-d850-4e1c-b806-b402d5f72b50")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3880,7 +4705,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 272 108 0)
+		(at 132 180 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3889,9 +4714,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "96f84d8e-1ef6-43a7-9865-d71fc25db282")
+		(uuid "b9f4878e-8c4f-48be-b98d-2ec486c8fe84")
 		(property "Reference" "R13"
-			(at 266 100 0)
+			(at 126 172 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3903,7 +4728,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 266 117 0)
+			(at 126 189 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3915,7 +4740,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 272 108 0)
+			(at 132 180 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3928,7 +4753,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 272 108 0)
+			(at 132 180 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3940,7 +4765,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 272 108 0)
+			(at 132 180 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3952,10 +4777,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "974820f2-b12a-4663-aa03-54cfd5ed1ef5")
+			(uuid "5b8d3f2f-f997-4d3b-9664-8708b3675f46")
 		)
 		(pin "2"
-			(uuid "20ca5dea-fdb9-4e02-a85c-bfb4ea0df657")
+			(uuid "8f8b6e4c-8be4-4f58-8e6b-a8f8fee34272")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3968,7 +4793,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 272 120 0)
+		(at 136 190 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3977,9 +4802,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "26986a25-ce98-4c89-9d92-c1a291c12743")
+		(uuid "4501c31a-9c79-41b9-a50f-d63557fb366e")
 		(property "Reference" "R14"
-			(at 266 112 0)
+			(at 130 182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -3991,7 +4816,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 266 129 0)
+			(at 130 199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4003,7 +4828,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 272 120 0)
+			(at 136 190 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4016,7 +4841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 272 120 0)
+			(at 136 190 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4028,7 +4853,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 272 120 0)
+			(at 136 190 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4040,10 +4865,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4cfc3cde-11ea-4788-b90b-21b91dbaf8b5")
+			(uuid "c4ecc3f9-40d2-4062-ac3d-d1c32853b1ec")
 		)
 		(pin "2"
-			(uuid "9833396d-57ee-4038-9f5e-af59733bc9b5")
+			(uuid "39440cc6-8809-4eb6-bb0a-641cd3501d59")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4056,7 +4881,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 148 142 0)
+		(at 24 155 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4065,9 +4890,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f83e1a42-4c38-4c30-a1af-9bd1e965df5b")
+		(uuid "711e8f77-53b8-4ced-a70e-626be0475473")
 		(property "Reference" "C11"
-			(at 142 134 0)
+			(at 18 147 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4079,7 +4904,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 142 151 0)
+			(at 18 164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4091,7 +4916,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 148 142 0)
+			(at 24 155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4104,7 +4929,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148 142 0)
+			(at 24 155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4116,7 +4941,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148 142 0)
+			(at 24 155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4128,10 +4953,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "951f58cc-8034-42a9-8938-0f0c22159f08")
+			(uuid "c1da2095-8045-4137-8e77-3e883884d1d6")
 		)
 		(pin "2"
-			(uuid "a6388212-08a8-438f-93e6-f791302c7b2d")
+			(uuid "caf7cb8a-00f1-4154-8c7b-edba70651018")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4144,7 +4969,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 156 142 0)
+		(at 34 155 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4153,9 +4978,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3642badd-ee14-4fcc-856d-612de0f6dba1")
+		(uuid "37c428f1-fe9b-4344-beed-b52ac24bbeda")
 		(property "Reference" "C12"
-			(at 150 134 0)
+			(at 28 147 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4167,7 +4992,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 150 151 0)
+			(at 28 164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4179,7 +5004,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 156 142 0)
+			(at 34 155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4192,7 +5017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156 142 0)
+			(at 34 155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4204,7 +5029,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 156 142 0)
+			(at 34 155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4216,10 +5041,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "986a6826-f8cc-46e0-a529-cc12502a9ff4")
+			(uuid "5489f151-c0ea-45e6-a097-44ce518db6ae")
 		)
 		(pin "2"
-			(uuid "88e403d3-104e-405b-afed-039b7f2c5a07")
+			(uuid "998b68fd-4d37-4644-adb2-171c3077685c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4232,7 +5057,7 @@
 	)
 	(symbol
 		(lib_id "Sensor_Temperature:MAX31855KASA")
-		(at 100 200 0)
+		(at 269 149 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4241,9 +5066,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2faf6dcd-35d4-420f-a29a-6f829fb4e3be")
+		(uuid "3586d0cf-c552-4e6f-b764-2aea63dbfadf")
 		(property "Reference" "U4"
-			(at 94 192 0)
+			(at 263 141 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4255,7 +5080,7 @@
 			)
 		)
 		(property "Value" "MAX31855KASA+"
-			(at 94 209 0)
+			(at 263 158 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4267,7 +5092,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 100 200 0)
+			(at 269 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4280,7 +5105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100 200 0)
+			(at 269 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4292,7 +5117,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 100 200 0)
+			(at 269 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4304,28 +5129,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "3326146c-412d-4cb5-8402-3d12270e16d6")
+			(uuid "1620a84f-6d85-4f6a-8650-62899decfe28")
 		)
 		(pin "2"
-			(uuid "d2d03e94-e02c-4626-8caf-d9f9b793ea7c")
+			(uuid "a250312c-68ba-49d4-a7d6-501d4b10a233")
 		)
 		(pin "3"
-			(uuid "06927c03-6ba7-4376-b62c-24e0b3e411dc")
+			(uuid "41cce5c7-35aa-46aa-b20e-99d22f105994")
 		)
 		(pin "4"
-			(uuid "ff08d194-2145-4371-8f31-673255b245be")
+			(uuid "2f6eb2f3-c4cf-4dc9-9673-2c6901f775c9")
 		)
 		(pin "5"
-			(uuid "0211a6d9-fd58-43a2-bc94-ac5b2a2d5007")
+			(uuid "857ead7a-d2ee-4960-ba80-37078ae44a46")
 		)
 		(pin "6"
-			(uuid "c19b2775-588e-4f38-9ad1-d32ba4a5863d")
+			(uuid "8724d99c-6fd7-4b25-aacf-79eac435e1a3")
 		)
 		(pin "7"
-			(uuid "2add07ad-4e4e-4b32-9f29-41dee2e1342a")
+			(uuid "a38107e4-8f8c-4e13-a777-7024e6c95e2c")
 		)
 		(pin "8"
-			(uuid "42e4cfa7-4156-4301-83a9-58bdefebe1e4")
+			(uuid "c6beee69-7ab5-4b79-812b-fe04847a5bc8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4338,7 +5163,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 87 216 0)
+		(at 289 164 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4347,9 +5172,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c502650d-fe99-411e-9b8d-fb9640db0ddd")
+		(uuid "7a07be2b-5770-44d1-ac45-9c63a258db62")
 		(property "Reference" "C9"
-			(at 81 208 0)
+			(at 283 156 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4361,7 +5186,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 81 225 0)
+			(at 283 173 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4373,7 +5198,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 87 216 0)
+			(at 289 164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4386,7 +5211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87 216 0)
+			(at 289 164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4398,7 +5223,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 87 216 0)
+			(at 289 164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4410,10 +5235,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c15035c4-ad64-4b0f-8231-5cc1862e436f")
+			(uuid "552b99e6-548f-48bd-9780-8a18e884466c")
 		)
 		(pin "2"
-			(uuid "abb3ecb7-ee36-4104-8267-f7820f430339")
+			(uuid "a1673a16-dd80-4d8c-a634-16a3c2cf8d04")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4426,7 +5251,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 68 182 0)
+		(at 244 150.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4435,9 +5260,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1ef394c4-7ca7-461c-87db-694aa1f8f21e")
+		(uuid "a934a292-ad93-40aa-9e0c-0e53782a124c")
 		(property "Reference" "R5"
-			(at 62 174 0)
+			(at 238 142.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4449,7 +5274,7 @@
 			)
 		)
 		(property "Value" "150"
-			(at 62 191 0)
+			(at 238 159.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4461,7 +5286,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 68 182 0)
+			(at 244 150.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4474,7 +5299,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68 182 0)
+			(at 244 150.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4486,7 +5311,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68 182 0)
+			(at 244 150.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4498,10 +5323,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "27cdc0cb-1bba-44a0-878d-52e4b2d0a582")
+			(uuid "764bf21d-9f13-44f9-b157-b2bf795482d8")
 		)
 		(pin "2"
-			(uuid "7ef31f41-b188-45f2-9e61-a667bd3686e0")
+			(uuid "186255f6-61ad-4eb7-9f0c-6972e161d110")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4514,7 +5339,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 68 196 0)
+		(at 244 155.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4523,9 +5348,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ff69a2d7-5c7e-4288-90ce-4a998808b40d")
+		(uuid "aeb4ebb3-9c2f-4041-ad73-005277736ed3")
 		(property "Reference" "R6"
-			(at 62 188 0)
+			(at 238 147.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4537,7 +5362,7 @@
 			)
 		)
 		(property "Value" "150"
-			(at 62 205 0)
+			(at 238 164.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4549,7 +5374,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 68 196 0)
+			(at 244 155.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4562,7 +5387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68 196 0)
+			(at 244 155.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4574,7 +5399,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68 196 0)
+			(at 244 155.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4586,10 +5411,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "65732401-f9d0-43e1-afee-d85c2b59fa7a")
+			(uuid "f9a2e849-ccea-4c02-be8d-90f2e962ac61")
 		)
 		(pin "2"
-			(uuid "81783eb4-f474-4159-92ea-ff973e108926")
+			(uuid "a9a1b4b7-e4fc-4bf1-afce-585f822bc7ad")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4602,7 +5427,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 57 212 0)
+		(at 224 149 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4611,9 +5436,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3272378a-7806-46eb-bf25-b1867be52ee5")
+		(uuid "56ebe239-3539-4848-8e9b-c340bb2f3d8e")
 		(property "Reference" "C10"
-			(at 51 204 0)
+			(at 218 141 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4625,7 +5450,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 51 221 0)
+			(at 218 158 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4637,7 +5462,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 57 212 0)
+			(at 224 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4650,7 +5475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57 212 0)
+			(at 224 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4662,7 +5487,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 57 212 0)
+			(at 224 149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4674,10 +5499,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c340c145-058d-4432-a984-501e568ca500")
+			(uuid "b3202417-94c4-47ea-bb4c-638a3cc8885f")
 		)
 		(pin "2"
-			(uuid "4ad3c0cd-e5dc-463e-9615-b4f4ca60835f")
+			(uuid "6f51d1f5-2cb7-484d-86ba-564591adf4c8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4690,7 +5515,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 48 190 0)
+		(at 199 179 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4699,9 +5524,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0f3849a2-0992-47ad-ac07-dced3b8a7ca5")
+		(uuid "81051642-be09-4e3e-a201-548427d905d6")
 		(property "Reference" "J3"
-			(at 42 182 0)
+			(at 193 171 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4713,7 +5538,7 @@
 			)
 		)
 		(property "Value" "Thermocouple_K"
-			(at 42 199 0)
+			(at 193 188 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4725,7 +5550,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
-			(at 48 190 0)
+			(at 199 179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4738,7 +5563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48 190 0)
+			(at 199 179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4750,7 +5575,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48 190 0)
+			(at 199 179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4762,10 +5587,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5343c23e-7b06-4b79-85c7-6cdc71c70a2b")
+			(uuid "f7e5d222-2ba5-4014-a5be-5fe092801b2c")
 		)
 		(pin "2"
-			(uuid "10b84798-b1f6-4445-bdbe-5895f9bcb19a")
+			(uuid "aa54f61e-8f26-4ad6-9c80-2168705060bf")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4778,7 +5603,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 190 220 0)
+		(at 74 243 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4787,9 +5612,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8d908d9b-9d6b-48cd-9b34-870453694fa3")
+		(uuid "9bb38800-f342-4f42-986e-d132a72cca07")
 		(property "Reference" "Q1"
-			(at 184 212 0)
+			(at 68 235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4801,7 +5626,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 184 229 0)
+			(at 68 252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4813,7 +5638,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 190 220 0)
+			(at 74 243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4826,7 +5651,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190 220 0)
+			(at 74 243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4838,7 +5663,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 190 220 0)
+			(at 74 243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4850,13 +5675,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "5168862f-09b8-4306-bb98-314a36bdb5f8")
+			(uuid "92e8dca5-3ec7-43fc-ae83-50f8090565e3")
 		)
 		(pin "2"
-			(uuid "832bf380-2c10-49f0-a806-48fb9fef6f5d")
+			(uuid "67f6736d-1a10-4706-8786-53a233d19daf")
 		)
 		(pin "3"
-			(uuid "24d91b09-efa8-4313-a3d3-48d552fe6443")
+			(uuid "2dec0f11-8862-47c1-8873-1ce6da915dd7")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4869,7 +5694,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 208 220 0)
+		(at 104 243 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4878,9 +5703,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9c39ad4f-9d03-4ec3-93b8-b1ff46cd534a")
+		(uuid "27332338-a8e8-41dd-ace1-3d02a48fae4e")
 		(property "Reference" "Q2"
-			(at 202 212 0)
+			(at 98 235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4892,7 +5717,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 202 229 0)
+			(at 98 252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4904,7 +5729,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 208 220 0)
+			(at 104 243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4917,7 +5742,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208 220 0)
+			(at 104 243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4929,7 +5754,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208 220 0)
+			(at 104 243 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4941,13 +5766,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "2e8422a3-ebe6-4943-8bc2-38a038bb136b")
+			(uuid "51e3a59c-0c57-40d5-a93c-805bb59907ef")
 		)
 		(pin "2"
-			(uuid "de78bbfa-36c9-45af-b4f9-df8b8a9f048c")
+			(uuid "49788300-fac7-4127-b19c-18f1bb7d2dcc")
 		)
 		(pin "3"
-			(uuid "a3f46d41-6baa-4b48-ac09-64d36ae57590")
+			(uuid "bb7ce46c-376e-474a-abc4-f727482a4042")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4960,7 +5785,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 173 212 0)
+		(at 49 248 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4969,9 +5794,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "00295fbc-7836-4884-854a-4bdc924c1324")
+		(uuid "f0ea025d-e25e-4ce8-956e-3c5b29d3c5fb")
 		(property "Reference" "R7"
-			(at 167 204 0)
+			(at 43 240 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4983,7 +5808,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 167 221 0)
+			(at 43 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -4995,7 +5820,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 173 212 0)
+			(at 49 248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5008,7 +5833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173 212 0)
+			(at 49 248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5020,7 +5845,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 173 212 0)
+			(at 49 248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5032,10 +5857,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "30a4e41c-debc-4a7a-b40f-b6050104a66b")
+			(uuid "4c36d5aa-2fd2-4e5a-9c69-30536fa46058")
 		)
 		(pin "2"
-			(uuid "60379828-2054-49ae-a0c7-72e6e6ec5fa5")
+			(uuid "caa31087-84fc-4beb-8e0c-4c31695f967b")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5048,7 +5873,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 173 198 0)
+		(at 34 238 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5057,9 +5882,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b7311f1a-398c-43d2-af94-7680b8484d75")
+		(uuid "c5abd5f1-590e-48c0-9a1b-00d0d190d1b2")
 		(property "Reference" "R8"
-			(at 167 190 0)
+			(at 28 230 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5071,7 +5896,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 167 207 0)
+			(at 28 247 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5083,7 +5908,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 173 198 0)
+			(at 34 238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5096,7 +5921,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173 198 0)
+			(at 34 238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5108,7 +5933,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 173 198 0)
+			(at 34 238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5120,10 +5945,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3a89aa08-2dd1-4a2f-b1ad-9200b41e37f7")
+			(uuid "36556550-c1ec-4653-b864-5dd68b7899c7")
 		)
 		(pin "2"
-			(uuid "2cd58ee8-2a1c-4dd4-9f34-4bd5642f23ed")
+			(uuid "7db8567b-7884-46a3-82b3-6f59b8a1fd29")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5136,7 +5961,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 226 212 0)
+		(at 119 248 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5145,9 +5970,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c2d0f323-4177-40e3-a140-4ebb874c789f")
+		(uuid "4194a113-3c34-49e4-9a66-1a130dd50a26")
 		(property "Reference" "R9"
-			(at 220 204 0)
+			(at 113 240 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5159,7 +5984,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 220 221 0)
+			(at 113 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5171,7 +5996,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 226 212 0)
+			(at 119 248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5184,7 +6009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226 212 0)
+			(at 119 248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5196,7 +6021,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226 212 0)
+			(at 119 248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5208,10 +6033,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5d221e4e-aa08-481b-a3ce-19721c018afa")
+			(uuid "10868389-2227-4dbf-8d70-1e9ee70807bf")
 		)
 		(pin "2"
-			(uuid "4336ec14-b734-49a6-8575-0a728ab09d6e")
+			(uuid "908a1556-cf04-41bb-90df-d382cb90da95")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5224,7 +6049,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 226 198 0)
+		(at 134 238 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5233,9 +6058,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a8ec57b3-4bc1-4b29-9d13-a8c04d717cc0")
+		(uuid "fd1e30ef-cef7-4525-b960-f0158aefcdc4")
 		(property "Reference" "R10"
-			(at 220 190 0)
+			(at 128 230 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5247,7 +6072,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 220 207 0)
+			(at 128 247 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5259,7 +6084,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 226 198 0)
+			(at 134 238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5272,7 +6097,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226 198 0)
+			(at 134 238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5284,7 +6109,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226 198 0)
+			(at 134 238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5296,10 +6121,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f85192bc-f05f-4c7b-965d-47cfed88371c")
+			(uuid "887e143e-e622-404c-9f9c-fc22bba9a8f0")
 		)
 		(pin "2"
-			(uuid "5e4132e7-04c6-4a25-8921-0ab4c4b8be3d")
+			(uuid "32a33158-cee1-4839-9655-e3fcbbc0b9cb")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5312,7 +6137,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 172 250 0)
+		(at 134 268 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5321,9 +6146,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0d2dc825-9aa5-4671-abcc-1adb62a597e2")
+		(uuid "0d5fc141-745c-49c4-b584-449561d69d1c")
 		(property "Reference" "J4"
-			(at 166 242 0)
+			(at 128 260 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5335,7 +6160,7 @@
 			)
 		)
 		(property "Value" "SSR_Control"
-			(at 166 259 0)
+			(at 128 277 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5347,7 +6172,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
-			(at 172 250 0)
+			(at 134 268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5360,7 +6185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172 250 0)
+			(at 134 268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5372,7 +6197,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172 250 0)
+			(at 134 268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5384,10 +6209,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cfa1db04-36e7-4b4c-b018-be03bba488e3")
+			(uuid "5726ba75-c0ef-40ef-a221-4572df047021")
 		)
 		(pin "2"
-			(uuid "984a7f65-e98a-472f-888d-f47ecb6f8cef")
+			(uuid "b2c9bc5b-3520-4362-9e0d-12da15594ec7")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5400,7 +6225,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 228 250 0)
+		(at 164 268 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5409,9 +6234,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b2946b16-fe0e-4403-a2c7-935309ebd8ed")
+		(uuid "37b3be02-b4fe-4923-9a8e-d5c8a7749be0")
 		(property "Reference" "J5"
-			(at 222 242 0)
+			(at 158 260 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5423,7 +6248,7 @@
 			)
 		)
 		(property "Value" "Manual_Switch"
-			(at 222 259 0)
+			(at 158 277 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5435,7 +6260,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
-			(at 228 250 0)
+			(at 164 268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5448,7 +6273,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228 250 0)
+			(at 164 268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5460,7 +6285,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 228 250 0)
+			(at 164 268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5472,10 +6297,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8e2c2621-315f-42ce-9e07-777aaf37fc6d")
+			(uuid "7be47f1c-9d1a-4b21-a000-323c286a4157")
 		)
 		(pin "2"
-			(uuid "2a02e2b1-d284-4c58-b1c7-9951d444b9d2")
+			(uuid "dcab40e3-d901-4eaa-8e89-a0c60bac4635")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5488,7 +6313,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x05")
-		(at 300 185 0)
+		(at 262 237 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5497,9 +6322,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "36032c6c-e3ab-436b-8176-949f9e24b95d")
+		(uuid "80dbe9b5-f3b1-40a6-b63d-ddb43ba294b4")
 		(property "Reference" "J7"
-			(at 294 177 0)
+			(at 256 229 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5511,7 +6336,7 @@
 			)
 		)
 		(property "Value" "ESP_Breakout_1"
-			(at 294 194 0)
+			(at 256 246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5523,7 +6348,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-5-3.81_1x05_P3.81mm_Horizontal"
-			(at 300 185 0)
+			(at 262 237 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5536,7 +6361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 300 185 0)
+			(at 262 237 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5548,7 +6373,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 300 185 0)
+			(at 262 237 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5560,19 +6385,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "1eb06367-8b23-4c2d-bf61-8b5c1775bfb1")
+			(uuid "8a5c7be8-4fbe-4113-9600-21d4733939b8")
 		)
 		(pin "2"
-			(uuid "70520866-d29a-4e92-b19a-0875b947c536")
+			(uuid "07e07a6d-3a42-43c4-b777-0718360c1502")
 		)
 		(pin "3"
-			(uuid "89ddd51e-9ffc-4100-9bb6-bfddee88765f")
+			(uuid "51b646dc-05d2-4b29-a202-564bf551a80b")
 		)
 		(pin "4"
-			(uuid "a0ab715b-6b63-42d3-9582-0d5ddd08ec93")
+			(uuid "24082943-74cf-431e-a1ae-9805362908f5")
 		)
 		(pin "5"
-			(uuid "6f6fc0d4-5653-412b-8b6c-71b386f64e72")
+			(uuid "60064a22-f52b-4657-b66e-20b56ef057d2")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5585,7 +6410,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 300 203 0)
+		(at 262 257 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5594,9 +6419,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d6d05685-60f5-4f10-8792-2012421ef2c6")
+		(uuid "ecda6a58-4390-4e43-9b61-95a3bb0a2a44")
 		(property "Reference" "J8"
-			(at 294 195 0)
+			(at 256 249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5608,7 +6433,7 @@
 			)
 		)
 		(property "Value" "ESP_Breakout_2"
-			(at 294 212 0)
+			(at 256 266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5620,7 +6445,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-4-3.81_1x04_P3.81mm_Horizontal"
-			(at 300 203 0)
+			(at 262 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5633,7 +6458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 300 203 0)
+			(at 262 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5645,7 +6470,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 300 203 0)
+			(at 262 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5657,16 +6482,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "34e99998-6d9b-43c6-ad0d-517a79f2f280")
+			(uuid "dfacd841-351d-4ad0-8f56-be75b5486079")
 		)
 		(pin "2"
-			(uuid "d383b113-c4a1-4b84-bf06-e4062e4dfd2a")
+			(uuid "f806f095-5148-4d16-a4ad-9530dde515e1")
 		)
 		(pin "3"
-			(uuid "597d7b77-ec54-4139-8366-106a23b03fe4")
+			(uuid "0611ea9a-b625-471b-8719-66ca118ef17e")
 		)
 		(pin "4"
-			(uuid "67654106-e241-4ab0-8deb-4e09b0ff6429")
+			(uuid "940776bd-73ff-40e3-b824-ea6d3200a9be")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5679,7 +6504,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 300 221 0)
+		(at 262 275 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5688,9 +6513,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f7360770-4a2a-45c5-a766-07198adef4d0")
+		(uuid "809124d1-408b-44f8-8e07-18558cbea33f")
 		(property "Reference" "J9"
-			(at 294 213 0)
+			(at 256 267 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5702,7 +6527,7 @@
 			)
 		)
 		(property "Value" "Optical_Sensor"
-			(at 294 230 0)
+			(at 256 284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5714,7 +6539,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal"
-			(at 300 221 0)
+			(at 262 275 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5727,7 +6552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 300 221 0)
+			(at 262 275 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5739,7 +6564,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 300 221 0)
+			(at 262 275 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5751,13 +6576,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "610a0308-1d65-463b-8518-d1d02655c0e8")
+			(uuid "a641f09f-ee54-4e8b-9888-8aef180176e7")
 		)
 		(pin "2"
-			(uuid "12157af1-e79a-4d39-9a3f-67aad096bac7")
+			(uuid "a4d2d3c8-b319-4e88-be29-5df0cbf2ab6f")
 		)
 		(pin "3"
-			(uuid "e0e01403-7296-4ea6-a333-45973bcff0f3")
+			(uuid "b589be6f-666d-4745-b963-1507f1babda8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5770,7 +6595,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 355 180 0)
+		(at 222 237 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5779,9 +6604,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fc6c486f-446a-4a9a-b915-9a9ed3faf3cc")
+		(uuid "543983e1-81df-4668-94ec-c5884d90cb4a")
 		(property "Reference" "D3"
-			(at 349 172 0)
+			(at 216 229 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5793,7 +6618,7 @@
 			)
 		)
 		(property "Value" "POWER"
-			(at 349 189 0)
+			(at 216 246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5805,7 +6630,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 355 180 0)
+			(at 222 237 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5818,7 +6643,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355 180 0)
+			(at 222 237 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5830,7 +6655,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355 180 0)
+			(at 222 237 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5842,10 +6667,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf7ba212-b0b8-49a8-95e0-288a23d2d8e9")
+			(uuid "6a10ee4f-6d60-4e1f-b148-cb4f23ad1d41")
 		)
 		(pin "2"
-			(uuid "83d1481a-6adc-4af4-9066-97b766eae8db")
+			(uuid "09246880-c921-410f-8e30-fe00aa3ed163")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5858,7 +6683,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 355 172 0)
+		(at 212 230 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5867,9 +6692,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3516b387-2466-4dcc-8539-c2d8f60047bb")
+		(uuid "c1d8ecb1-4d30-4eaf-a3f9-7181a4060d12")
 		(property "Reference" "R15"
-			(at 349 164 0)
+			(at 206 222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5881,7 +6706,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 349 181 0)
+			(at 206 239 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5893,7 +6718,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 355 172 0)
+			(at 212 230 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5906,7 +6731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355 172 0)
+			(at 212 230 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5918,7 +6743,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355 172 0)
+			(at 212 230 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5930,10 +6755,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c1e1f1ce-a23a-4c87-9f57-e282369af29f")
+			(uuid "107b8852-3f6f-447a-8337-a242c9266381")
 		)
 		(pin "2"
-			(uuid "55137230-207d-45f6-a871-aab0eb4e00b7")
+			(uuid "5ab3d3a3-82c2-4129-aa22-56966987512b")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5946,7 +6771,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 355 196 0)
+		(at 222 257 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5955,9 +6780,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "049cc4c8-90fa-45cd-9ad8-63ae7abec2a4")
+		(uuid "32900cc2-430d-45f2-9925-dae45f156fea")
 		(property "Reference" "D4"
-			(at 349 188 0)
+			(at 216 249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5969,7 +6794,7 @@
 			)
 		)
 		(property "Value" "ENABLED"
-			(at 349 205 0)
+			(at 216 266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -5981,7 +6806,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 355 196 0)
+			(at 222 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5994,7 +6819,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355 196 0)
+			(at 222 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6006,7 +6831,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355 196 0)
+			(at 222 257 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6018,10 +6843,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f83fb539-2eee-4087-8ad6-81a4e66da041")
+			(uuid "c639c06b-3acd-4f4e-a468-1e6cc5384859")
 		)
 		(pin "2"
-			(uuid "2a6c60ea-bc04-4040-a61b-86af655fed88")
+			(uuid "3506771d-82b0-439a-a82c-e1521bf4b655")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6034,7 +6859,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 355 188 0)
+		(at 212 250 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6043,9 +6868,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2cef4f70-4c13-4a71-8fb6-214fe8286674")
+		(uuid "78872a07-2db7-419a-b4e2-c1697483839a")
 		(property "Reference" "R16"
-			(at 349 180 0)
+			(at 206 242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6057,7 +6882,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 349 197 0)
+			(at 206 259 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6069,7 +6894,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 355 188 0)
+			(at 212 250 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6082,7 +6907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355 188 0)
+			(at 212 250 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6094,7 +6919,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355 188 0)
+			(at 212 250 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6106,10 +6931,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "62574318-8b71-439c-b8e5-bd24e572d5eb")
+			(uuid "f911246b-8605-4a38-a48c-a21f674b5aa6")
 		)
 		(pin "2"
-			(uuid "7333f69a-4990-4e64-97f2-b5ce56a95ccd")
+			(uuid "e19e3a3e-a392-4084-9424-0ccf6e631e93")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6122,7 +6947,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 355 212 0)
+		(at 222 277 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6131,9 +6956,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b34fceb4-fa7e-4f79-ba20-61666975b3d8")
+		(uuid "ca9dab6e-153a-4b86-bee6-acefb00c190e")
 		(property "Reference" "D5"
-			(at 349 204 0)
+			(at 216 269 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6145,7 +6970,7 @@
 			)
 		)
 		(property "Value" "HEATING"
-			(at 349 221 0)
+			(at 216 286 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6157,7 +6982,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 355 212 0)
+			(at 222 277 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6170,7 +6995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355 212 0)
+			(at 222 277 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6182,7 +7007,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355 212 0)
+			(at 222 277 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6194,10 +7019,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "57ca1a20-f098-4300-b75b-6c5909d241f1")
+			(uuid "5e37f59d-16b1-4507-abd6-8f7b68d5186e")
 		)
 		(pin "2"
-			(uuid "b67c2362-478c-41d4-bf36-2fba939c50a3")
+			(uuid "8a7e0416-53d4-4c7e-bcf4-8a2051645ba9")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6210,7 +7035,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 355 204 0)
+		(at 212 270 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6219,9 +7044,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8cba163b-9519-4a65-8dec-1d701f2acce4")
+		(uuid "f767c4c1-00c6-452e-bc33-844c5eeaf0c1")
 		(property "Reference" "R17"
-			(at 349 196 0)
+			(at 206 262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6233,7 +7058,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 349 213 0)
+			(at 206 279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6245,7 +7070,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 355 204 0)
+			(at 212 270 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6258,7 +7083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355 204 0)
+			(at 212 270 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6270,7 +7095,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 355 204 0)
+			(at 212 270 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6282,10 +7107,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "21f94e7a-bfa9-47c5-90e8-05a03c0ae90b")
+			(uuid "79e44cd9-fc7f-4fef-a6de-6af90b5b1ae9")
 		)
 		(pin "2"
-			(uuid "73eb2f6c-f8ea-4d60-8634-0aeeb1aa4c04")
+			(uuid "cd654f21-db46-479b-b933-71ca4b08b76f")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6298,7 +7123,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 150 158 0)
+		(at 240 252 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6307,9 +7132,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6b4ceec9-65ee-4f31-b293-4f0ab8c13912")
+		(uuid "0c28a64b-7123-493f-98e3-67a29788cae6")
 		(property "Reference" "H1"
-			(at 144 150 0)
+			(at 234 244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6321,7 +7146,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 144 167 0)
+			(at 234 261 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6333,7 +7158,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 150 158 0)
+			(at 240 252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6346,7 +7171,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 150 158 0)
+			(at 240 252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6358,7 +7183,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 150 158 0)
+			(at 240 252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6370,7 +7195,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bc8d79e0-1ec5-498f-8902-fc956768eb7f")
+			(uuid "90032301-d75e-4a46-b979-bb29496f2a65")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6383,7 +7208,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 165 158 0)
+		(at 240 267 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6392,9 +7217,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3be2e7dc-81d0-4f6c-bfd2-bcbc1aa98ecf")
+		(uuid "ff53e4b9-659a-42fa-aa10-b8c821e49317")
 		(property "Reference" "H2"
-			(at 159 150 0)
+			(at 234 259 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6406,7 +7231,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 159 167 0)
+			(at 234 276 0)
 			(show_name no)
 			(do_not_autoplace no)
 			
@@ -6418,7 +7243,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 165 158 0)
+			(at 240 267 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6431,7 +7256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165 158 0)
+			(at 240 267 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6443,7 +7268,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165 158 0)
+			(at 240 267 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6455,7 +7280,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2325116d-e49c-4815-9fcb-ee7bf9c5d648")
+			(uuid "6d964194-0395-4563-a1b6-3baf1eaa3a32")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6468,7 +7293,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 180 25 0)
+		(at 24 43.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6477,24 +7302,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9de3b702-67aa-4a14-b3d2-d5baed6ada24")
+		(uuid "319f420c-a8cc-4f8b-8e63-fac197dfb603")
 		(property "Reference" "#FLG00"
-			(at 180 20 0)
+			(at 24 38.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PWR_FLAG"
-			(at 180 18 0)
+			(at 24 36.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 180 25 0)
+			(at 24 43.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "01c9edf5-ac5e-474d-b995-a85455df2473")
+			(uuid "c89a85ff-8047-4a7f-b12d-c44deea78148")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6507,7 +7332,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 195 25 0)
+		(at 160 84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6516,24 +7341,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0ffe7dae-2078-4cc0-99c0-279096634484")
+		(uuid "359b2e49-bd02-47bc-92f2-1456f7ce5ffa")
 		(property "Reference" "#FLG01"
-			(at 195 20 0)
+			(at 160 79 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PWR_FLAG"
-			(at 195 18 0)
+			(at 160 77 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 195 25 0)
+			(at 160 84 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "c0ac08f9-1825-4c51-a7a0-a998c3d878c2")
+			(uuid "fb334c24-6aed-41d1-8ad1-c2b0f24813a3")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6546,7 +7371,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 210 25 0)
+		(at 154 40 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6555,24 +7380,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cc43296f-47c9-4d82-8e27-1b851a44f166")
+		(uuid "f83a5b45-026b-42af-b414-e3a4a965d882")
 		(property "Reference" "#FLG02"
-			(at 210 20 0)
+			(at 154 35 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PWR_FLAG"
-			(at 210 18 0)
+			(at 154 33 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 210 25 0)
+			(at 154 40 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "d84b12eb-9bd5-4b50-a2a3-397b11ad8d1c")
+			(uuid "c86e58bc-5e72-48f5-9a0b-fb8bd581a781")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -6585,7 +7410,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 225 25 0)
+		(at 224.24 33.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6594,24 +7419,24 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a9cf113f-2c8e-4e3a-b29a-7794bd308ac8")
+		(uuid "362f4de2-d269-4e60-9503-7b239d06bb11")
 		(property "Reference" "#FLG03"
-			(at 225 20 0)
+			(at 224.24 28.759999999999998 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PWR_FLAG"
-			(at 225 18 0)
+			(at 224.24 26.759999999999998 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 225 25 0)
+			(at 224.24 33.76 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "abfdbeca-f352-4f4a-9cd5-afccfca369c3")
+			(uuid "e01473c7-4126-4aba-9001-639fd695785d")
 		)
 		(instances
 			(project "EFurnace-Controller"
