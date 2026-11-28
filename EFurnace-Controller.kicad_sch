@@ -43,7 +43,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f442e83e-2f69-40a3-9bb4-5f16c9b25291")
+		(uuid "86997d44-e802-4253-977e-c65e6d133c3b")
 	)
 	(text "USB-C + 3V3 LDO"
 		(exclude_from_sim no)
@@ -54,7 +54,7 @@
 			)
 			(justify left)
 		)
-		(uuid "61822bba-7ac7-43e4-8afe-f33de098f3f5")
+		(uuid "ec87b235-ffcf-4ae3-897f-d97897783e16")
 	)
 	(text "ESP32-C3-MINI-1U"
 		(exclude_from_sim no)
@@ -65,7 +65,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5d64ddde-2ba3-4115-8b06-b5210e237d80")
+		(uuid "674e2614-1033-42d3-82a6-3b34377bbabe")
 	)
 	(text "THERMOCOUPLE MAX31855KASA+"
 		(exclude_from_sim no)
@@ -76,29 +76,29 @@
 			)
 			(justify left)
 		)
-		(uuid "ab34f71e-ecf6-4466-8fd8-610fe27beeb3")
+		(uuid "2f33211a-bde6-489a-b847-36f53c8f1b00")
 	)
 	(text "HEATER CONTROL (series-AND low-side)"
 		(exclude_from_sim no)
-		(at 22 219 0)
+		(at 54 220 0)
 		(effects
 			(font
 				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "e0f8a985-890a-4193-bce3-542ecbfb9f9e")
+		(uuid "6e730406-6387-4b34-b68f-810b9dbbeef3")
 	)
 	(text "BREAKOUT + STATUS LEDs"
 		(exclude_from_sim no)
-		(at 212 217 0)
+		(at 202 208 0)
 		(effects
 			(font
 				(size 2.2 2.2)
 			)
 			(justify left)
 		)
-		(uuid "5864014e-a790-4ffc-8d78-fff3b09c4fdb")
+		(uuid "a23a5478-642d-48ad-90a7-f14825a86adc")
 	)
 	(wire
 		(pts
@@ -108,7 +108,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "391f9bb6-3894-49ec-90a4-f3e13641f2ec")
+		(uuid "4e5120f6-f2b6-4f17-81db-5dcc1274221d")
 	)
 	(wire
 		(pts
@@ -118,7 +118,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "69213b69-3395-4d55-93c3-ecc7571ddb90")
+		(uuid "e3c04db1-8ff6-4f57-8d64-53e39a4534d4")
 	)
 	(wire
 		(pts
@@ -128,7 +128,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8db0c779-c366-42e9-8031-64a01f2b1f7c")
+		(uuid "d7a77418-a00d-4fc5-8533-b2ab4bf75223")
 	)
 	(wire
 		(pts
@@ -138,7 +138,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "95d8dfb8-c998-4e61-9b33-61fd7ae6d238")
+		(uuid "7b24168f-931b-4013-b94e-07c1cb243936")
 	)
 	(wire
 		(pts
@@ -148,7 +148,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d286f1c8-061d-45f8-b539-a5e6fa9fb5f1")
+		(uuid "43810351-fa99-4a29-bbeb-12a8b20e038d")
 	)
 	(wire
 		(pts
@@ -158,7 +158,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4b378ffd-2558-4144-9fd7-306739dfd1d2")
+		(uuid "fa473971-6a95-49fe-bc6d-db7470f01fe6")
 	)
 	(wire
 		(pts
@@ -168,7 +168,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "31b7f666-ef90-46a8-a757-fcf8fb1f0622")
+		(uuid "160fa43e-438d-48ba-995a-454bdf2f6d88")
 	)
 	(wire
 		(pts
@@ -178,7 +178,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5540b24b-3059-46f4-9879-88da6567a3ed")
+		(uuid "3de6dd9f-4f4c-445b-8c7c-69ad50afadc1")
 	)
 	(wire
 		(pts
@@ -188,7 +188,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "702bc946-7b16-4051-a7c1-8f6352954ea0")
+		(uuid "5f49977c-061c-4633-8af9-de54979f30b4")
 	)
 	(wire
 		(pts
@@ -198,7 +198,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9a521834-71d0-4f8f-bbce-9f0a8e97ac1b")
+		(uuid "43e3f7a1-103c-4ddd-bd91-3152da2533dd")
 	)
 	(wire
 		(pts
@@ -208,7 +208,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fd404e9a-a81a-44f3-9c5c-31a7f725a785")
+		(uuid "ea1bda33-a553-43c6-a308-5a17819ba662")
 	)
 	(wire
 		(pts
@@ -218,7 +218,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6452cba6-a9a9-4f3e-a0f2-a93fd8fadb36")
+		(uuid "a2fce3ce-8731-47fb-9f18-8ecb8e6896d9")
 	)
 	(wire
 		(pts
@@ -228,7 +228,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3a2ede5e-16ca-4788-911d-1ea2de9131ed")
+		(uuid "2f930962-b115-4834-a707-090021c554ce")
 	)
 	(wire
 		(pts
@@ -238,7 +238,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7f136d39-5d0e-4acb-bd24-e50f07f4ade8")
+		(uuid "77e56ec6-d343-4a1e-8fef-8f70d8ccbbbf")
 	)
 	(wire
 		(pts
@@ -248,7 +248,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6a9b03bb-3277-40c6-bda3-cd9858f2b429")
+		(uuid "efb1b10e-c1e8-4fcf-bf42-3325afa4c8d3")
 	)
 	(wire
 		(pts
@@ -258,7 +258,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c9341e5a-d160-4b82-acd4-9612ea52279f")
+		(uuid "c3df97dc-3c62-4048-b7f3-cfe72fef25f2")
 	)
 	(wire
 		(pts
@@ -268,7 +268,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "775f8ddc-2cd5-41d2-8f60-2b08f7771f96")
+		(uuid "e654c398-8c5e-4818-9556-171b65da84bb")
 	)
 	(wire
 		(pts
@@ -278,7 +278,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "11bd4ffd-bd65-470e-bbba-63e16b24e5f4")
+		(uuid "bfa68092-ecc4-4b22-a87d-26aa18beae46")
 	)
 	(wire
 		(pts
@@ -288,7 +288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57f891ca-d903-47be-a09b-554d3da65b2d")
+		(uuid "c433923d-447b-424c-abdb-adbd27d8eba7")
 	)
 	(wire
 		(pts
@@ -298,7 +298,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d308fb6-6f08-4dcf-b651-b98173432955")
+		(uuid "3d719b04-bf13-449c-a4d5-af113a7b52f0")
 	)
 	(wire
 		(pts
@@ -308,7 +308,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5efd3e8a-ef66-45f8-b5b0-a9d9f12210d5")
+		(uuid "e73b92bc-e271-4a9d-8759-050c8b4516f3")
 	)
 	(wire
 		(pts
@@ -318,7 +318,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fba4342c-997a-427f-8b5c-339f99478e75")
+		(uuid "8f30ea11-7459-423c-a704-79e7fbb865ce")
 	)
 	(wire
 		(pts
@@ -328,7 +328,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5e4bb02a-1639-45ab-9872-4ba8ba263b11")
+		(uuid "ba6bf5d4-55ad-47dc-9792-577cf8db65ab")
 	)
 	(wire
 		(pts
@@ -338,7 +338,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9fac92bb-e4ad-4f01-8ffa-d9b36b38b822")
+		(uuid "a9b21464-546e-40bf-918c-7f9fbbf02ed3")
 	)
 	(wire
 		(pts
@@ -348,7 +348,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e01671ae-b88a-401e-81cf-94908aa381ed")
+		(uuid "249a5623-636f-401d-adc2-5ea82d877f98")
 	)
 	(wire
 		(pts
@@ -358,7 +358,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d28878da-3a39-4a11-9d20-470c7d7d2a71")
+		(uuid "e8795ad8-0ce8-4d2d-9f6f-ab2d65073ac3")
 	)
 	(polyline
 		(pts
@@ -371,7 +371,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "4bb54fae-9047-4c11-8ab7-3d5f2afe92cd")
+		(uuid "92d5c2a6-6acf-4210-b445-ad670931e230")
 	)
 	(wire
 		(pts
@@ -381,7 +381,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9fd61a43-de2a-40fe-881b-cb89a1581a14")
+		(uuid "f790dcfc-cf2a-4284-8760-e17fa1def312")
 	)
 	(wire
 		(pts
@@ -391,7 +391,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "24d315a2-10bf-43ea-9a1a-3362c35a9c86")
+		(uuid "090e548e-195a-41da-98ad-d042c45bd58d")
 	)
 	(wire
 		(pts
@@ -401,7 +401,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2fd2e3c6-61bc-4949-8665-b58b8e7afac6")
+		(uuid "40640817-0751-4609-ba9d-cf348f743910")
 	)
 	(wire
 		(pts
@@ -411,7 +411,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30e1efc5-d85b-4c2f-84b4-05604a36f5f0")
+		(uuid "dfbec203-4dd0-4b2a-92f0-0f7ce7ce96db")
 	)
 	(wire
 		(pts
@@ -421,7 +421,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e8e6097f-3d33-4190-953d-566a92b44986")
+		(uuid "f7145d6b-3de0-4eaf-b7c3-4f557407c2ea")
 	)
 	(wire
 		(pts
@@ -431,7 +431,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1ab6f2a2-ec46-404f-831c-c1f5628b82ea")
+		(uuid "758545cb-b0f0-4383-adce-97233eabbcbf")
 	)
 	(wire
 		(pts
@@ -441,7 +441,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aef5c7d9-9cfa-4303-99e1-375239e0ab46")
+		(uuid "b5b9d78f-050f-4898-8df0-667cb5f43379")
 	)
 	(wire
 		(pts
@@ -451,7 +451,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab59d572-c2f4-4147-88a9-a0a8521aa838")
+		(uuid "45d180c5-170c-44ea-bdfe-cedc1d56c6bd")
 	)
 	(wire
 		(pts
@@ -461,7 +461,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f15032fb-5356-4e4f-b828-21b645eccf69")
+		(uuid "3e82eb93-c4ca-4d93-97c3-4321fd8d5d3f")
 	)
 	(wire
 		(pts
@@ -471,7 +471,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fac49aee-bca7-4955-9eb3-b9b377430635")
+		(uuid "d30a0bd3-abd2-4b54-b902-4302a94f5a3f")
 	)
 	(wire
 		(pts
@@ -481,7 +481,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f24c300c-a472-44f2-ad4f-0788bcebb604")
+		(uuid "21bda91a-baf1-4280-a9ef-522ca7250bea")
 	)
 	(wire
 		(pts
@@ -491,7 +491,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78f90592-3c5d-4b39-a498-e1a18aac8d6d")
+		(uuid "c20a530c-7b5e-4872-ad17-30e1a491ef28")
 	)
 	(wire
 		(pts
@@ -501,7 +501,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0102709d-9942-406d-b6cf-7998f7f0acea")
+		(uuid "df67ea6a-93f5-4983-9bb2-55745f7200d0")
 	)
 	(wire
 		(pts
@@ -511,7 +511,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7c2ea9dc-0533-4ec6-9957-fd1eedaeed6b")
+		(uuid "7a8b4193-5bef-402d-9cda-5595656ff6d6")
 	)
 	(wire
 		(pts
@@ -521,7 +521,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f69a715e-edde-4706-a755-77412817c6d8")
+		(uuid "0f2149a1-3e90-4b7b-ad25-781fea132321")
 	)
 	(wire
 		(pts
@@ -531,7 +531,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ac96334f-0f42-4efa-9e1e-647960e6db0a")
+		(uuid "8fb04596-40da-460c-9497-1b82a02cde6b")
 	)
 	(wire
 		(pts
@@ -541,7 +541,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f0cf1e70-a31a-4a91-bc94-98ff47243d4f")
+		(uuid "46c17911-460e-43a3-b70f-54f03749e35f")
 	)
 	(wire
 		(pts
@@ -551,7 +551,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "abc8d81b-51e0-4572-9d71-1a94064ac7cb")
+		(uuid "bf8a0c0a-bff0-4315-a170-6547e9fc31d9")
 	)
 	(wire
 		(pts
@@ -561,7 +561,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "76a24eff-8a11-4675-81ca-dc84846f52ea")
+		(uuid "718526c7-9469-4393-bc48-7166433bd56e")
 	)
 	(wire
 		(pts
@@ -571,7 +571,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7fd27d20-63dc-4cb9-bf1e-b0166e844a33")
+		(uuid "48c28138-ab3b-4070-8c25-e8884f0c843a")
 	)
 	(wire
 		(pts
@@ -581,7 +581,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e801f54c-d027-457b-8e9f-967d173f10f1")
+		(uuid "1a63543c-37c0-4fef-91a3-594bf2d254a1")
 	)
 	(wire
 		(pts
@@ -591,7 +591,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "288779ab-081b-416a-8bd8-0bf3d5a95067")
+		(uuid "6909f4c3-114f-4510-8585-697da8d88779")
 	)
 	(wire
 		(pts
@@ -601,7 +601,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1b3f834d-9d27-4700-881b-44d92c3f39d4")
+		(uuid "4a0010ae-fc0c-4277-966a-d8086fd2f6f6")
 	)
 	(wire
 		(pts
@@ -611,7 +611,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d0ac755d-c9d4-4c24-8a0a-f38c3e8089b9")
+		(uuid "dc1d3f55-7cc0-4a45-a2cb-ce37cba67821")
 	)
 	(polyline
 		(pts
@@ -624,7 +624,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "7705d524-6ec7-462a-939b-0ba384c689e5")
+		(uuid "8d0791db-527a-47fd-98b3-1ea4a9b7d3e3")
 	)
 	(wire
 		(pts
@@ -634,7 +634,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "32b5cf01-c7db-4d90-8a39-2ffae70d8456")
+		(uuid "666679fe-cd4d-4ff7-8943-4bf3a2de7f3a")
 	)
 	(wire
 		(pts
@@ -644,7 +644,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8cdcde27-de6a-4bab-aa93-c71c7e1a0e49")
+		(uuid "a478b291-e051-4c4f-86ae-0f35a89333b3")
 	)
 	(wire
 		(pts
@@ -654,7 +654,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "45d6549b-cd53-40b9-b7a5-1a40e84e5ee1")
+		(uuid "e4ba966b-10f9-4df3-b001-35638264b6d4")
 	)
 	(wire
 		(pts
@@ -664,7 +664,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5e41f478-78e8-4479-907e-8fcb57f36170")
+		(uuid "8b018eb4-ab7c-4628-a7a3-ce7f4a1665ae")
 	)
 	(wire
 		(pts
@@ -674,7 +674,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9b03e593-d2fa-4c6a-aab3-6092c8d53789")
+		(uuid "e92d5091-ce58-415b-b4ab-97cfcca52c72")
 	)
 	(wire
 		(pts
@@ -684,7 +684,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9652b648-5ca1-4f14-903d-6349ceaeb7ee")
+		(uuid "c735a5d5-e9cb-4d34-8c9d-77d48bdff0f3")
 	)
 	(wire
 		(pts
@@ -694,7 +694,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9588f2de-38f8-4718-abd1-c2d5ca2259d2")
+		(uuid "7e41889b-948e-40dd-9595-f6a547d8476b")
 	)
 	(wire
 		(pts
@@ -704,7 +704,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "954e6127-c9e7-4a39-b1c9-be9543a71ef1")
+		(uuid "69e214e1-4c7f-4814-8ff2-97b2b68af919")
 	)
 	(wire
 		(pts
@@ -714,7 +714,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1ec394d-bcdf-40ed-aa70-733685ec6d09")
+		(uuid "61ecdf0e-db54-465f-b6c8-06a275a61731")
 	)
 	(wire
 		(pts
@@ -724,7 +724,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d8133139-996c-46a5-82f6-800d3d83ac6d")
+		(uuid "71a47994-249e-48be-b8fe-4f495ddc35b6")
 	)
 	(wire
 		(pts
@@ -734,7 +734,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2933f44f-9d2a-4d58-adb9-fa1623342f5f")
+		(uuid "931eb71d-07e3-4e99-9c1f-49efa3e409d8")
 	)
 	(wire
 		(pts
@@ -744,7 +744,67 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a05b8d2c-197f-4f79-8702-ca189b9852ed")
+		(uuid "6bdca34a-23b5-45e1-8d90-6e24857b8975")
+	)
+	(wire
+		(pts
+			(xy 24.0 151.19) (xy 29 151.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a08bd71b-75f7-401a-bad4-e200631a15a0")
+	)
+	(wire
+		(pts
+			(xy 29 151.19) (xy 34.0 151.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e539c865-4e75-4429-ac1e-7ae481c7da31")
+	)
+	(wire
+		(pts
+			(xy 29 151.19) (xy 29 147.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4661b3b-fe34-49c6-91f0-07268eeebfd1")
+	)
+	(wire
+		(pts
+			(xy 24.0 158.81) (xy 29 158.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1128ee62-b74a-49c9-be0b-46466725c7d2")
+	)
+	(wire
+		(pts
+			(xy 29 158.81) (xy 34.0 158.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae515d71-4682-40ef-b3aa-59e69c0f5bda")
+	)
+	(wire
+		(pts
+			(xy 29 158.81) (xy 29 162)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ca3a714-ef8d-4622-8649-ea58540b3566")
 	)
 	(wire
 		(pts
@@ -754,7 +814,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "829ca4d6-ecc2-4689-b7cf-09bc5b2ff232")
+		(uuid "76b65f98-6513-4633-8634-48a41cd6ef8a")
 	)
 	(wire
 		(pts
@@ -764,7 +824,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4ebd30e9-013e-49a0-bcce-869a9cd0febf")
+		(uuid "cb669d0c-56df-4193-896c-291c93234866")
 	)
 	(wire
 		(pts
@@ -774,7 +834,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "97628716-4d9b-4353-a61b-f2b8a22101c4")
+		(uuid "c3f5825f-51ec-4dab-9d08-7c11d3b19df7")
 	)
 	(wire
 		(pts
@@ -784,7 +844,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60ad01e1-41e6-4364-ab85-59df11b5be53")
+		(uuid "234890dd-69ed-4232-8e01-c42236986bf1")
 	)
 	(wire
 		(pts
@@ -794,7 +854,37 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "14b0a899-0756-4d4c-8d79-355271d57697")
+		(uuid "151a4372-78ab-42a6-88b7-8718d360137e")
+	)
+	(wire
+		(pts
+			(xy 29.0 179.38) (xy 24 179.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "137309e9-01b7-4f4b-a3cd-ee3b31682b5e")
+	)
+	(wire
+		(pts
+			(xy 24 179.38) (xy 24 194.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "108731fd-aa67-4a8f-8d30-f060b93858c9")
+	)
+	(wire
+		(pts
+			(xy 24 194.38) (xy 29.0 194.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "122cb09d-233e-42d0-8cba-ddd6f7018f91")
 	)
 	(wire
 		(pts
@@ -804,7 +894,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "952de632-20b8-4556-b4fa-dc4f853dcd59")
+		(uuid "e6b9fd9c-b3ec-44ea-bd05-2ac92240383f")
 	)
 	(wire
 		(pts
@@ -814,7 +904,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3bb06944-7de8-417f-a4a2-0fe4bc0e1ba6")
+		(uuid "cedc4ebd-2a84-4a61-8126-f757edd5ea25")
 	)
 	(wire
 		(pts
@@ -824,7 +914,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aba9895f-f0e2-46ba-a443-1dfd541908ce")
+		(uuid "ca777663-1d49-46b1-bc8e-fd12863241d6")
 	)
 	(wire
 		(pts
@@ -834,7 +924,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "297579fc-6ac8-4249-a2c6-2a350662ba86")
+		(uuid "325a48d0-dcca-4c2e-af7c-65afe21dc2c7")
 	)
 	(wire
 		(pts
@@ -844,7 +934,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1f71fb11-16c8-435d-a324-bb7af020b158")
+		(uuid "bf6e6bb6-d1a2-496d-a57c-8b5772f2e297")
 	)
 	(wire
 		(pts
@@ -854,7 +944,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fa75ca29-e928-4aa5-ba0b-ec5de1e0765f")
+		(uuid "7d82fea3-9b7f-48ae-b3af-459003c3b03e")
 	)
 	(wire
 		(pts
@@ -864,7 +954,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30510335-4d33-4b78-9ee6-e3262a74c1d1")
+		(uuid "058d9035-640f-41eb-a146-12cd487d3a66")
 	)
 	(wire
 		(pts
@@ -874,7 +964,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dd7877de-c3e1-4861-a442-c700c6b73207")
+		(uuid "0cbcd3a3-c5e3-45d1-a6a8-acbeb04c2363")
 	)
 	(wire
 		(pts
@@ -884,7 +974,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d93f2da9-68e5-4fbf-9e7f-b817c8685daf")
+		(uuid "b898b76a-c3db-4efd-a575-285c4850b31c")
 	)
 	(wire
 		(pts
@@ -894,7 +984,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fc5799c8-46c0-4a64-96a4-0c49e6ef3006")
+		(uuid "7d68eb29-5790-4832-807b-df226ca6bb23")
 	)
 	(wire
 		(pts
@@ -904,7 +994,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5262299-012a-492e-9c4f-82a200c2b94f")
+		(uuid "4644ca00-5e16-42e5-bd24-c6e952eecb0e")
 	)
 	(wire
 		(pts
@@ -914,7 +1004,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fa322d51-e21f-4ab2-85f7-9a3bbbf26e58")
+		(uuid "f802909e-c36b-495e-8aeb-e8188b43e7a9")
 	)
 	(wire
 		(pts
@@ -924,7 +1014,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2ea5e219-367a-4e50-926d-1460b8e34011")
+		(uuid "21e4c357-f2a8-4271-853f-96599b166c17")
 	)
 	(wire
 		(pts
@@ -934,7 +1024,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e468e5b1-88f4-4577-b814-6e936f444acc")
+		(uuid "85a9e16e-12c5-480f-aff4-685f5e59b664")
 	)
 	(wire
 		(pts
@@ -944,7 +1034,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8a91f59e-de94-4efb-a640-afb7317ac8e8")
+		(uuid "280574b4-7ee6-4e5f-826a-0ae5d4b2083d")
 	)
 	(polyline
 		(pts
@@ -957,7 +1047,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "fc26259a-30ed-494a-a2b1-4a632300b308")
+		(uuid "4c3c0a4c-e768-4ef8-b14d-b297406e5f4f")
 	)
 	(wire
 		(pts
@@ -967,7 +1057,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "45c4c417-8417-462a-b88f-be2fea4a5163")
+		(uuid "a24080b3-31e7-46ce-a089-4738d57759a4")
 	)
 	(wire
 		(pts
@@ -977,7 +1067,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1dea5570-a460-4dd1-a8f4-4a8c8c2978d3")
+		(uuid "74d68ed0-9b9c-49b7-9952-b96224ab453b")
 	)
 	(wire
 		(pts
@@ -987,7 +1077,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "553aeb1a-3c03-424f-8ca4-cd38e3f3d92d")
+		(uuid "370ebb32-9a16-4328-bcdb-f17844a6e6d7")
 	)
 	(wire
 		(pts
@@ -997,7 +1087,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "65ab1cea-5297-4b0a-b154-ccbf02333ff7")
+		(uuid "ea666a95-09a9-460f-ac7e-747acb63feff")
 	)
 	(wire
 		(pts
@@ -1007,7 +1097,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3f5c8592-1afa-40cb-9dd7-746b67a65b97")
+		(uuid "a7add75e-5c8d-4e4c-b0bc-920452da6748")
 	)
 	(wire
 		(pts
@@ -1017,7 +1107,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8c6292cf-e96f-4b6d-a6af-0ee2320598a3")
+		(uuid "be37466e-b170-4617-9916-de59a7aab238")
 	)
 	(wire
 		(pts
@@ -1027,7 +1117,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ce66ef9d-229f-4632-8c60-937993011155")
+		(uuid "d5881ad2-58df-4132-9978-fb8cca424688")
 	)
 	(wire
 		(pts
@@ -1037,7 +1127,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2e8170fd-ce21-49c4-b75c-50e50babdb7e")
+		(uuid "3299a879-78b2-4955-844f-8f355894242c")
 	)
 	(wire
 		(pts
@@ -1047,7 +1137,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57cf9bcc-bc65-4207-ae5d-47413c8ebef2")
+		(uuid "5f27d899-3e74-45a8-b9ee-8d83104f0a7b")
 	)
 	(wire
 		(pts
@@ -1057,7 +1147,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "22803e76-4f2f-4832-857e-293848019522")
+		(uuid "10e86dcd-f3b1-459c-8668-9c67ec2854ae")
 	)
 	(wire
 		(pts
@@ -1067,7 +1157,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "107e0b36-215c-47d2-b6c3-6cc2b08229be")
+		(uuid "e393d5bc-a565-48a7-98b0-7767011ce235")
 	)
 	(wire
 		(pts
@@ -1077,7 +1167,67 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60a9bdcd-efba-4041-a12a-5a5097dc3204")
+		(uuid "aa458df1-6d8b-4ecc-952d-c3d17aa1c8ce")
+	)
+	(wire
+		(pts
+			(xy 269.0 138.84) (xy 269 135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc203699-f52b-4a9e-9a36-b66ad4cf65fe")
+	)
+	(wire
+		(pts
+			(xy 289.0 160.19) (xy 289 138.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "840b6777-e94f-4e0e-9bb0-bb77bff82a7c")
+	)
+	(wire
+		(pts
+			(xy 289 138.84) (xy 269 138.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0327dcca-3ee0-42e5-b461-900d88328c27")
+	)
+	(wire
+		(pts
+			(xy 269.0 156.62) (xy 269 171)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c145b2ed-1f76-4dde-b0f0-9c609e143a9e")
+	)
+	(wire
+		(pts
+			(xy 269 171) (xy 289 171)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "246c1190-6c87-4cbe-8ccc-391ef57f5d86")
+	)
+	(wire
+		(pts
+			(xy 289 171) (xy 289 167.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "508b6f0f-f4e4-4dfd-8e35-57658d2624b4")
 	)
 	(polyline
 		(pts
@@ -1090,181 +1240,141 @@
 		(fill
 			(type none)
 		)
-		(uuid "ce7c9952-d053-4327-af19-cbeb6d6be481")
+		(uuid "6e4c42c7-7269-4b73-a4f1-7c4d8f8f7e80")
 	)
 	(wire
 		(pts
-			(xy 34.0 241.81) (xy 34 243)
+			(xy 86.54 240.08) (xy 86.54 245.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f45fb16d-5a4b-49d7-b07d-e40082a478a2")
+		(uuid "ef55164f-c7f6-401a-bc0f-892c82b83f80")
 	)
 	(wire
 		(pts
-			(xy 34 243) (xy 68.92 243.0)
+			(xy 86.54 256.08) (xy 86.54 263)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f054e4b5-07e4-48e6-a874-eb8ad3ad0d6c")
+		(uuid "e6a1575f-a31a-43de-a84e-e9d2ed338c8d")
 	)
 	(wire
 		(pts
-			(xy 49 243) (xy 49.0 244.19)
+			(xy 86.54 263) (xy 66 263)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "58479c72-2724-4f4b-949c-77b0262cf194")
+		(uuid "c608d4d2-2c11-4a96-baaa-29d6d0c2fb66")
 	)
 	(wire
 		(pts
-			(xy 134.0 241.81) (xy 134 243)
+			(xy 66.0 248.81) (xy 66 263)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2c5a59b5-b687-422e-9c3f-cabd88511e43")
+		(uuid "6e520ffe-9149-4ed4-816c-d7866c0a113d")
 	)
 	(wire
 		(pts
-			(xy 134 243) (xy 98.92 243.0)
+			(xy 72.0 260.81) (xy 72 263)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a625f9ad-a959-45f2-8e0b-2c1981eeed95")
+		(uuid "d862ae2f-d0ab-423c-802f-a1de12e4f7ed")
 	)
 	(wire
 		(pts
-			(xy 119 243) (xy 119.0 244.19)
+			(xy 59.0 230.81) (xy 59 235)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad742bc3-a3b2-4aed-bbd3-09a124840392")
+		(uuid "5564b121-2918-4db5-934d-a87d93be14ef")
 	)
 	(wire
 		(pts
-			(xy 106.54 237.92) (xy 106.54 231)
+			(xy 59 235) (xy 78.92 235.0)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb53dce6-1cf0-47b4-b983-b25496f176f6")
+		(uuid "ba45d854-6240-4ffd-b0b6-519adcc6379e")
 	)
 	(wire
 		(pts
-			(xy 106.54 231) (xy 82 231)
+			(xy 66 235) (xy 66.0 241.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98c4fb3a-36ce-496f-b641-da1e7dad2b68")
+		(uuid "51285a78-433b-4028-a60e-1c07098b9df5")
 	)
 	(wire
 		(pts
-			(xy 82 231) (xy 82 248.08)
+			(xy 59.0 246.81) (xy 59 251)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "abb3de50-1764-4543-9ccb-150d8251ac92")
+		(uuid "c34d3ad5-f5f6-45cd-a6c9-14b19fc53976")
 	)
 	(wire
 		(pts
-			(xy 82 248.08) (xy 76.54 248.08)
+			(xy 59 251) (xy 78.92 251.0)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "afc66e15-11f7-4209-948e-baa8b95d270f")
+		(uuid "1079bb2d-c6c7-4686-8752-f692a7977ca8")
 	)
 	(wire
 		(pts
-			(xy 76.54 237.92) (xy 59 237.92)
+			(xy 72 251) (xy 72.0 253.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "648b0c90-e023-4b25-826b-6b15839ff96a")
+		(uuid "66351d7a-8dc8-47de-9f94-133a65ecea30")
 	)
 	(wire
 		(pts
-			(xy 59 237.92) (xy 59 270.54)
+			(xy 86.54 243) (xy 94 243)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df7a86ff-0fab-4e14-a381-5a7ab4241ef9")
+		(uuid "e62757ed-2dd3-4b42-9df4-e08e2db226ec")
 	)
 	(wire
 		(pts
-			(xy 59 270.54) (xy 128.92 270.54)
+			(xy 86.54 229.92) (xy 158.92 229.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "11cc73ec-6b6e-4973-a816-09e2dd5eeb2f")
-	)
-	(wire
-		(pts
-			(xy 49 258) (xy 119 258)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "536c334f-b883-484e-95cc-12410f29ce7a")
-	)
-	(wire
-		(pts
-			(xy 49.0 251.81) (xy 49.0 258)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfe75544-fd1e-4da1-8513-92f096d3ecd4")
-	)
-	(wire
-		(pts
-			(xy 119.0 251.81) (xy 119.0 258)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d59cf62e-f6ee-4d94-9657-f0771cc88d2e")
-	)
-	(wire
-		(pts
-			(xy 106.54 248.08) (xy 106.54 258)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b044b90-8534-4bd9-8cd3-509e8117c8ec")
+		(uuid "0a84a3f9-d3a3-4b7f-b7a3-7f17fb333e0e")
 	)
 	(polyline
 		(pts
-			(xy 20 225) (xy 194 225) (xy 194 279) (xy 20 279) (xy 20 225)
+			(xy 50 217) (xy 178 217) (xy 178 271) (xy 50 271) (xy 50 217)
 		)
 		(stroke
 			(width 0.15)
@@ -1273,101 +1383,121 @@
 		(fill
 			(type none)
 		)
-		(uuid "fb9233a3-e0b9-424f-b618-1bdffa34770e")
+		(uuid "af35b901-eed7-4768-8db8-e9e549128d07")
 	)
 	(wire
 		(pts
-			(xy 212.0 233.81) (xy 228 233.81)
+			(xy 213.19 220.0) (xy 207 220)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c6bf2e5-6e7f-4cb9-a8e1-894fb4f4d3c1")
+		(uuid "89e8f7ce-f088-4a1e-b453-2992d241e6f3")
 	)
 	(wire
 		(pts
-			(xy 228 233.81) (xy 228 237.0)
+			(xy 213.19 240.0) (xy 207 240)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ae47dc9b-fd00-4c74-8ac9-9ad53b921349")
+		(uuid "9491a439-fa12-4056-bfb9-56a2839d1e32")
 	)
 	(wire
 		(pts
-			(xy 228 237.0) (xy 225.81 237.0)
+			(xy 213.19 260.0) (xy 207 260)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a5a1cd7-4fe2-4668-b9e8-a1b9aa017a51")
+		(uuid "abe6cd83-cb3e-48f1-ba97-7491618ef925")
 	)
 	(wire
 		(pts
-			(xy 212.0 253.81) (xy 228 253.81)
+			(xy 207 220) (xy 207 260)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e4fcf37-d3eb-446b-ab63-fd5de63dc839")
+		(uuid "b21890c9-50af-4ec7-9a6e-cb3ab596ced4")
 	)
 	(wire
 		(pts
-			(xy 228 253.81) (xy 228 257.0)
+			(xy 234.0 221.81) (xy 234 220)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4636e78-780a-4112-a0a8-1829c17c54e4")
+		(uuid "4f37e776-a4ab-4329-93f5-6840a9e95f73")
 	)
 	(wire
 		(pts
-			(xy 228 257.0) (xy 225.81 257.0)
+			(xy 234 220) (xy 220.81 220.0)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec44885c-fe44-45d4-9844-c69fa8243845")
+		(uuid "f538fa56-6572-40b7-b63b-69675074d72d")
 	)
 	(wire
 		(pts
-			(xy 212.0 273.81) (xy 228 273.81)
+			(xy 234.0 241.81) (xy 234 240)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7e04d43b-3070-497e-924b-89285d5f1e56")
+		(uuid "9fe8237b-2248-49f9-86d4-cd660c5c7c26")
 	)
 	(wire
 		(pts
-			(xy 228 273.81) (xy 228 277.0)
+			(xy 234 240) (xy 220.81 240.0)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "40e8e5e2-4175-472b-811a-78ee7d654589")
+		(uuid "fb19e833-29dc-4e56-bc41-468f575b6b8f")
 	)
 	(wire
 		(pts
-			(xy 228 277.0) (xy 225.81 277.0)
+			(xy 234.0 261.81) (xy 234 260)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bce5ee94-5ae8-4dd3-b55b-4f8021c27294")
+		(uuid "d08fce24-608f-49f2-9538-141f8ecaf224")
+	)
+	(wire
+		(pts
+			(xy 234 260) (xy 220.81 260.0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e9dbe6f-17af-4172-99d5-152c1fd1fe8f")
+	)
+	(wire
+		(pts
+			(xy 244.0 270.54) (xy 259.0 270.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f93dfe6-c814-4977-890b-d13a2ca3f614")
 	)
 	(polyline
 		(pts
-			(xy 210 225) (xy 286 225) (xy 286 289) (xy 210 289) (xy 210 225)
+			(xy 200 204) (xy 286 204) (xy 286 276) (xy 200 276) (xy 200 204)
 		)
 		(stroke
 			(width 0.15)
@@ -1376,265 +1506,307 @@
 		(fill
 			(type none)
 		)
-		(uuid "9b6816e1-a0f4-48a1-a05b-abef6f7f320e")
+		(uuid "9815ad97-2bcd-40ce-b142-e205b3875f97")
+	)
+	(junction
+		(at 24 179.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3527126e-87cf-4625-8040-94de038fa315")
+	)
+	(junction
+		(at 29 151.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6881a82-c614-4b99-9734-b39a9dbdfb15")
+	)
+	(junction
+		(at 29 158.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00c1cd0a-d626-4a97-8295-93257e63beaf")
 	)
 	(junction
 		(at 29 187)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b4bbb7d7-cd34-4493-a6cf-e0d014fbe815")
+		(uuid "2748d9aa-ad2a-4f1f-a1ae-026cfe18c86e")
 	)
 	(junction
 		(at 29 202)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f793c31f-9368-4a35-9e0d-2d0e73fa4a46")
+		(uuid "a88c6987-7ff6-4e30-bca8-472356110238")
 	)
 	(junction
 		(at 30.92 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "469a9261-558b-4376-93e2-3b4e716574f4")
+		(uuid "429ef03c-ee73-4fb4-866b-8bc4c5adfdbe")
 	)
 	(junction
 		(at 39 187)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "efdcd6bc-df09-445a-b1ed-419cd9651151")
+		(uuid "dc1bffd1-79c4-441a-a04d-c6ed19f046c3")
 	)
 	(junction
 		(at 48.62 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "14358552-7e2a-4638-933b-751405ab5180")
-	)
-	(junction
-		(at 49 243)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "492c207e-18b5-4992-91a1-6b5b1bf0a2ae")
-	)
-	(junction
-		(at 49.0 258)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0496380-6e00-492c-939c-8f6f34f94000")
+		(uuid "a26e8cdf-6abd-448d-8f3f-b4cccc2bfe7e")
 	)
 	(junction
 		(at 59 145.0)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "44112782-a68a-4870-9054-7b77df6d9d95")
+		(uuid "d5aeb01f-e4ee-4ae7-8de6-1cd25701ddd5")
 	)
 	(junction
 		(at 59 147.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4702db4b-eb15-4215-a0ab-75e956f4cb2d")
+		(uuid "8d3ce339-1323-4df4-bbf4-4dfffed81292")
 	)
 	(junction
 		(at 59 150.0)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b639e996-149f-4ff3-90ec-7695f9373091")
+		(uuid "6518a833-2632-4249-bd7c-8be7ab90dd0b")
 	)
 	(junction
 		(at 59 152.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f37b571a-645c-4eb0-a9da-fc27c04dfc37")
+		(uuid "822513ee-4008-418c-ad3b-7fe85b90a3e8")
 	)
 	(junction
 		(at 59 155.0)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c4b5a4b7-a69d-4b13-bb94-f41536322439")
+		(uuid "328840ea-7bc0-4f71-beef-6617f393340d")
 	)
 	(junction
 		(at 59 160.0)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4d18d302-3fba-44af-8019-c42cf4153813")
+		(uuid "5806cd5e-da54-4b1f-bec0-c115d87da359")
 	)
 	(junction
 		(at 59 165.0)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3fa4f5b6-a547-4077-aca4-176c96f28cd9")
+		(uuid "1aa7d6d3-f54b-4c9f-9ec6-b3c7e894c17b")
 	)
 	(junction
 		(at 59 167.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5998ce27-a9e7-4a1c-b5d0-ca44cead0c98")
+		(uuid "d2500f3a-b1f3-444d-85ce-01511b33f11d")
 	)
 	(junction
 		(at 59 170.0)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "62fc1be3-83aa-4e01-8645-b5e68b34baf7")
+		(uuid "1150bca6-af22-45cb-8130-78457b236ca5")
 	)
 	(junction
 		(at 59 172.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c4857215-d806-48bf-9b78-1833ac255848")
+		(uuid "a6165b06-a93a-425f-8076-4499cd166cad")
+	)
+	(junction
+		(at 66 235)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b92da8f8-d148-4796-a17e-ee9f4610ec2e")
+	)
+	(junction
+		(at 66 263)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3e1f8c7-8ed5-4e34-991a-cca85bbf7017")
 	)
 	(junction
 		(at 68 43.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "70c9c5b7-656b-4e28-b1ba-a74e75ecb12b")
+		(uuid "0cfce280-155b-42c9-84a2-4cf4b1d7ca8c")
 	)
 	(junction
 		(at 68.0 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "84f1578b-142a-475e-a057-4243427e29f1")
+		(uuid "cd44da71-e286-4c95-97d0-81a952dadb17")
+	)
+	(junction
+		(at 72 251)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de4cb256-bed4-444c-b87b-fcacad2378de")
+	)
+	(junction
+		(at 72 263)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82afa467-5bb3-43e9-b248-ef15b8799f12")
 	)
 	(junction
 		(at 83.3 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5df2f986-cb3f-42d9-97dc-4b09b4616733")
+		(uuid "150c32a1-60c8-4f9b-ae86-15e9f0c1c04e")
+	)
+	(junction
+		(at 86.54 243)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5753712-3a1e-4568-8a9e-d618732c376a")
 	)
 	(junction
 		(at 96.0 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "081912ca-2212-4102-a66b-655510e98d0a")
-	)
-	(junction
-		(at 106.54 258)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b8635682-5438-4d9d-92d2-75972b8c7409")
+		(uuid "2fb7fd67-0705-4eaa-8430-47af24693340")
 	)
 	(junction
 		(at 108.7 40)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7da38217-6808-46f5-88d9-d38bf819b987")
-	)
-	(junction
-		(at 119 243)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3be47c61-950c-42f5-8eff-4ea248b57b72")
-	)
-	(junction
-		(at 119.0 258)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f3477ba-ea94-4212-8b71-74e7b6a26e39")
+		(uuid "25e9a9fe-31ee-4bcb-b8b9-617cbe2e0c1d")
 	)
 	(junction
 		(at 120.19 48.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6d86bbc8-bf51-4bfb-9125-80b8260a1655")
+		(uuid "a44a02f1-2d2a-4fa5-8aaf-56c5a3893772")
 	)
 	(junction
 		(at 124.0 40)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a7844b29-ff2e-49a5-98ce-44f19ac05981")
+		(uuid "1a57195d-fdce-4a1b-824b-69d497cb26e1")
 	)
 	(junction
 		(at 124 48.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9258a8ce-8f92-496b-99ee-407a5faee43d")
+		(uuid "098a1c3b-4899-468c-9a8d-2dc4352cf545")
 	)
 	(junction
 		(at 127.81 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e381b989-5139-402a-858f-a0ccc1e23f4a")
+		(uuid "0fedd871-7505-4f3a-b9da-e6a18c1c1705")
 	)
 	(junction
 		(at 144.0 40)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "eeb055a2-ee2a-410f-9e75-2048081345e0")
+		(uuid "0c815d49-13f7-42bc-a901-895507637ff1")
 	)
 	(junction
 		(at 144.0 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5005764f-1508-443c-8ae7-d31b0752a48a")
+		(uuid "860c6898-0421-49c9-91a8-3de5ceaa20ed")
 	)
 	(junction
 		(at 154.0 40)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9f16c525-27d6-4ffe-9634-7a7ffb90bb87")
+		(uuid "4051b34c-7cfa-4ce6-bb8f-b576af7fc2af")
 	)
 	(junction
 		(at 154.0 84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ffdfdc4b-98dd-4c12-9a92-6130b9645a30")
+		(uuid "5ae2b976-4bf4-43a6-917a-1ec432caf0ac")
+	)
+	(junction
+		(at 207 240)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3f6c473-b734-45c6-b8ad-f481dc30cb0d")
+	)
+	(junction
+		(at 207 260)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af416440-34bc-48c1-b359-6d2f3f129ab3")
 	)
 	(junction
 		(at 209.0 86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b633a007-2226-4175-b71d-6e6ccd4ea201")
+		(uuid "67ba8d29-4ab8-4836-9bf7-bba9b83ff7b7")
 	)
 	(junction
 		(at 237.0 86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3288a95d-22f8-4df8-9f8a-abec0b355f5d")
+		(uuid "3ac5ba3a-cd72-4f9d-a644-2c9d201a5c23")
 	)
 	(junction
 		(at 244 146.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e8c5e7c0-9c7d-4439-9a56-9427222d288f")
+		(uuid "31ea719f-21dc-4e51-bbfe-df17c07fa89f")
 	)
 	(junction
 		(at 245.0 86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d99879df-41e0-43db-b733-d8d3158224f8")
+		(uuid "33881a8d-3f95-4682-bac9-39ed614510b7")
 	)
 	(junction
 		(at 247 33.76)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8201a62e-0ad2-48da-b81b-9ae191208f9b")
+		(uuid "40bc6df7-1916-4f33-aa85-aa1909a8917a")
 	)
 	(junction
 		(at 247.0 86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "40a0607c-8ec0-4c27-a075-82934bb23074")
+		(uuid "3afc30af-e2ad-4b88-a95b-4f6d83e69ca6")
 	)
 	(junction
 		(at 252 151.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "927fa188-c343-4678-b0fd-e671e7b5b6dc")
+		(uuid "bc1a3ecc-442b-4596-b7b7-67e39092910e")
 	)
 	(junction
 		(at 264.0 86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "34081ee1-c3a1-4a5e-a6e9-0ab061d84ed5")
+		(uuid "cf6210b7-86ab-4ef2-8ffa-ac454a65a63f")
+	)
+	(junction
+		(at 269 138.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fe9fe95-be2f-4123-aa49-27586a4e80ba")
+	)
+	(junction
+		(at 269 171)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc618b12-0944-40ef-aad1-7dbbe0cd95be")
 	)
 	(junction
 		(at 275 52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "183decaa-5e22-468f-88cf-88ef8445638e")
+		(uuid "929ef7ad-19d2-44b8-9938-c6304494673b")
 	)
 	(junction
 		(at 275.0 86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "84922d4e-a3c0-4d08-93c6-f3613f9207e0")
+		(uuid "23b2e95c-0651-4d10-889c-288adfb5db8a")
 	)
 	(label "SW"
 		(at 114 48.54 0)
@@ -1644,7 +1816,7 @@
 			)
 			(justify left)
 		)
-		(uuid "84cbe8dc-6068-41ab-9dcd-e566b3989e52")
+		(uuid "3e74e0ef-d7dd-4791-865b-5486565513b3")
 	)
 	(label "CC1"
 		(at 231 38.84 0)
@@ -1654,7 +1826,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8a359e8f-64c0-49a0-8e64-5b1ff572d59b")
+		(uuid "86c2a1c7-eec1-4675-9774-b34e80e1eb8e")
 	)
 	(label "CC2"
 		(at 231 41.38 0)
@@ -1664,7 +1836,7 @@
 			)
 			(justify left)
 		)
-		(uuid "60685914-b7c8-43e2-a9d5-6e5490cf0e54")
+		(uuid "00de757f-b4ee-4fba-86d4-8ca8b3a03e9d")
 	)
 	(label "USB_DP"
 		(at 224.24 52.81 0)
@@ -1674,7 +1846,7 @@
 			)
 			(justify left)
 		)
-		(uuid "abc68a3a-72c0-46e6-bb58-8fdfda71c3c0")
+		(uuid "6c7bb39b-bb93-4f19-a8e9-ab8b2bff00c5")
 	)
 	(label "USB_DM"
 		(at 224.24 47.73 0)
@@ -1684,7 +1856,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c0eda424-7876-4811-907f-b03c106cf62c")
+		(uuid "319b0844-ffb7-4ecc-a01b-716002de3502")
 	)
 	(label "LDO_OUT"
 		(at 271.62 52 0)
@@ -1694,7 +1866,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9bda42bd-72a1-4551-9132-6e866be8d6fe")
+		(uuid "cc47a32f-1970-4c15-b6ef-77581ec667c0")
 	)
 	(label "EN"
 		(at 32 187 0)
@@ -1704,7 +1876,7 @@
 			)
 			(justify left)
 		)
-		(uuid "482845cd-40d0-4f09-ba23-3d2f0c9f019c")
+		(uuid "3ea04624-99ae-46c0-918b-2f1dfae3f7e4")
 	)
 	(label "BOOT"
 		(at 46.92 202.0 0)
@@ -1714,7 +1886,7 @@
 			)
 			(justify right)
 		)
-		(uuid "24bbe686-9cc2-4c61-bdee-ede4d9cb4f17")
+		(uuid "4cf7d6a7-e3d8-46c8-8e56-2c03e7329866")
 	)
 	(label "IO8"
 		(at 128 170 0)
@@ -1724,7 +1896,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a996ca1e-3fb6-4a6a-acc9-f4ff29427f99")
+		(uuid "0519e3e5-c24c-4703-ada1-44129bfa78e3")
 	)
 	(label "IO2"
 		(at 128 140 0)
@@ -1734,7 +1906,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f4b7df0a-9454-4c0b-9b91-b0a7ba5c854c")
+		(uuid "0b97e65e-a06c-4449-8eed-b2b0a0f2aa1f")
 	)
 	(label "USB_DM_MCU"
 		(at 126 177.5 0)
@@ -1744,7 +1916,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b9faf023-f6e9-4ef2-b458-d87caeadb522")
+		(uuid "6af30b03-8b13-4cc9-9333-c31e9cac979a")
 	)
 	(label "USB_DM"
 		(at 140 183.81 0)
@@ -1754,7 +1926,7 @@
 			)
 			(justify left)
 		)
-		(uuid "50f36a28-c5e4-4a98-b483-d235a6d00e0f")
+		(uuid "16bb2019-8200-41d8-954e-9885ec45d24f")
 	)
 	(label "USB_DP_MCU"
 		(at 123 180 0)
@@ -1764,7 +1936,7 @@
 			)
 			(justify left)
 		)
-		(uuid "45cf59c4-c39c-457b-87c3-8b86afbf87bb")
+		(uuid "630d8d69-22c1-4c36-bee5-550804bd37db")
 	)
 	(label "USB_DP"
 		(at 144 193.81 0)
@@ -1774,7 +1946,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0ba190eb-12a6-4bcb-a107-4246cf2b11f1")
+		(uuid "7dac7d9f-f05b-4e0b-8555-e645e4f0d16b")
 	)
 	(label "HEAT_PWM"
 		(at 119.0 142.5 0)
@@ -1784,7 +1956,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a1842e29-01ec-4dcc-9ce1-64ca55e3d791")
+		(uuid "cabf4f77-fd91-4111-8837-95a38911e66a")
 	)
 	(label "IO0"
 		(at 119.0 147.5 0)
@@ -1794,7 +1966,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f7fcc63b-fdb9-4134-aaea-91b6a4f0b90a")
+		(uuid "bc320d9e-9042-4750-acc7-e16933c2e9d8")
 	)
 	(label "IO1"
 		(at 119.0 150.0 0)
@@ -1804,7 +1976,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3fcc75de-a9fa-4336-8131-49780ad7d013")
+		(uuid "f1cd4788-77eb-4fc9-9b23-96c63498a8df")
 	)
 	(label "IO10"
 		(at 119.0 155.0 0)
@@ -1814,7 +1986,7 @@
 			)
 			(justify left)
 		)
-		(uuid "bc8486ee-103e-4cd6-af41-08215253a175")
+		(uuid "452d93e6-3b2f-4603-ae0e-f23ab0d84852")
 	)
 	(label "TC_SCK"
 		(at 119.0 160.0 0)
@@ -1824,7 +1996,7 @@
 			)
 			(justify left)
 		)
-		(uuid "127341c8-2610-4d68-93a1-2fc70b947a2c")
+		(uuid "a47b0cbe-125e-4420-9692-e7dbe866a404")
 	)
 	(label "TC_SO"
 		(at 119.0 162.5 0)
@@ -1834,7 +2006,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6f09c0fc-9388-420e-a8a7-76b0b6ca3992")
+		(uuid "59fc2bbc-1f55-488f-85c9-7b5e29bf8545")
 	)
 	(label "TC_CS"
 		(at 119.0 165.0 0)
@@ -1844,7 +2016,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a61c4977-76ac-45ff-b6d5-ca70c1f95081")
+		(uuid "31950ef2-565b-4715-bd29-c51275daf28a")
 	)
 	(label "OPTICAL"
 		(at 119.0 167.5 0)
@@ -1854,7 +2026,7 @@
 			)
 			(justify left)
 		)
-		(uuid "49322b60-51d7-46a1-815a-1ab0b148082b")
+		(uuid "65d77215-e64a-4e4c-9376-8be204af967e")
 	)
 	(label "BOOT"
 		(at 119.0 172.5 0)
@@ -1864,7 +2036,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5497e0eb-8cf0-44f2-812a-d760b91f0984")
+		(uuid "77c8efe3-4228-4c77-acc0-15327c31c851")
 	)
 	(label "IO20"
 		(at 119.0 185.0 0)
@@ -1874,7 +2046,7 @@
 			)
 			(justify left)
 		)
-		(uuid "534018a3-c397-47d5-9509-7365ead3bdd6")
+		(uuid "7247425b-828a-4086-aec9-79e2fe3fb3c2")
 	)
 	(label "IO21"
 		(at 119.0 187.5 0)
@@ -1884,7 +2056,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c185650c-7f65-4ab1-9174-3c3328fb790b")
+		(uuid "a05dad1f-1367-4414-a24d-741090d70150")
 	)
 	(label "TC_TP"
 		(at 234 146.46 0)
@@ -1894,7 +2066,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1baafa84-5b4e-4133-8413-27691cef4ade")
+		(uuid "451baad8-08e5-4633-b433-6cc645560b45")
 	)
 	(label "TC_TN"
 		(at 234 151.54 0)
@@ -1904,7 +2076,7 @@
 			)
 			(justify left)
 		)
-		(uuid "871cc5c6-982b-4dd0-b206-c44f37d0a6f8")
+		(uuid "25932602-6f24-49ff-bad1-7ca8fac96d68")
 	)
 	(label "TC_TP_F"
 		(at 248 174 0)
@@ -1914,7 +2086,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f5393977-180b-4806-a1d0-233e6f9a04f0")
+		(uuid "a8c41abc-1efc-4cc3-8ff1-c3e2d293764c")
 	)
 	(label "TC_TN_F"
 		(at 256 174 0)
@@ -1924,7 +2096,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c9a01b69-8d9a-4cca-b0f2-8d99ea5b2d9f")
+		(uuid "1b2d1c08-4345-4b24-aac5-2fc20adeab38")
 	)
 	(label "TC_SCK"
 		(at 279.16 143.92 0)
@@ -1934,7 +2106,7 @@
 			)
 			(justify left)
 		)
-		(uuid "114fcc74-966c-4207-97d5-b735dea5c209")
+		(uuid "5220c304-d438-4e86-8721-c3dae8652f78")
 	)
 	(label "TC_CS"
 		(at 279.16 151.54 0)
@@ -1944,7 +2116,7 @@
 			)
 			(justify left)
 		)
-		(uuid "78f7eb9d-dee4-4d5b-bc17-f1528bcd09ef")
+		(uuid "6cab7de4-09a0-48bf-a588-02b47cea345c")
 	)
 	(label "TC_SO"
 		(at 279.16 146.46 0)
@@ -1954,213 +2126,213 @@
 			)
 			(justify left)
 		)
-		(uuid "f76e9804-c64e-438b-9d35-361ef7076c83")
+		(uuid "7cb1c6f5-b2d1-463c-8597-35e8caa8a011")
 	)
 	(label "HEAT_PWM"
-		(at 34.0 234.19 90)
+		(at 59.0 223.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a7e8e3d4-707e-45a5-b055-ddce573ae44f")
+		(uuid "93557456-d320-476c-aa79-5bd8ad085360")
 	)
 	(label "HEAT_GATE"
-		(at 40 243 0)
+		(at 74 235 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "c9f58acb-e9c1-4392-85a0-4b8501624ab9")
+		(uuid "fd49955d-4f68-4872-a843-856cb0a416aa")
 	)
 	(label "MANUAL_SW_IN"
-		(at 134.0 234.19 90)
+		(at 59.0 239.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "694504d8-6ae4-4529-8e00-702096a04ba5")
+		(uuid "bac68f40-9e09-48c2-b6f2-c029fcf12623")
 	)
 	(label "MANUAL_GATE"
-		(at 110 243 0)
+		(at 74 251 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "780331c2-da96-49de-a4eb-a6ff339b3c88")
+		(uuid "0b86c7ae-d1ae-43ef-98db-cce957ba848d")
 	)
 	(label "SERIES_MID"
-		(at 86 231 0)
+		(at 94 243 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "43afc57c-5761-4564-abe6-35faf7733d06")
+		(uuid "c5b624f1-e887-433a-911c-02d948d39189")
 	)
 	(label "SSR_MINUS"
-		(at 59 257 0)
+		(at 134 229.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "6cb3968e-64ba-4366-9c67-4aa12426e7b9")
+		(uuid "78787387-87e1-42ef-a1bd-4ee15341cb90")
 	)
 	(label "MANUAL_SW_IN"
-		(at 158.92 270.54 0)
+		(at 158.92 255.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "25dfdcb0-386a-4097-9f43-e45c7c28a205")
+		(uuid "a5a5db10-cb0e-4766-b2bb-dddc136f6170")
 	)
 	(label "LED_PWR"
-		(at 228 235 90)
+		(at 229 220 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "8561cc26-71aa-497d-96f6-40ba5b43ca86")
-	)
-	(label "IO0"
-		(at 212 246.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "59a29753-7bab-40c8-bcfd-9e25f01aab14")
+		(uuid "260eaff4-f87e-4c35-86d2-dba53fea8103")
 	)
 	(label "LED_EN"
-		(at 228 255 90)
+		(at 229 240 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "1cbd8c67-b118-4865-b270-291fc5ce59ca")
-	)
-	(label "IO1"
-		(at 212 266.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0e5ec2c0-b490-4b15-a8a5-29c62bda6374")
+		(uuid "3dd5f2b3-c3f2-4053-ab39-5b3b08ccca01")
 	)
 	(label "LED_HEAT"
-		(at 228 275 90)
+		(at 229 260 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5f953b72-c3a9-4406-9c91-9441f8a28e0a")
+	)
+	(label "IO0"
+		(at 234.0 234.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "0d0c0b50-79e0-4856-a536-b1d2af3dcfe3")
+		(uuid "8df45307-3cc6-40a4-bb64-37dfbe2bab44")
+	)
+	(label "IO1"
+		(at 234.0 254.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fc9663ef-f081-4966-94c6-1be13bab6b71")
 	)
 	(label "IO10"
-		(at 256.92 237.0 0)
+		(at 256.92 220.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "95fb591d-eb20-4458-af32-4fd369249ac5")
+		(uuid "e0f4b236-8d56-482f-a621-2f24b2751b39")
 	)
 	(label "IO20"
-		(at 256.92 239.54 0)
+		(at 256.92 222.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "00958919-63a3-443f-9d53-3a67c17fb153")
+		(uuid "d44823fd-e547-4847-873a-79853a0605bd")
 	)
 	(label "IO21"
-		(at 256.92 242.08 0)
+		(at 256.92 225.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "8377a4fe-85ca-4eae-aab0-955ca1bd5fe7")
+		(uuid "2c1052a9-6df7-401e-9ce7-6883cf888c8f")
 	)
 	(label "IO2"
-		(at 256.92 259.54 0)
+		(at 256.92 242.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "8305e058-ed40-4796-aa06-40189f36ebb5")
+		(uuid "97a7123c-3cee-4c5c-ae0a-ac1e3779ccfd")
 	)
 	(label "IO8"
-		(at 256.92 262.08 0)
+		(at 256.92 245.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0ed771df-9497-4c4e-8eb0-b40c71c1bbe5")
+		(uuid "0c6bb3ec-5c4f-486d-84c6-81e457dc9b3d")
 	)
 	(label "OPTICAL"
-		(at 256.92 275.0 0)
+		(at 256.92 258.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0a03a4e3-85dc-445b-b11d-850461b79c69")
+		(uuid "f8066620-6fda-4dc0-99bb-3af98d5dc740")
 	)
 	(no_connect
 		(at 224.24 61.7)
-		(uuid "a2197048-d445-4c4b-b1ba-c1827e632d95")
+		(uuid "c064bed1-f62f-4f4c-be00-aa182fc291f1")
 	)
 	(no_connect
 		(at 224.24 64.24)
-		(uuid "ffa9f787-a4fe-46e8-95b3-5637c5afdd20")
+		(uuid "500563c8-bb7d-4ba6-8a7f-c4d527a8e77c")
 	)
 	(no_connect
 		(at 269.08 49.0)
-		(uuid "b68605d1-f146-403d-b653-71a7764d7f65")
+		(uuid "947148c0-6833-405e-96d3-e4cb6abc09c0")
 	)
 	(no_connect
 		(at 48.62 46.0)
-		(uuid "740e5300-7c9b-4a06-95e4-2b577c1c6822")
+		(uuid "d93447b9-5ba9-414d-ada5-a746990821d1")
 	)
 	(no_connect
 		(at 261.38 143.92)
-		(uuid "1ce60ae3-a8eb-4749-8697-b2899079154a")
+		(uuid "f366ab95-45f5-4818-b208-f2a263dfce36")
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack_Switch")
 		(at 41 46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "c30751be-793b-4b64-8dc5-d973fc34b4cb")
+		(uuid "0fe75884-fa41-424c-89fe-c060323e7e8d")
 		(property "Reference" "J1"
 			(at 41.0 40.39 0)
 			(show_name no)(do_not_autoplace no)
@@ -2187,13 +2359,13 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "4a96c3d5-0a44-47f9-ad4b-3f7bfbe2a947")
+			(uuid "121568c5-2819-4a49-9f5c-17303c016ac0")
 		)
 		(pin "2"
-			(uuid "74ba5479-2068-45ad-8d71-5c783d412924")
+			(uuid "11623e27-d7a7-4ff6-bd48-daac185fb04f")
 		)
 		(pin "3"
-			(uuid "68ccc6ba-5b6f-41f0-b21d-4d0bbbe204a8")
+			(uuid "31aea15a-c669-4336-a049-2a65464c93b6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2208,7 +2380,7 @@
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 36 80 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "96ea4f4d-4dad-467c-9b27-37169d2ace90")
+		(uuid "595ad734-3797-4672-900b-64c647c10b61")
 		(property "Reference" "J6"
 			(at 36.0 76.93 0)
 			(show_name no)(do_not_autoplace no)
@@ -2235,10 +2407,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f756f6cb-f2b6-467e-8136-cc8ce7967a34")
+			(uuid "1aa2cb46-6f51-4420-a0f2-ad6dc4d1f77e")
 		)
 		(pin "2"
-			(uuid "83230f33-c0f3-4f9d-b9b1-2a550cf9fbef")
+			(uuid "72ce8877-f11c-451e-a3b5-eaebd0893bb6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2253,7 +2425,7 @@
 		(lib_id "Regulator_Switching:LM2596S-3.3")
 		(at 96 46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "7e816c7a-4589-4a6e-a401-1daa009f06c0")
+		(uuid "e221f3b5-8f58-4057-b2b7-eea20edc3005")
 		(property "Reference" "U2"
 			(at 96.0 39.12 0)
 			(show_name no)(do_not_autoplace no)
@@ -2280,19 +2452,19 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "1d6603b5-04d6-41b5-858d-c2e0277a039f")
+			(uuid "78fd7bab-34c6-4400-8a57-3b98796bc894")
 		)
 		(pin "2"
-			(uuid "554d7e6f-e84a-4e8d-991d-9057e6d9c270")
+			(uuid "df93f96b-23ca-4336-8805-3c516354875f")
 		)
 		(pin "3"
-			(uuid "a4b011ec-5ef9-4d07-ac09-cb5da9b67ebb")
+			(uuid "6075970e-f450-4fcf-b571-1051fbb0f123")
 		)
 		(pin "4"
-			(uuid "0dbde3d1-b5a0-454d-85d6-00fe908fc9e0")
+			(uuid "553ac690-8a9b-45ff-8889-355217406c08")
 		)
 		(pin "5"
-			(uuid "30676de9-3898-489a-966c-bcf3339adb83")
+			(uuid "46444362-8dd5-4135-a424-3d6df070926b")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2307,7 +2479,7 @@
 		(lib_id "Device:L")
 		(at 124 46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "24a86631-c41f-4917-b742-dabc2d673414")
+		(uuid "51a75772-da09-46f5-86cc-b2e63d86f00b")
 		(property "Reference" "L1"
 			(at 124.0 41.66 0)
 			(show_name no)(do_not_autoplace no)
@@ -2334,10 +2506,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "5b6edd76-5e61-49a4-9854-37a391b7ec02")
+			(uuid "6dfcfbd8-4bcc-4faf-b62c-a06c56f7de71")
 		)
 		(pin "2"
-			(uuid "cc83e21d-b80e-4b35-a272-858653118629")
+			(uuid "60e2baa0-8508-40f9-850a-985210669f33")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2352,7 +2524,7 @@
 		(lib_id "Device:D_Schottky")
 		(at 124 60 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "3f8e20ce-07ea-4611-b2df-ffc2a208e229")
+		(uuid "de829f69-c799-4d50-892a-0c48cf887f63")
 		(property "Reference" "D1"
 			(at 123.68 56.93 0)
 			(show_name no)(do_not_autoplace no)
@@ -2379,10 +2551,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "28a843dd-16a8-4720-ad35-cfecc3a3dcb1")
+			(uuid "76a63d58-9fb1-482f-861b-88364048efc2")
 		)
 		(pin "2"
-			(uuid "f7c3bd5b-2908-4666-a887-6dd5dcec9e13")
+			(uuid "b8a5b5ad-3fac-403b-a3fb-ae0d5e7f9b27")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2397,7 +2569,7 @@
 		(lib_id "Device:C_Polarized")
 		(at 68 58 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a4a8d8c9-ba5d-4448-ba0f-fb74474586c2")
+		(uuid "70fd3195-b690-4225-882c-796e9fd6e5dd")
 		(property "Reference" "C1"
 			(at 68.0 53.41 0)
 			(show_name no)(do_not_autoplace no)
@@ -2424,10 +2596,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "ae374272-48d7-4831-8ce2-859c3411f5a2")
+			(uuid "82559d9c-f7d3-447c-a84f-c4fff122589a")
 		)
 		(pin "2"
-			(uuid "15f468e0-d8f6-453d-846c-ac18af7294f3")
+			(uuid "7e38cd56-5138-4d91-b5c3-3ac483a2dd66")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2442,7 +2614,7 @@
 		(lib_id "Device:C_Polarized")
 		(at 144 46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "610f9114-fc50-46cb-b498-8cd9a169a386")
+		(uuid "1cc877cf-baf4-4b50-a57d-fe3c3700929a")
 		(property "Reference" "C2"
 			(at 144.0 41.41 0)
 			(show_name no)(do_not_autoplace no)
@@ -2469,10 +2641,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "4974a506-758f-4360-adcf-d269401e255e")
+			(uuid "3a46d4ae-5ba3-4e3d-a052-d9b235f644c7")
 		)
 		(pin "2"
-			(uuid "8b193c0d-ecc4-4d27-a9f6-b705dd4040fb")
+			(uuid "fc89c211-7180-40ed-94be-e6c7a89af62c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2487,7 +2659,7 @@
 		(lib_id "Device:C")
 		(at 154 58 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "d68c6b58-8c91-4dd8-8d4a-f5e99cda5812")
+		(uuid "c66d55fd-02df-4e2f-bf43-d5ef71fdb094")
 		(property "Reference" "C3"
 			(at 154.0 55.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -2514,10 +2686,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "992f818f-ad4b-49e9-b67e-d9d7de48827e")
+			(uuid "654f8cf4-edf8-40a3-abe4-664a0bba9c93")
 		)
 		(pin "2"
-			(uuid "87428659-2d42-4e43-87be-34578c10ce50")
+			(uuid "978de9b7-0ced-48c5-8dee-abfd992cdbf6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2532,7 +2704,7 @@
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 209 49 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "8adef765-a334-4575-b5aa-8ba72a132388")
+		(uuid "d5a0f368-8567-46f5-8089-110ec29e4999")
 		(property "Reference" "J2"
 			(at 209.0 29.42 0)
 			(show_name no)(do_not_autoplace no)
@@ -2559,55 +2731,55 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "A1"
-			(uuid "f68bd9d7-8c6b-4d14-ba7f-3fe2541f3dab")
+			(uuid "aceb6a2a-7c5f-4443-923f-e70e2226ebd9")
 		)
 		(pin "A12"
-			(uuid "319a3388-6001-4d9b-a380-be22fc30e3de")
+			(uuid "30b0d045-9727-4696-8a71-be7533d7ad4b")
 		)
 		(pin "A4"
-			(uuid "985c2dc7-a2c7-46c8-a4f6-343f68bcb2bc")
+			(uuid "c9dc1e54-36c7-4a02-a590-6d7ac4080f4b")
 		)
 		(pin "A5"
-			(uuid "fc544b82-34e6-4cc9-a619-ea0b39e0695d")
+			(uuid "55c475fb-91f2-4e11-ac89-97fd2706d960")
 		)
 		(pin "A6"
-			(uuid "80f6b668-c4e2-4c99-9c3d-9a6c82be03ce")
+			(uuid "fb882840-d867-4be7-a779-35883994884a")
 		)
 		(pin "A7"
-			(uuid "0f861053-2b03-499f-aeec-22fbad320018")
+			(uuid "6eb93beb-640f-427c-82d9-9db769060042")
 		)
 		(pin "A8"
-			(uuid "eac4c547-fac9-4eca-848b-952cd2c449fd")
+			(uuid "6c4abbe6-b3af-4fe3-9684-aaad6486ea5d")
 		)
 		(pin "A9"
-			(uuid "bdab87a4-ed7e-4bec-801c-30415ba7c51a")
+			(uuid "da24cc08-193b-45d5-b885-80c080929e3a")
 		)
 		(pin "B1"
-			(uuid "1040feec-92e9-46ac-a0e4-258ec0a9699e")
+			(uuid "bbecc3b9-3f7c-470b-8c9b-d19c00b0b86f")
 		)
 		(pin "B12"
-			(uuid "4c9e2772-2811-4371-965f-5ba0772c21ef")
+			(uuid "e7e6c3f0-90a1-4c46-a0e6-e25fcc295255")
 		)
 		(pin "B4"
-			(uuid "8998bac6-e178-4f81-a163-5e9a4882b340")
+			(uuid "8b5ef636-a09a-4881-bba8-5feea72bb02c")
 		)
 		(pin "B5"
-			(uuid "f58537e8-d2a5-4fee-8781-41cf0d087cf4")
+			(uuid "90b65c8c-b222-4fd3-9aee-dec1c3b8dcd1")
 		)
 		(pin "B6"
-			(uuid "d1425fe2-8678-4a6a-af7c-f16f35c92bbe")
+			(uuid "49a2e8f2-750b-41c8-9611-c42ae4bc1ca8")
 		)
 		(pin "B7"
-			(uuid "86c53f09-3d01-4cc6-a2cc-83dd04c4bc48")
+			(uuid "46682263-a296-4fb2-a4c0-23120b935291")
 		)
 		(pin "B8"
-			(uuid "a81d4b76-46bc-4d25-9251-02bb2a53ab5b")
+			(uuid "bbbad4fd-014e-491c-bca7-d1c44ec82d5e")
 		)
 		(pin "B9"
-			(uuid "6f57c2c3-893b-4ea1-869b-0b8e24c0ffec")
+			(uuid "40f3eb38-f59b-454e-a9cf-55e8c644ac7f")
 		)
 		(pin "SH"
-			(uuid "061faa0f-05ee-4798-99b2-c151b0f7d5cf")
+			(uuid "1977682e-c1f1-4b49-832c-414f5c1d09ba")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2622,7 +2794,7 @@
 		(lib_id "Device:R")
 		(at 237 60 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "46639325-3ae6-46f4-b679-b46fa94856df")
+		(uuid "10427f88-e047-471d-ab0b-e0c7ef3641e2")
 		(property "Reference" "R11"
 			(at 239.5 58.1 0)
 			(show_name no)(do_not_autoplace no)
@@ -2649,10 +2821,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "36bcc736-0242-4611-99c3-d9fee8b33242")
+			(uuid "142e12b0-3a7f-4019-97fe-0a773b7a7f77")
 		)
 		(pin "2"
-			(uuid "fe0be41b-b491-49a6-a26d-f4459615291b")
+			(uuid "282e3500-1474-4430-9e4d-6c32266b5549")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2667,7 +2839,7 @@
 		(lib_id "Device:R")
 		(at 245 60 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "bb8e9881-2d15-4ce7-86c9-65bd5e100cdb")
+		(uuid "3618fd9b-ddac-4968-ad33-8efbaa98afed")
 		(property "Reference" "R12"
 			(at 247.5 58.1 0)
 			(show_name no)(do_not_autoplace no)
@@ -2694,10 +2866,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "4426770c-5720-4e96-af31-f77c2c444b6a")
+			(uuid "1bb8e6c9-91ee-4609-b8c8-24cbc559d4dd")
 		)
 		(pin "2"
-			(uuid "d6e5b05d-97cd-4f37-9d7f-562b70ba3c80")
+			(uuid "5c36858a-57d7-408b-8843-030fa680c9f9")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2712,7 +2884,7 @@
 		(lib_id "Regulator_Linear:AP2112K-3.3")
 		(at 264 49 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "b8d2e9af-f0b7-40ad-a919-415f9c89c2e0")
+		(uuid "a7216ca0-e51a-4773-9496-643fdac158cf")
 		(property "Reference" "U3"
 			(at 264.0 42.76 0)
 			(show_name no)(do_not_autoplace no)
@@ -2739,19 +2911,19 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "6e14031e-3769-49a9-afa3-a78bc0917e21")
+			(uuid "59687c64-b137-48dc-8af4-839619cb6887")
 		)
 		(pin "2"
-			(uuid "54d8005c-4703-4795-97bb-cae0d5bb8178")
+			(uuid "0171b1cb-cabc-43dd-bc83-9f64219d62ed")
 		)
 		(pin "3"
-			(uuid "8cbfcbbe-8f1e-41b2-bb37-a6589aa9c6c6")
+			(uuid "495e0851-ea62-49e0-828f-ac6faf650c5d")
 		)
 		(pin "4"
-			(uuid "32a50d4a-b330-458c-bd61-ea27877f7841")
+			(uuid "ef11a863-f011-49df-a9af-0e01d2d8df3a")
 		)
 		(pin "5"
-			(uuid "c4a48bd8-f3c3-439d-8215-130f609a3384")
+			(uuid "4632ef1d-431e-4f7f-be94-a7eef2bd2ed6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2766,7 +2938,7 @@
 		(lib_id "Device:D_Schottky")
 		(at 281 46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a14327dd-09e6-476b-be13-467a3fee1c15")
+		(uuid "3487d800-2794-4602-9188-f5ec0b5ac519")
 		(property "Reference" "D2"
 			(at 280.68 42.93 0)
 			(show_name no)(do_not_autoplace no)
@@ -2793,10 +2965,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "d51027f8-7a38-46b1-a840-ef83fa88bc51")
+			(uuid "ada2928a-2cc8-42bb-92f7-8c9e03fdc92f")
 		)
 		(pin "2"
-			(uuid "4e7c2d82-d887-4244-ad52-be56d232f42e")
+			(uuid "5eeda111-f6bd-4d49-adb0-0153882bbda7")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2811,7 +2983,7 @@
 		(lib_id "Device:C")
 		(at 247 76 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "3cbfdaa4-f7f5-4bde-9f5a-8c4fd09edd59")
+		(uuid "b29de5cc-97d5-4819-8920-930041abaa84")
 		(property "Reference" "C4"
 			(at 247.0 73.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -2838,10 +3010,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "e5513fce-b1ec-4b31-ba06-3e5eeaef2f4f")
+			(uuid "f0b99f2b-ea7a-4c1b-bf71-1993d919d454")
 		)
 		(pin "2"
-			(uuid "3e62931d-2415-439b-9e72-e5a45a223f06")
+			(uuid "36a7261b-9963-4f14-bdc9-8263ab1001ad")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2856,7 +3028,7 @@
 		(lib_id "Device:C")
 		(at 275 60 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "fd411d06-7591-47fe-96fe-05a520b6f57d")
+		(uuid "ce83a892-c2a2-49a8-b91b-d0629f47ac0a")
 		(property "Reference" "C5"
 			(at 275.0 57.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -2883,10 +3055,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "7df70226-d45d-4a17-a89e-ee4a0ef04631")
+			(uuid "3056fc46-786f-4bb8-bd71-63b089011ab5")
 		)
 		(pin "2"
-			(uuid "6c3bcc38-ea50-45aa-8a48-6066386590b2")
+			(uuid "ba303b4d-e750-45d1-8a54-3948aac13adf")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -2901,7 +3073,7 @@
 		(lib_id "custom-components:ESP32-C3-MINI-1U")
 		(at 69 140 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "04ababab-d8c2-40a4-b780-693dacaaadbd")
+		(uuid "e4973f36-deb4-4b36-9e5d-711b8dca7b67")
 		(property "Reference" "U1"
 			(at 91.5 135.7 0)
 			(show_name no)(do_not_autoplace no)
@@ -2928,121 +3100,121 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "ed2f3cc0-9aa9-453b-a3f3-a3b67e2435ef")
+			(uuid "7e17e4be-a0d1-4b6b-b1fc-8e4f4cb3ae5e")
 		)
 		(pin "11"
-			(uuid "69298224-d445-4dbf-b580-3ea9da51f4f1")
+			(uuid "337163a6-0677-46a7-a63f-d67460f2f9b5")
 		)
 		(pin "12"
-			(uuid "1b897910-60c3-4318-a79b-21721bdf3414")
+			(uuid "f6b4023f-4a17-43ae-994a-bba2150005ac")
 		)
 		(pin "13"
-			(uuid "bf392a74-9433-4830-9ebb-72f13fc31a24")
+			(uuid "90e123d7-5978-4c2c-bc1f-f9b699eedf95")
 		)
 		(pin "14"
-			(uuid "19a3f82c-d138-46b2-b181-6b9846e5181a")
+			(uuid "c0e0388f-c568-4c13-96ea-118e1ccfea78")
 		)
 		(pin "16"
-			(uuid "6dd9c123-c446-423f-83bb-25c04a3dc41a")
+			(uuid "15dc1bb8-ba5b-4b52-9d3b-78c3fe0689c7")
 		)
 		(pin "18"
-			(uuid "213c693e-f86d-4054-b631-db99b55a305e")
+			(uuid "b1a0178c-abdb-40cc-980d-d1edf6c1495f")
 		)
 		(pin "19"
-			(uuid "2da5654c-1eba-4a04-983d-1cc94f0513bb")
+			(uuid "4bf7d7af-fe88-43d2-ad6e-7e978d1649e2")
 		)
 		(pin "2"
-			(uuid "c554372c-fd39-4875-a2cb-b1e3eb2b2153")
+			(uuid "44de921b-8857-4a08-8d61-daf8e6598967")
 		)
 		(pin "20"
-			(uuid "edacd8b7-af63-4c23-9063-750bf834bb21")
+			(uuid "c8c76a31-0c95-452d-abe9-454782abf275")
 		)
 		(pin "21"
-			(uuid "a4336ef1-b000-42f5-b1a3-ea1e68e127b6")
+			(uuid "20309dc4-384c-4d7b-8989-a3b1312ca435")
 		)
 		(pin "22"
-			(uuid "a7b855f3-3573-4aa4-bfcc-42622450f7d3")
+			(uuid "31a364fc-a981-4960-996a-526bf29d0c57")
 		)
 		(pin "23"
-			(uuid "1e660f10-a297-4f08-8bdd-042879c7cbcc")
+			(uuid "e7d9ec33-7f98-49d9-b8b9-879796bd04e5")
 		)
 		(pin "26"
-			(uuid "77cae292-2061-4240-ad11-cbab63dc6400")
+			(uuid "df12b330-0b61-47aa-9d1f-ccfd2dcd8eb1")
 		)
 		(pin "27"
-			(uuid "34caeac5-6d38-4e3e-b64e-f136fce3c272")
+			(uuid "19b8e9a9-7e3c-48c9-adb6-14956bdf5a7d")
 		)
 		(pin "3"
-			(uuid "182e09ee-8b6d-48e8-9441-33f1b0f13784")
+			(uuid "c9ee4cc7-c5ba-422c-8b18-4c64518c0b57")
 		)
 		(pin "30"
-			(uuid "e1b519c3-4d6f-4a40-9095-8f4ce790328c")
+			(uuid "12ee7abe-8ca5-4a06-98a6-d47d487e28ac")
 		)
 		(pin "31"
-			(uuid "2b477867-f00e-4d8e-912d-40eeb09e8474")
+			(uuid "90ab5d75-1d87-4051-93f3-dd9176de52c8")
 		)
 		(pin "36"
-			(uuid "bbc0a2f3-b4cd-449d-b999-174b08df3153")
+			(uuid "5c728435-4183-4177-b636-132a29755032")
 		)
 		(pin "37"
-			(uuid "bde54ae9-15a4-4491-9bdc-7787c76376e6")
+			(uuid "08e70d7f-5695-4a41-8919-b68f0888646b")
 		)
 		(pin "38"
-			(uuid "1c850ff7-b51e-4f02-b2d1-1b4f01a6a080")
+			(uuid "1d76b090-28af-4127-8dac-6a8a582178d4")
 		)
 		(pin "39"
-			(uuid "68004600-c234-4c65-b22f-f5f64af55c1d")
+			(uuid "a4890df3-6ee0-40c5-9220-eb2f36bf939e")
 		)
 		(pin "40"
-			(uuid "5940b9c6-02cc-4421-be91-c7117e6991ff")
+			(uuid "ad50360b-7234-4446-aa0f-384af4c0b301")
 		)
 		(pin "41"
-			(uuid "97177219-3280-4bb2-83a2-e27c43d6a683")
+			(uuid "d0f3622a-3848-4dd5-bdfd-40ca3c698df6")
 		)
 		(pin "42"
-			(uuid "4eb59e5d-1d15-4a29-9c0c-32748c25711b")
+			(uuid "472a416d-5316-42c1-9cff-22834f93c388")
 		)
 		(pin "43"
-			(uuid "f553c457-e151-434d-b8cb-0f86a60c6c87")
+			(uuid "89c1bb95-e097-4650-a751-9f7cd67d58d2")
 		)
 		(pin "44"
-			(uuid "3aff793b-f793-47c8-a42c-742b5256147b")
+			(uuid "1223334e-0131-451e-8951-0080a7cac4ea")
 		)
 		(pin "45"
-			(uuid "28ab009a-1332-4657-a402-6cdbaa7e61b6")
+			(uuid "22875ad9-3f2c-4c44-a54d-1ee9155d37a6")
 		)
 		(pin "46"
-			(uuid "cfd35d4a-19f1-4525-809e-2d9d26ae6c22")
+			(uuid "c5132472-4d65-4dfb-b211-30db0c4c5697")
 		)
 		(pin "47"
-			(uuid "e2753f24-732f-4985-9851-d84982814a8b")
+			(uuid "8ab16671-9627-439c-a0c6-12c620ade3d3")
 		)
 		(pin "48"
-			(uuid "f5465e1a-ec33-4548-a013-4dc8235fe65c")
+			(uuid "ffb73c7d-ab12-4119-b6d5-da7557339891")
 		)
 		(pin "49"
-			(uuid "b3d07855-4cdf-483b-8d6a-11ef69af3048")
+			(uuid "4d82e3d7-30ee-40af-95d4-5eb5ef3f0d5d")
 		)
 		(pin "5"
-			(uuid "43e5414e-341e-4412-961d-1382cb0f4b62")
+			(uuid "4d8c7ff8-f516-41e7-a46f-61a129994518")
 		)
 		(pin "50"
-			(uuid "cd7eb9e3-9858-487d-b217-c690eb4193e2")
+			(uuid "f8555a71-790c-4b4a-9872-526bbab12ffd")
 		)
 		(pin "51"
-			(uuid "4a0b98e4-881f-4236-bbe1-9844f741d6b5")
+			(uuid "001f6507-c466-4612-82bb-641e59f779c3")
 		)
 		(pin "52"
-			(uuid "6ffa6ef6-1e2b-4854-9a4b-28f5cefccc18")
+			(uuid "e09b56a0-9c65-4c6b-99f8-7eb83a985dea")
 		)
 		(pin "53"
-			(uuid "92a6ebfb-9947-4034-b136-4eec888a56ee")
+			(uuid "ced4e5ec-8a56-4f40-bae0-0de4318f3348")
 		)
 		(pin "6"
-			(uuid "f62fb500-86f0-49ab-bc73-234d7092cd0e")
+			(uuid "c3d46aef-012f-4da5-b2ba-f0ae364cdc11")
 		)
 		(pin "8"
-			(uuid "4b0a014a-c025-4bd5-a8e6-463c76e8e099")
+			(uuid "9360b092-2209-4c26-a803-52bfee778bc0")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3057,7 +3229,7 @@
 		(lib_id "Device:R")
 		(at 29 183.19 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "5edf97db-3708-4841-b369-239ed5a6af2f")
+		(uuid "bfb9d54c-edf2-4b7d-b367-87c3884f54c8")
 		(property "Reference" "R1"
 			(at 31.5 181.29 0)
 			(show_name no)(do_not_autoplace no)
@@ -3084,10 +3256,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f6da7e47-28ae-4bc7-9174-692472f82252")
+			(uuid "cdf8f1b5-53eb-48af-9d65-3578b2d6f4c8")
 		)
 		(pin "2"
-			(uuid "aa03e623-6f09-4926-b0a0-3d3d72bc1502")
+			(uuid "8228d1e4-9db4-4bce-812c-15c2433fa2c1")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3102,7 +3274,7 @@
 		(lib_id "Device:C")
 		(at 39 190.81 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "f32f3e99-9bd0-4155-abd1-8dc858cfc367")
+		(uuid "23da2f02-5367-4dad-88c3-a508c58abef1")
 		(property "Reference" "C8"
 			(at 39.0 188.25 0)
 			(show_name no)(do_not_autoplace no)
@@ -3129,10 +3301,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "725f5b0b-2958-467c-9a46-61490eab6f9c")
+			(uuid "80057186-ad81-4576-ae71-4ba4bab0f14b")
 		)
 		(pin "2"
-			(uuid "9222a218-c439-43b4-811e-4dde61ccfc8d")
+			(uuid "1a5c2709-873f-40ba-b555-a07e4a2f369f")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3147,7 +3319,7 @@
 		(lib_id "Switch:SW_Push")
 		(at 52 187 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "711fa1eb-e842-46b5-b8c7-9f51a91fcbbf")
+		(uuid "c92892ab-a153-49a9-b4a4-32972e40d541")
 		(property "Reference" "SW1"
 			(at 52.0 182.15 0)
 			(show_name no)(do_not_autoplace no)
@@ -3174,10 +3346,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "3145a347-dbad-42e9-87d2-ee857b000994")
+			(uuid "44267124-ec83-4fe7-ba62-11f6423b3631")
 		)
 		(pin "2"
-			(uuid "8ce664ce-85c3-493f-b70c-626d956ce0c1")
+			(uuid "fed0a80c-1d4b-4549-8deb-12b37f0f8cb9")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3192,7 +3364,7 @@
 		(lib_id "Device:R")
 		(at 29 198.19 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "90352d85-2593-49b2-9aff-6858af7b6116")
+		(uuid "c5a9c8e0-c96e-4073-82d3-b141cb8df72f")
 		(property "Reference" "R2"
 			(at 31.5 196.29 0)
 			(show_name no)(do_not_autoplace no)
@@ -3219,10 +3391,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "cdb83f47-da57-4931-80ac-3dc0dbd77a13")
+			(uuid "2d41e363-7011-49f0-9c15-11776b57b3dd")
 		)
 		(pin "2"
-			(uuid "1b7ac97f-adee-4c6b-a04b-81306aec10bc")
+			(uuid "a2bdb2ea-b923-4939-9c4a-c5f92a2db846")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3237,7 +3409,7 @@
 		(lib_id "Switch:SW_Push")
 		(at 52 202 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "41631e23-7699-48da-a71f-0d3bd3b9dbd0")
+		(uuid "d2195a65-59a9-448d-a0b6-de7b250e6778")
 		(property "Reference" "SW2"
 			(at 52.0 197.15 0)
 			(show_name no)(do_not_autoplace no)
@@ -3264,10 +3436,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "679399d6-a0d2-47ca-b428-076615574dd9")
+			(uuid "54e24a13-c961-4eec-9934-8ea8392ec13e")
 		)
 		(pin "2"
-			(uuid "8d2da614-2690-40ea-86aa-bae1e62c668f")
+			(uuid "58dc2922-5d31-41de-a919-a6a3056cce95")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3282,7 +3454,7 @@
 		(lib_id "Device:R")
 		(at 132 170 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "68a79ccf-ee7e-423a-a07a-a2ff19093f69")
+		(uuid "bf8ba4d4-352a-4143-b5c5-9d0b4db71ff3")
 		(property "Reference" "R3"
 			(at 134.5 168.1 0)
 			(show_name no)(do_not_autoplace no)
@@ -3309,10 +3481,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "5ebcaf59-9bde-45cb-990b-d6100754ab51")
+			(uuid "653feb99-6e70-4350-93c1-4b4d19e4ec30")
 		)
 		(pin "2"
-			(uuid "fdd37c51-8484-42a8-a498-f044af5dc831")
+			(uuid "2211a36c-6d52-4742-82dd-b1f4ad3adcc9")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3327,7 +3499,7 @@
 		(lib_id "Device:R")
 		(at 132 140 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "78f4f088-36f6-4c3e-8608-ed63b3eaf1b6")
+		(uuid "8cda63db-69ea-4207-adfd-1ebc84151571")
 		(property "Reference" "R4"
 			(at 134.5 138.1 0)
 			(show_name no)(do_not_autoplace no)
@@ -3354,10 +3526,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "b879f517-da90-43a3-afe6-b57fb469cf72")
+			(uuid "110419ec-348f-4d2b-ad6d-383acf8d3326")
 		)
 		(pin "2"
-			(uuid "abf04c06-c51b-4c53-87d5-acddb464e1ad")
+			(uuid "21b04e33-0e03-4f1b-9840-33f4e557b33a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3372,7 +3544,7 @@
 		(lib_id "Device:R")
 		(at 132 180 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "d1db0d9a-f078-493b-9455-03118dd1a09c")
+		(uuid "9c40fd83-bc97-4f6e-b3d0-ae870c0887ff")
 		(property "Reference" "R13"
 			(at 134.5 178.1 0)
 			(show_name no)(do_not_autoplace no)
@@ -3399,10 +3571,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "9ccb71e9-c8d7-4c30-bc51-a43bfc0a6ca3")
+			(uuid "dd78c831-ad7b-4eae-b0cc-548b636b5c17")
 		)
 		(pin "2"
-			(uuid "8ba72bc2-f558-48d1-8d31-4c9b57323106")
+			(uuid "c9442a61-5210-43f7-957d-4b59264af313")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3417,7 +3589,7 @@
 		(lib_id "Device:R")
 		(at 136 190 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "055ce011-ac68-4ccb-b317-7a32c052aa84")
+		(uuid "709b782b-1fea-4bb0-9025-09e29995ba90")
 		(property "Reference" "R14"
 			(at 138.5 188.1 0)
 			(show_name no)(do_not_autoplace no)
@@ -3444,10 +3616,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "c028325c-0d0e-45ba-9695-69478f8b5d24")
+			(uuid "b6ae6d98-37a3-4219-977f-72dea1d4b9b4")
 		)
 		(pin "2"
-			(uuid "66d4edd1-1ad0-49d7-a3ee-075dcdc34362")
+			(uuid "c555728f-922e-447a-8a47-74e210eed202")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3462,7 +3634,7 @@
 		(lib_id "Device:C")
 		(at 24 155 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a0b5831d-dab2-4970-892d-aee6c9e78124")
+		(uuid "d8718d66-7d34-40b6-9362-765ca1f3d800")
 		(property "Reference" "C11"
 			(at 24.0 152.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -3489,10 +3661,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "081c2fab-9d2f-41c3-a023-c041fb2714b0")
+			(uuid "f8ba9faf-1995-4282-818a-8327c4a86716")
 		)
 		(pin "2"
-			(uuid "6920d8c2-f896-4ef2-bbdd-71db97276f5c")
+			(uuid "3e852d1f-2218-405b-a357-316630437802")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3507,7 +3679,7 @@
 		(lib_id "Device:C")
 		(at 34 155 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "b982ab35-7626-4cd8-b8e5-a85da4e40fdc")
+		(uuid "9e352f51-3bbb-4988-9adb-f5c43393fc1f")
 		(property "Reference" "C12"
 			(at 34.0 152.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -3534,10 +3706,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f1ba2ece-c1ad-4305-b493-01d723939356")
+			(uuid "8ecb1a6a-7f07-4ba5-be20-c775ce6a6eab")
 		)
 		(pin "2"
-			(uuid "e48e2b14-4c7e-46ee-81af-94a63c0c7af5")
+			(uuid "607c835c-7d43-4d1d-8c42-96b80d58e021")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3552,7 +3724,7 @@
 		(lib_id "Sensor_Temperature:MAX31855KASA")
 		(at 269 149 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "00a5a538-03d7-47f9-949d-8630815cb66e")
+		(uuid "c973cfdc-4f2c-4fea-860d-d70bcf02e064")
 		(property "Reference" "U4"
 			(at 269.0 139.58 0)
 			(show_name no)(do_not_autoplace no)
@@ -3579,28 +3751,28 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "6efb9142-ca27-41ac-a8ed-f02e0483113d")
+			(uuid "29facc99-e713-4cdc-a8b2-140f602b4646")
 		)
 		(pin "2"
-			(uuid "53848fea-5570-4c36-9c3d-3afc3c4798ab")
+			(uuid "248dcf89-a2e0-4659-890c-d80a713a0b0e")
 		)
 		(pin "3"
-			(uuid "a50d32f2-e9b9-48d0-b670-34a0b3740757")
+			(uuid "7ab8cf8f-adbb-43ea-923d-79d07e164ce3")
 		)
 		(pin "4"
-			(uuid "e23d83a9-3742-4ab5-8ae7-2c39d68df0b8")
+			(uuid "9fa4538c-a37e-4b7c-a798-8b65428c7eee")
 		)
 		(pin "5"
-			(uuid "33e51d9e-45b6-445a-9b05-df68795b4a70")
+			(uuid "aff00fbc-0b6a-430f-8f38-22c6cf7f27ce")
 		)
 		(pin "6"
-			(uuid "aaf5ec09-1df4-4b75-ac41-6df1cdd0292e")
+			(uuid "06a8c0b0-92be-4b09-9b1e-ce5a83ab0eff")
 		)
 		(pin "7"
-			(uuid "032ec67c-7b78-4de8-a262-7b2c11b3856b")
+			(uuid "d56482f3-e2d5-481c-9d66-6787454a591e")
 		)
 		(pin "8"
-			(uuid "895f738d-558e-48dc-b250-08be5c67babc")
+			(uuid "0ba702e1-ca46-4a4c-b2cb-62ce945a7951")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3615,7 +3787,7 @@
 		(lib_id "Device:C")
 		(at 289 164 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "c84395c2-e537-44c8-b85e-bccdf5e55434")
+		(uuid "d2774119-9656-414c-9afb-ba3ef97baf2f")
 		(property "Reference" "C9"
 			(at 289.0 161.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -3642,10 +3814,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "8336eaa6-6a3d-45e1-b619-7085ca586db9")
+			(uuid "9e887645-1faa-4f4d-a0b3-45773c2a0298")
 		)
 		(pin "2"
-			(uuid "757f9529-4671-4d94-90f6-3bd6b297c191")
+			(uuid "40049e38-2135-403a-8046-00aeedc2a5e3")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3660,7 +3832,7 @@
 		(lib_id "Device:R")
 		(at 244 150.27 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "6286dc3b-7304-4daa-b171-3c78da2101c3")
+		(uuid "4473d4ef-3962-47f5-bf78-0a53b43f6d9a")
 		(property "Reference" "R5"
 			(at 246.5 148.37 0)
 			(show_name no)(do_not_autoplace no)
@@ -3687,10 +3859,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "ac575f2c-2604-4b1e-bf73-429a5e6038b7")
+			(uuid "b283976a-4478-4717-9196-b8e905ad8500")
 		)
 		(pin "2"
-			(uuid "f74e54e4-0071-4d8c-a797-086007b79764")
+			(uuid "09f7d130-c5a0-440f-93a9-4bd40404bf36")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3705,7 +3877,7 @@
 		(lib_id "Device:R")
 		(at 252 155.35 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "5d51b8b4-cff8-466b-b96c-5e5a70ddd26d")
+		(uuid "ada79549-b173-4a3a-a72a-94196c45dc7f")
 		(property "Reference" "R6"
 			(at 254.5 153.45 0)
 			(show_name no)(do_not_autoplace no)
@@ -3732,10 +3904,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "c53d041c-72cd-427e-b946-c3bef26ab990")
+			(uuid "bc325676-228e-465f-ba04-a95a05e89bea")
 		)
 		(pin "2"
-			(uuid "85d7f128-8821-432b-b0ee-522aa6eea813")
+			(uuid "b6cdbf33-e4b5-4538-bd21-96d917309f1d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3750,7 +3922,7 @@
 		(lib_id "Device:C")
 		(at 224 149 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "3d0a9790-7c44-431c-9c98-4739d1b28da0")
+		(uuid "4b2ece22-9215-4771-bc87-3049bd0dfa82")
 		(property "Reference" "C10"
 			(at 224.0 146.44 0)
 			(show_name no)(do_not_autoplace no)
@@ -3777,10 +3949,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "71331cb0-7324-4ce4-9699-fb254cbe524d")
+			(uuid "25fc86f6-004d-4603-8071-c58691b07127")
 		)
 		(pin "2"
-			(uuid "9173b14d-1db7-4c2b-b300-1a3cfc26d020")
+			(uuid "c3b1a5c1-70d8-41ee-8acc-091500097a4e")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3795,7 +3967,7 @@
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 199 179 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a11d6642-fa67-4fd6-a73f-18b95937bd6c")
+		(uuid "b8ee92f5-65dc-45b1-9fa7-6f18ea630d19")
 		(property "Reference" "J3"
 			(at 199.0 175.93 0)
 			(show_name no)(do_not_autoplace no)
@@ -3822,10 +3994,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "6365bec8-cc99-413b-b39e-4c65240c86a8")
+			(uuid "acc5a93e-27ab-4f1f-89df-735bc9974f1b")
 		)
 		(pin "2"
-			(uuid "0422f5e2-9732-42ce-bc3e-a6fba6641b7a")
+			(uuid "9d8002e4-fa80-4418-99ef-722e16ad528d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3838,42 +4010,42 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 74 243 0)
+		(at 84 235 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "085cee5a-16fb-4cfc-9d1b-074286de2309")
+		(uuid "ee9aa73c-e262-430d-a0c5-ed9eb3b9096a")
 		(property "Reference" "Q1"
-			(at 74.57 238.66 0)
+			(at 90.0 234.0 0)
 			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BSS138"
-			(at 74.57 247.34 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(at 90.0 234.0 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 74 243 0)
+			(at 84 235 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 74 243 0)
+			(at 84 235 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 74 243 0)
+			(at 84 235 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "1fdb2580-2011-4fe1-830e-0683421eb9ce")
+			(uuid "b910fcd9-da00-4063-adcf-a8634f3e1aaf")
 		)
 		(pin "2"
-			(uuid "bbf04734-efe0-4fb9-992b-abf6c6f810a2")
+			(uuid "3e879c07-dffb-4f83-bbed-3c5c8952ebf4")
 		)
 		(pin "3"
-			(uuid "43f6c364-abaa-43b6-bd58-36d71dbda8a7")
+			(uuid "0e8cac3d-ac82-4dbb-914c-f1a43105c138")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3886,42 +4058,42 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 104 243 0)
+		(at 84 251 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "b196ef2a-3f7d-4b5b-99af-e0aef40ad60e")
+		(uuid "ac34c6e3-7f20-40d5-a659-abbe7c052604")
 		(property "Reference" "Q2"
-			(at 104.57 238.66 0)
+			(at 90.0 250.0 0)
 			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BSS138"
-			(at 104.57 247.34 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
+			(at 90.0 250.0 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 104 243 0)
+			(at 84 251 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 104 243 0)
+			(at 84 251 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 104 243 0)
+			(at 84 251 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "32e091a0-f0aa-40d6-bf6a-bd862cbe849f")
+			(uuid "e75a7bd1-df0a-4689-8998-cca494acb4a4")
 		)
 		(pin "2"
-			(uuid "af5b05ec-ce49-469c-b044-5548f0378576")
+			(uuid "88b54195-1753-4890-aad9-d69f47e6b3e1")
 		)
 		(pin "3"
-			(uuid "bcfb5632-013c-4d1e-8c7d-500f11960870")
+			(uuid "c2fa0a50-be7d-4c3c-8c36-1b6bf5c31680")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3934,39 +4106,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 49 248 0)
+		(at 66 245 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a69b6753-82ff-4514-93dd-33c4d3cd7c35")
+		(uuid "a55e788c-c877-4997-9a2c-eb5e4c418444")
 		(property "Reference" "R7"
-			(at 51.5 246.1 0)
+			(at 68.5 243.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "10k"
-			(at 51.5 249.9 0)
+			(at 68.5 246.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 49 248 0)
+			(at 66 245 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 49 248 0)
+			(at 66 245 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 49 248 0)
+			(at 66 245 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "94a1ca2e-7d47-4238-9a26-016bcd3d3c36")
+			(uuid "7f29de9c-8b8e-439f-a42d-247d7fe399c9")
 		)
 		(pin "2"
-			(uuid "64318de7-7c60-4884-85c7-3e05173961fe")
+			(uuid "c5561701-3fdf-40ec-9b44-09ab449d1022")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -3979,39 +4151,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 34 238 0)
+		(at 59 227 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "59329307-e510-40a8-9eac-d83e880afda5")
+		(uuid "f77434b1-a6bb-4dd1-bf29-755152625853")
 		(property "Reference" "R8"
-			(at 36.5 236.1 0)
+			(at 61.5 225.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "100"
-			(at 36.5 239.9 0)
+			(at 61.5 228.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 34 238 0)
+			(at 59 227 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 34 238 0)
+			(at 59 227 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 34 238 0)
+			(at 59 227 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "10805c24-da2c-4d75-8d3c-784cee8f029b")
+			(uuid "85ae9d47-a28e-4225-9e4f-b39c68837387")
 		)
 		(pin "2"
-			(uuid "2acc655e-2424-4837-9514-73d52f766983")
+			(uuid "e5df73c5-8d99-4f8c-8efb-bf3130c00b7a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4024,39 +4196,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119 248 0)
+		(at 72 257 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "89c5d3b5-6381-4ef3-a293-c94feb749e38")
+		(uuid "c4e18c7f-bf20-4db4-a649-aa3f7ebb26a9")
 		(property "Reference" "R9"
-			(at 121.5 246.1 0)
+			(at 74.5 255.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "10k"
-			(at 121.5 249.9 0)
+			(at 74.5 258.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 119 248 0)
+			(at 72 257 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 119 248 0)
+			(at 72 257 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 119 248 0)
+			(at 72 257 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "dddc79f6-aae0-463b-a491-c0e56bb6c18a")
+			(uuid "569df09e-5a98-48dc-a4c6-363a3770c6d9")
 		)
 		(pin "2"
-			(uuid "2992066f-b964-44fb-8307-aa9e65538780")
+			(uuid "c7edc212-8a0e-4fcb-8d62-155423c93513")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4069,39 +4241,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 134 238 0)
+		(at 59 243 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a1aefc32-01b4-4f08-a511-e6a7dc20bde9")
+		(uuid "6bcc1587-4933-4e33-8807-d589b6eb87ae")
 		(property "Reference" "R10"
-			(at 136.5 236.1 0)
+			(at 61.5 241.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "100"
-			(at 136.5 239.9 0)
+			(at 61.5 244.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 134 238 0)
+			(at 59 243 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 134 238 0)
+			(at 59 243 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 134 238 0)
+			(at 59 243 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "101dcc7b-9e2c-49ee-b29b-d53a00418212")
+			(uuid "f54d5822-0eaf-49f9-8fa5-32f73a688c69")
 		)
 		(pin "2"
-			(uuid "30f49f53-b54b-4ec8-b13b-3f868933c1eb")
+			(uuid "d3664135-c55f-4ab9-bab5-a87b00dc03d1")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4114,39 +4286,39 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 134 268 0)
+		(at 164 227.38 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "681f635c-2fc8-4cff-94ac-86142713c28f")
+		(uuid "c54bf229-67cf-473f-a699-ba8451d4f226")
 		(property "Reference" "J4"
-			(at 134.0 264.93 0)
+			(at 164.0 224.31 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "SSR_Control"
-			(at 134.0 273.61 0)
+			(at 164.0 232.99 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
-			(at 134 268 0)
+			(at 164 227.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 134 268 0)
+			(at 164 227.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 134 268 0)
+			(at 164 227.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "582166e9-db40-4163-845a-b0f64e15439d")
+			(uuid "f5017bb5-a7ce-4ecb-9449-d1711ec14d77")
 		)
 		(pin "2"
-			(uuid "29ee69cd-108e-4f9a-8b14-2305591777ee")
+			(uuid "8e23fcdf-c50d-49ff-81d4-426e6c2bffcc")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4159,39 +4331,39 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 164 268 0)
+		(at 164 253 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "c320a50f-71b9-4a69-b5f6-4a32a08315f3")
+		(uuid "5853b533-24bc-449e-a85d-08fdaa8ced64")
 		(property "Reference" "J5"
-			(at 164.0 264.93 0)
+			(at 164.0 249.93 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "Manual_Switch"
-			(at 164.0 273.61 0)
+			(at 164.0 258.61 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal"
-			(at 164 268 0)
+			(at 164 253 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 164 268 0)
+			(at 164 253 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 164 268 0)
+			(at 164 253 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "32c78cf5-19bf-4dea-93a1-aceefb82e625")
+			(uuid "b98d98b6-35ad-4ffa-91e7-3ff8eb3e914a")
 		)
 		(pin "2"
-			(uuid "74e1d2dc-652f-4d84-a0ad-2bf1a9abc15e")
+			(uuid "7a8e6765-dd06-4659-be3b-a80c2d3ad06a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4204,48 +4376,48 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x05")
-		(at 262 237 0)
+		(at 262 220 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a4f53f52-14d9-432b-bb80-56c4f29a2e79")
+		(uuid "fcbe9e87-dec3-4e89-b61d-bb0c3152f133")
 		(property "Reference" "J7"
-			(at 262.0 228.85 0)
+			(at 262.0 211.85 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "ESP_Breakout_1"
-			(at 262.0 245.15 0)
+			(at 262.0 228.15 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-5-3.81_1x05_P3.81mm_Horizontal"
-			(at 262 237 0)
+			(at 262 220 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 262 237 0)
+			(at 262 220 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 262 237 0)
+			(at 262 220 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f910525f-3467-4af1-896d-912ad94df133")
+			(uuid "47d55202-6a85-491f-920f-c18688cc7c46")
 		)
 		(pin "2"
-			(uuid "c190a679-ed80-459f-877e-ac46c72045a6")
+			(uuid "a5b98e86-7f5b-4540-833b-9a12c6bc0ee7")
 		)
 		(pin "3"
-			(uuid "36d4860b-1487-4de0-9cf9-6808fcc27649")
+			(uuid "5f106026-3d25-4f0f-ba53-22e2b744ff58")
 		)
 		(pin "4"
-			(uuid "897024cd-9995-4e87-a05b-f2723b7b0c66")
+			(uuid "97e322ba-0c96-484d-90ca-c3cbcb55c14f")
 		)
 		(pin "5"
-			(uuid "b2149e05-d055-4100-ad84-c66aa7443c77")
+			(uuid "ad09e1b9-06ee-4a8f-baf2-7ac1e0114a63")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4258,45 +4430,45 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 262 257 0)
+		(at 262 240 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "ce5ca733-f8fa-47dc-8eb9-78dd1459f4e0")
+		(uuid "3ba071c8-767d-420b-96df-e98e87cd3650")
 		(property "Reference" "J8"
-			(at 262.0 251.39 0)
+			(at 262.0 234.39 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "ESP_Breakout_2"
-			(at 262.0 265.15 0)
+			(at 262.0 248.15 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-4-3.81_1x04_P3.81mm_Horizontal"
-			(at 262 257 0)
+			(at 262 240 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 262 257 0)
+			(at 262 240 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 262 257 0)
+			(at 262 240 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "d0c629af-85a3-4b17-9b6d-43f5ec784fc6")
+			(uuid "75ec3579-9d7e-46e6-b8b0-dddecda94831")
 		)
 		(pin "2"
-			(uuid "7b87ba35-1e74-4385-a075-ec568dfcba6a")
+			(uuid "7511fa0f-3e94-46ea-bd7e-623cb2c59831")
 		)
 		(pin "3"
-			(uuid "194bd1ed-9853-43a0-aa30-0d542af3e25a")
+			(uuid "04732d17-998a-405d-9bf1-e3aea7af715d")
 		)
 		(pin "4"
-			(uuid "cd5b06ce-a58f-43e1-b568-f7c9677536c9")
+			(uuid "8baf5f58-3842-4b34-a6ea-3c988b8ea31d")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4309,42 +4481,42 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 262 275 0)
+		(at 262 258 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "2ef8b801-9346-40af-9176-4189e22f5524")
+		(uuid "b8976d5c-e4dd-4238-b2be-339e80d5ead4")
 		(property "Reference" "J9"
-			(at 262.0 269.39 0)
+			(at 262.0 252.39 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "Optical_Sensor"
-			(at 262.0 280.61 0)
+			(at 262.0 263.61 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal"
-			(at 262 275 0)
+			(at 262 258 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 262 275 0)
+			(at 262 258 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 262 275 0)
+			(at 262 258 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "8e405e61-6e52-4fe1-bfdf-2737df411ebc")
+			(uuid "21d98ab4-26d6-46ff-bc6c-b89df651c068")
 		)
 		(pin "2"
-			(uuid "8876edfb-4927-4229-940e-68aab8ba1ed7")
+			(uuid "69ab2e02-6c36-4534-a048-00fcb5fd55ac")
 		)
 		(pin "3"
-			(uuid "8ec04a93-1f04-4120-a767-10e5df8c425e")
+			(uuid "02bbdea3-6585-4b2f-82c4-c64041aeee39")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4357,39 +4529,39 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 222 237 0)
+		(at 217 220 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "292aebf2-0bb8-4b23-8dcf-d7e369fa9152")
+		(uuid "3e67bf2e-3ecd-44be-9f8e-b9a5bc4aea03")
 		(property "Reference" "D3"
-			(at 220.35 233.93 0)
+			(at 215.35 216.93 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "POWER"
-			(at 220.35 241.09 0)
+			(at 215.35 224.09 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 222 237 0)
+			(at 217 220 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 222 237 0)
+			(at 217 220 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 222 237 0)
+			(at 217 220 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "bc47cca2-cb33-428c-b49c-ecce1acc367a")
+			(uuid "142314b5-d180-4b36-bf5a-5d1ceaaf0833")
 		)
 		(pin "2"
-			(uuid "26a29d39-9f3e-483c-9f88-2016a21ed096")
+			(uuid "73a8db62-6b85-4d17-9210-46c341d82415")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4402,39 +4574,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 212 230 0)
+		(at 234 218 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "9b186130-5480-4b09-97ef-9e346c642ebe")
+		(uuid "f90fcd50-10b8-4123-ab64-4693e5b22d7e")
 		(property "Reference" "R15"
-			(at 214.5 228.1 0)
+			(at 236.5 216.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1k"
-			(at 214.5 231.9 0)
+			(at 236.5 219.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 212 230 0)
+			(at 234 218 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 212 230 0)
+			(at 234 218 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 212 230 0)
+			(at 234 218 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "052bd051-932a-4c83-ac90-fac4adbb8aae")
+			(uuid "29b5786e-7632-4756-a266-93899c75768b")
 		)
 		(pin "2"
-			(uuid "e428a01b-4bc2-421a-b26c-94da1ec08c9c")
+			(uuid "448d767e-9123-4d88-a38a-299c3e312445")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4447,39 +4619,39 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 222 257 0)
+		(at 217 240 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "d18fbef9-f21b-43ab-8c4c-d3d8d2f5bc8a")
+		(uuid "2a6c445b-972d-4d6b-b48a-3b1430130bf7")
 		(property "Reference" "D4"
-			(at 220.35 253.93 0)
+			(at 215.35 236.93 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "ENABLED"
-			(at 220.35 261.09 0)
+			(at 215.35 244.09 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 222 257 0)
+			(at 217 240 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 222 257 0)
+			(at 217 240 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 222 257 0)
+			(at 217 240 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "e72b8804-896f-41a7-8162-44598dd29849")
+			(uuid "b7921593-c13f-4a37-96da-0fca31bd0218")
 		)
 		(pin "2"
-			(uuid "5b2a320d-932c-421b-99ed-9ddb392b54a3")
+			(uuid "00a342ac-1340-4258-9958-a4bd4aa9252c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4492,39 +4664,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 212 250 0)
+		(at 234 238 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "4ca6793c-bd34-4314-986d-af8529f932bd")
+		(uuid "e1608293-59fe-4a21-bbd6-6acb5df7f7a7")
 		(property "Reference" "R16"
-			(at 214.5 248.1 0)
+			(at 236.5 236.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1k"
-			(at 214.5 251.9 0)
+			(at 236.5 239.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 212 250 0)
+			(at 234 238 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 212 250 0)
+			(at 234 238 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 212 250 0)
+			(at 234 238 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "123ed2ce-ec72-433f-9893-cce26e1b638a")
+			(uuid "ff8743c1-fc68-471d-854d-664e4e09d363")
 		)
 		(pin "2"
-			(uuid "770edfdc-b762-48f4-bd63-f0e97d52a442")
+			(uuid "fb722883-829d-486a-859c-e3746c694c3e")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4537,39 +4709,39 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 222 277 0)
+		(at 217 260 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "27bc081a-1e26-4ac3-a23e-459ee98083e0")
+		(uuid "4aae8b4d-eea5-4991-9b9d-7dc7d3d5277b")
 		(property "Reference" "D5"
-			(at 220.35 273.93 0)
+			(at 215.35 256.93 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "HEATING"
-			(at 220.35 281.09 0)
+			(at 215.35 264.09 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 222 277 0)
+			(at 217 260 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 222 277 0)
+			(at 217 260 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 222 277 0)
+			(at 217 260 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "a730562c-bd25-4bb7-8d21-084d9bd6cd0f")
+			(uuid "facab198-a65a-4448-a384-700669670181")
 		)
 		(pin "2"
-			(uuid "102400cb-391e-431d-8767-fc6d131f52eb")
+			(uuid "65d26c76-21b9-4fb9-977d-376530615cb5")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4582,39 +4754,39 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 212 270 0)
+		(at 234 258 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "901a426e-b8f7-4817-80d4-68d62bec02bb")
+		(uuid "4841208c-f91b-406a-a863-00ccd62d7e74")
 		(property "Reference" "R17"
-			(at 214.5 268.1 0)
+			(at 236.5 256.1 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1k"
-			(at 214.5 271.9 0)
+			(at 236.5 259.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 212 270 0)
+			(at 234 258 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 212 270 0)
+			(at 234 258 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 212 270 0)
+			(at 234 258 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "1ce03e04-6b3e-417f-b58c-0f5c34d1200d")
+			(uuid "8e3ef296-3e1a-43bf-8c83-3fc2935ba996")
 		)
 		(pin "2"
-			(uuid "6100d7e9-a6df-4a2a-a117-8252376bbcee")
+			(uuid "77f71dca-f9ff-4c31-97be-774d2fa4d713")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4627,36 +4799,36 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 240 252 0)
+		(at 244 268 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "37196ad3-33ae-474c-a6f4-97612b0a6c4d")
+		(uuid "46502b63-45fb-4382-bdfe-1b600b832ba4")
 		(property "Reference" "H1"
-			(at 240.0 247.66 0)
+			(at 244.0 263.66 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "MountingHole"
-			(at 240.0 256.34 0)
+			(at 244.0 272.34 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 240 252 0)
+			(at 244 268 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 240 252 0)
+			(at 244 268 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 240 252 0)
+			(at 244 268 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "36b7f6c8-ad25-444c-8198-a9bc21fc82a3")
+			(uuid "1f3dc7c9-ff60-494b-bf06-e815523e8644")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4669,36 +4841,36 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 240 267 0)
+		(at 259 268 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "168019fb-5b65-4656-ac3f-d8193a5290bd")
+		(uuid "dea275e6-b667-4988-a98a-c5e87ddfc210")
 		(property "Reference" "H2"
-			(at 240.0 262.66 0)
+			(at 259.0 263.66 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "MountingHole"
-			(at 240.0 271.34 0)
+			(at 259.0 272.34 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 240 267 0)
+			(at 259 268 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Datasheet" ""
-			(at 240 267 0)
+			(at 259 268 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" ""
-			(at 240 267 0)
+			(at 259 268 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "7bf13b22-2bee-4a82-90bd-b38491c2cfce")
+			(uuid "ffbe42f2-1e52-4008-a325-51a5f0d05fe8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4720,7 +4892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3367c60a-1f11-45ed-bdd3-5f2ad30e3a28")
+		(uuid "3e030c38-40c7-4f6e-a3b9-13d61c0479ed")
 		(property "Reference" "#FLG00"
 			(at 24 38.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4737,7 +4909,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "e1717189-62fe-402a-856c-2f5863ac9c94")
+			(uuid "7ac9f3d2-3c7b-4881-ac0b-a04dc27f0c2c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4759,7 +4931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3b4a3002-8fe9-4d0d-9c75-8dcb1c0d708c")
+		(uuid "24f2e265-d617-49d2-8309-53e3960df5f2")
 		(property "Reference" "#FLG01"
 			(at 160 79 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4776,7 +4948,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "9fd19914-a44c-4831-af49-349cee4edfab")
+			(uuid "0f0f3b02-be69-4a5f-a16f-0431765911d6")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4798,7 +4970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fc635b2f-3aa4-46ec-a467-641532121a99")
+		(uuid "492899b1-c6ef-40d6-92bc-d2d31c25249c")
 		(property "Reference" "#FLG02"
 			(at 154 31 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4815,7 +4987,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "8fa11939-33ac-432a-b129-aa9220a829ec")
+			(uuid "55437cfb-8827-4c95-bf2d-bd3d3e26bd88")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4837,7 +5009,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fe252237-ab72-44a4-87c1-947e4f9c02ce")
+		(uuid "1039374d-0782-4a11-b8f3-caebc0bbe7c8")
 		(property "Reference" "#FLG03"
 			(at 224.24 24.76 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4854,7 +5026,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "aa7e1c55-4cc3-4a21-8321-f5fab7d17f8a")
+			(uuid "4146a7c0-f5f5-428a-91cf-b88def53fd85")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4869,7 +5041,7 @@
 		(lib_id "custom-components:VIN")
 		(at 26 43.46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "d67c5f45-7dec-426e-9cb4-cefc30b68cce")
+		(uuid "00604f6e-6ef5-4ed3-b903-dec9045247d2")
 		(property "Reference" "#PWR01"
 			(at 26 43.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4886,7 +5058,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "ecbd0aea-694d-417c-9811-ac970c874af2")
+			(uuid "5985a729-3806-4778-b2a8-d9b68be7f27a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4901,7 +5073,7 @@
 		(lib_id "power:GND")
 		(at 30.92 84 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "85439e32-0ee0-46e4-8cbd-15b305f89a63")
+		(uuid "58a82067-5d10-47e0-b702-f3a58f5e97c9")
 		(property "Reference" "#PWR02"
 			(at 30.92 84 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4918,7 +5090,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "dbd61122-6873-428f-a0f4-ecaeef91e6d9")
+			(uuid "8397b320-a029-4bf9-b3dd-95e4167e2030")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4933,7 +5105,7 @@
 		(lib_id "power:+3.3V")
 		(at 154 40 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "2899ecae-17b4-4566-9dae-403ad560e219")
+		(uuid "287317bb-3eba-47de-a0c6-72cb5edf3c54")
 		(property "Reference" "#PWR03"
 			(at 154 40 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4950,7 +5122,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f5333162-56be-4fbe-876a-5c53ee524891")
+			(uuid "4b741ebc-997c-4101-b990-981233a4742e")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4965,7 +5137,7 @@
 		(lib_id "power:VBUS")
 		(at 224.24 33.76 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "9c32d7f3-8e4a-4613-8532-80bf8e46c5f1")
+		(uuid "224ad292-f6e8-4031-83b3-00a94e659c86")
 		(property "Reference" "#PWR04"
 			(at 224.24 33.76 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -4982,7 +5154,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "63f4c3e9-c886-4cac-b4c5-bf37af71c71f")
+			(uuid "dd02e498-015e-4aea-bfb2-06de7c89b025")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -4997,7 +5169,7 @@
 		(lib_id "power:GND")
 		(at 201.38 86 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "344f4abc-03e9-44a5-9a31-eba81442eabe")
+		(uuid "9f8af335-182c-4567-a4cd-6ff10f2827f4")
 		(property "Reference" "#PWR05"
 			(at 201.38 86 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -5014,7 +5186,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "1bf9ec16-37e7-4aee-9f9f-eb97e2b039b0")
+			(uuid "53eaa6d5-cd89-4868-b920-4c7562caaac8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5029,7 +5201,7 @@
 		(lib_id "power:+3.3V")
 		(at 277.19 38 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "93fc221f-61f0-46f0-9b8b-00cc7f70581e")
+		(uuid "08802ed2-7417-4a09-a0d3-9f767dd5f083")
 		(property "Reference" "#PWR06"
 			(at 277.19 38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -5046,7 +5218,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "6e2ea3d5-02c7-4823-8f5c-12e946507bdb")
+			(uuid "fd2ed93c-473d-402e-b83b-c73c99b43c22")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5061,7 +5233,7 @@
 		(lib_id "power:GND")
 		(at 59 145 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "4a4671e5-c044-45eb-aae6-ee27dd849df2")
+		(uuid "fff2313c-2e21-48bd-b078-5e3ea62ba4f7")
 		(property "Reference" "#PWR07"
 			(at 59 145 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -5078,7 +5250,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "2c7e5be9-c918-4ea6-aa54-fcf82fe84684")
+			(uuid "977c6351-9bcb-4a31-8cdd-7a4af57c2a49")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5093,7 +5265,7 @@
 		(lib_id "power:+3.3V")
 		(at 59 140 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "968a575d-9ec5-4bd2-8913-0ddaa91812a9")
+		(uuid "de3798dd-22b7-49fa-9c97-152c105d5f3c")
 		(property "Reference" "#PWR08"
 			(at 59 140 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
@@ -5110,7 +5282,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "220ab72a-6091-4b02-b8ca-b251231b6aec")
+			(uuid "5fd7471d-e610-45a1-ba74-9b2d64efd52a")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5123,26 +5295,26 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 24.0 151.19 0)
+		(at 29 147.5 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "d8d302f6-e780-438f-96f3-1fa78d1adaba")
+		(uuid "d130dcaf-dc08-4ef6-bb82-ae40cce1573c")
 		(property "Reference" "#PWR09"
-			(at 24.0 151.19 0)
+			(at 29 147.5 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "+3.3V"
-			(at 24.0 147.59 0)
+			(at 29 143.9 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 24.0 151.19 0)
+			(at 29 147.5 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "ed4e14f4-8cce-4f62-9441-0dcf332cb80d")
+			(uuid "743a25f9-1559-49d4-b87c-ba7041f5461b")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5155,26 +5327,26 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 24.0 158.81 0)
+		(at 29 162 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "72318164-9752-4a0b-86c6-923d8974ab6d")
+		(uuid "7340c3bd-6e04-4d96-992f-04f8bac155cc")
 		(property "Reference" "#PWR10"
-			(at 24.0 158.81 0)
+			(at 29 162 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "GND"
-			(at 24.0 162.41 0)
+			(at 29 165.6 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 24.0 158.81 0)
+			(at 29 162 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "80728def-09d8-4ca9-992e-e43105c6e76a")
+			(uuid "abcbeba2-576b-4a7c-be4c-0b5a25050336")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5186,75 +5358,11 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 34.0 151.19 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "da1f71e8-1257-4fc8-9b00-bcfd394729b4")
-		(property "Reference" "#PWR11"
-			(at 34.0 151.19 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "+3.3V"
-			(at 34.0 147.59 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 34.0 151.19 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "d273b37c-bef0-4b13-9019-b9a99d95be63")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 34.0 158.81 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "97fdb599-c2fe-4b0f-9fc8-03789eec7564")
-		(property "Reference" "#PWR12"
-			(at 34.0 158.81 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "GND"
-			(at 34.0 162.41 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 34.0 158.81 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "d1999497-b170-40bc-a52f-699fdd654001")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 39.0 194.62 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "9305387d-df31-444a-bd38-302c964cf84e")
-		(property "Reference" "#PWR13"
+		(uuid "2be7c3f1-097a-42c0-a572-fc5ec8543282")
+		(property "Reference" "#PWR11"
 			(at 39.0 194.62 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -5270,12 +5378,12 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "90e590fa-0f0a-466b-8251-1bdf2c6c4a6d")
+			(uuid "2f2e74e6-8551-4667-b7f2-4fe03b621544")
 		)
 		(instances
 			(project "EFurnace-Controller"
 				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR13")
+					(reference "#PWR11")
 					(unit 1)
 				)
 			)
@@ -5283,31 +5391,31 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 29 179.38 0)
+		(at 24 179.38 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "7a6e8bcd-129a-451a-a242-85982a0735e3")
-		(property "Reference" "#PWR14"
-			(at 29 179.38 0)
+		(uuid "1bfa31df-517d-40fd-8e92-7103c4fcfa8e")
+		(property "Reference" "#PWR12"
+			(at 24 179.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "+3.3V"
-			(at 29 175.78 0)
+			(at 24 175.78 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 29 179.38 0)
+			(at 24 179.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "2d48038f-db72-4769-9efc-73fb87e169dd")
+			(uuid "a6b872f4-85c4-4942-961f-9c63e1aadae5")
 		)
 		(instances
 			(project "EFurnace-Controller"
 				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR14")
+					(reference "#PWR12")
 					(unit 1)
 				)
 			)
@@ -5317,8 +5425,8 @@
 		(lib_id "power:GND")
 		(at 57.08 187.0 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "af2bbbb9-049b-4872-b45a-830040422c37")
-		(property "Reference" "#PWR15"
+		(uuid "50e1e220-03fd-4d59-9956-58ae6de69e86")
+		(property "Reference" "#PWR13"
 			(at 57.08 187.0 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -5334,44 +5442,12 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "a1f2008b-4fc0-403d-9e7e-a33ede5abed9")
+			(uuid "d50ef617-383a-41a5-a689-c235871d5440")
 		)
 		(instances
 			(project "EFurnace-Controller"
 				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 29 194.38 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "8ab7faeb-1541-4a52-b090-513c76fbb23a")
-		(property "Reference" "#PWR16"
-			(at 29 194.38 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "+3.3V"
-			(at 29 190.78 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 29 194.38 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "549f5362-d647-4f7c-86f4-a98ef05962f3")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR16")
+					(reference "#PWR13")
 					(unit 1)
 				)
 			)
@@ -5381,8 +5457,8 @@
 		(lib_id "power:GND")
 		(at 57.08 202.0 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "f45e8788-d3c4-4a9e-9a8f-ed34ea74906a")
-		(property "Reference" "#PWR17"
+		(uuid "b4197934-477b-4f01-95ee-d31a7b19440a")
+		(property "Reference" "#PWR14"
 			(at 57.08 202.0 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -5398,12 +5474,12 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "ac6ce942-cd5d-4431-aace-eb4afe5d6b38")
+			(uuid "8a80a8a2-0b0f-4c76-a73e-dc26adc49364")
 		)
 		(instances
 			(project "EFurnace-Controller"
 				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR17")
+					(reference "#PWR14")
 					(unit 1)
 				)
 			)
@@ -5413,8 +5489,8 @@
 		(lib_id "power:+3.3V")
 		(at 132 166.19 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "4f7dc8f6-859a-4dad-ae99-910479a12e29")
-		(property "Reference" "#PWR18"
+		(uuid "c8ec170b-908d-43b4-a136-2280bede9fae")
+		(property "Reference" "#PWR15"
 			(at 132 166.19 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -5430,12 +5506,12 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "a3071d79-6519-497e-956a-a974aca07535")
+			(uuid "d7a49799-a2ed-4256-956c-f157086c3059")
 		)
 		(instances
 			(project "EFurnace-Controller"
 				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR18")
+					(reference "#PWR15")
 					(unit 1)
 				)
 			)
@@ -5445,8 +5521,8 @@
 		(lib_id "power:+3.3V")
 		(at 132 136.19 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "9c7924a0-7796-4e01-bff7-6efad6e81186")
-		(property "Reference" "#PWR19"
+		(uuid "c56583bc-1798-437d-a51a-b5657ec1ed8f")
+		(property "Reference" "#PWR16"
 			(at 132 136.19 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -5462,7 +5538,103 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "67753c42-df58-4eb1-8b12-096a9fd350bc")
+			(uuid "55dcbe10-3f48-491c-abf0-e01700b0f999")
+		)
+		(instances
+			(project "EFurnace-Controller"
+				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
+					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 269 135 0)
+		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
+		(uuid "ef02c4c9-0f12-4bf8-addf-8026ea717fbb")
+		(property "Reference" "#PWR17"
+			(at 269 135 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3.3V"
+			(at 269 131.4 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 269 135 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "b72d20bf-1428-4541-a368-5c343567f5e4")
+		)
+		(instances
+			(project "EFurnace-Controller"
+				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
+					(reference "#PWR17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 269 171 0)
+		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
+		(uuid "87eb6909-1b0c-47f6-a7c3-aedcc4ab1859")
+		(property "Reference" "#PWR18"
+			(at 269 171 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 269 174.6 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 269 171 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "def6144e-1459-4e84-bef0-c1ea43960182")
+		)
+		(instances
+			(project "EFurnace-Controller"
+				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 66 263 0)
+		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
+		(uuid "83654a40-8aa2-4e63-b444-d2e6b5f63ff7")
+		(property "Reference" "#PWR19"
+			(at 66 263 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 66 266.6 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 66 263 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "d116e865-aadb-4c5f-aaf7-1efc982c9b58")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5474,27 +5646,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 269.0 138.84 0)
+		(lib_id "custom-components:VIN")
+		(at 158.92 227.38 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "7f65675f-6e63-4746-962a-5198f9580952")
+		(uuid "ff9ddd92-38bb-46fa-b4cf-52f6dbaa5dab")
 		(property "Reference" "#PWR20"
-			(at 269.0 138.84 0)
+			(at 158.92 227.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "+3.3V"
-			(at 269.0 135.24 0)
+		(property "Value" "VIN"
+			(at 158.92 223.78 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 269.0 138.84 0)
+			(at 158.92 227.38 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "790a87ad-aa2f-4825-9073-11502deb64a9")
+			(uuid "7b6a6d2a-7a83-4d24-a564-06d956085862")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5506,27 +5678,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 269.0 156.62 0)
+		(lib_id "power:+3.3V")
+		(at 158.92 253.0 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "138c37dc-19be-4962-a4a1-2a115f26d896")
+		(uuid "344765da-4b24-49d8-8d5e-a0132090b320")
 		(property "Reference" "#PWR21"
-			(at 269.0 156.62 0)
+			(at 158.92 253.0 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "GND"
-			(at 269.0 160.22 0)
+		(property "Value" "+3.3V"
+			(at 158.92 249.4 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 269.0 156.62 0)
+			(at 158.92 253.0 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "1e63f251-b51f-4302-9ee8-f573165e04e0")
+			(uuid "cd2e0167-9859-4474-986b-08b84c6d6a69")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5538,27 +5710,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 289.0 160.19 0)
+		(lib_id "power:GND")
+		(at 207 260 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "6bfec8a5-d3cb-45e7-b26c-837374d421ea")
+		(uuid "9a7a75f3-a12d-4084-9697-5ac9c1cc8501")
 		(property "Reference" "#PWR22"
-			(at 289.0 160.19 0)
+			(at 207 260 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "+3.3V"
-			(at 289.0 156.59 0)
+		(property "Value" "GND"
+			(at 207 263.6 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 289.0 160.19 0)
+			(at 207 260 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "c999ed8b-94d5-409e-8c1a-af54a48c7d09")
+			(uuid "cd9dbc6a-f965-4084-9e78-04c655ba3c9c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5570,27 +5742,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 289.0 167.81 0)
+		(lib_id "power:+3.3V")
+		(at 234.0 214.19 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "42361f38-13a5-47a7-8deb-8006d0785373")
+		(uuid "cce26a6b-f4c5-4fc9-bd5d-f68a781cb930")
 		(property "Reference" "#PWR23"
-			(at 289.0 167.81 0)
+			(at 234.0 214.19 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "GND"
-			(at 289.0 171.41 0)
+		(property "Value" "+3.3V"
+			(at 234.0 210.59 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 289.0 167.81 0)
+			(at 234.0 214.19 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "831a3577-9aa6-4540-b592-e23f87c418dd")
+			(uuid "9bab4dde-613f-4565-96b8-fa25006d258c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5602,27 +5774,27 @@
 		)
 	)
 	(symbol
-		(lib_id "custom-components:VIN")
-		(at 128.92 268.0 0)
+		(lib_id "power:+3.3V")
+		(at 256.92 214.92 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "0fc14ec4-4bc7-4676-b901-c927d3b7897d")
+		(uuid "487674b4-6275-438e-b12f-c7b023477837")
 		(property "Reference" "#PWR24"
-			(at 128.92 268.0 0)
+			(at 256.92 214.92 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "VIN"
-			(at 131.32 268.0 0)
+		(property "Value" "+3.3V"
+			(at 259.32 214.92 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 128.92 268.0 0)
+			(at 256.92 214.92 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "648a49fa-3ecf-4b41-9a59-4e4a9e43a07b")
+			(uuid "02e88e3f-bfb6-40ea-9e4e-38fb7385ca27")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5634,27 +5806,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 158.92 268.0 0)
+		(lib_id "power:GND")
+		(at 256.92 217.46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "a4021b40-413c-4249-8cf9-90bba504e928")
+		(uuid "4e1f3454-0272-4de8-81e7-383ead1c4e39")
 		(property "Reference" "#PWR25"
-			(at 158.92 268.0 0)
+			(at 256.92 217.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "+3.3V"
-			(at 161.32 268.0 0)
+		(property "Value" "GND"
+			(at 259.32 217.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 158.92 268.0 0)
+			(at 256.92 217.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "126145b7-c807-48b5-91e2-5fc7242f5f31")
+			(uuid "7dd3799e-e29f-4592-b83b-d93eca2df005")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5666,27 +5838,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 49 258 0)
+		(lib_id "power:+3.3V")
+		(at 256.92 237.46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "966e79f4-26a5-4727-8741-1c2ee5e472bd")
+		(uuid "f0951c2b-1519-4f7d-9ff4-018e8bda2bda")
 		(property "Reference" "#PWR26"
-			(at 49 258 0)
+			(at 256.92 237.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "GND"
-			(at 49 261.6 0)
-			(show_name no)(do_not_autoplace no)
+		(property "Value" "+3.3V"
+			(at 259.32 237.46 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 49 258 0)
+			(at 256.92 237.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "57cf3696-1aac-4dc2-8c67-3405ce0bfcb8")
+			(uuid "73c32d04-e5e1-4a4d-bfc2-afe439037182")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5698,27 +5870,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 212 226.19 0)
+		(lib_id "power:GND")
+		(at 256.92 240.0 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "65dd30e2-5c7e-4954-8b43-24232c2c8893")
+		(uuid "94bbb3b0-e223-48f9-b372-4ae58300d2e3")
 		(property "Reference" "#PWR27"
-			(at 212 226.19 0)
+			(at 256.92 240.0 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "+3.3V"
-			(at 212 222.59 0)
-			(show_name no)(do_not_autoplace no)
+		(property "Value" "GND"
+			(at 259.32 240.0 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 212 226.19 0)
+			(at 256.92 240.0 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "3fbe610c-7af2-48d7-98fe-ccd1a459ab83")
+			(uuid "f1ac0295-2362-4a69-a8a8-45430ed8325c")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5730,27 +5902,27 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 218.19 237.0 0)
+		(lib_id "power:+3.3V")
+		(at 256.92 255.46 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "fedc77ab-2b5b-4e79-899a-5e7b83ce2291")
+		(uuid "2d124565-3de2-48d1-afa6-b696267ba0b8")
 		(property "Reference" "#PWR28"
-			(at 218.19 237.0 0)
+			(at 256.92 255.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "GND"
-			(at 218.19 240.6 0)
-			(show_name no)(do_not_autoplace no)
+		(property "Value" "+3.3V"
+			(at 259.32 255.46 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 218.19 237.0 0)
+			(at 256.92 255.46 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "c0180592-40c5-4cfb-a213-3ce0002df3a8")
+			(uuid "530581f9-5d40-42fa-992e-88519e130f76")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5763,26 +5935,26 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 218.19 257.0 0)
+		(at 256.92 260.54 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "42006c18-ff6b-4a70-92b2-f6182b06eada")
+		(uuid "543bcd4f-0204-4372-91fe-f46073ea842a")
 		(property "Reference" "#PWR29"
-			(at 218.19 257.0 0)
+			(at 256.92 260.54 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "GND"
-			(at 218.19 260.6 0)
-			(show_name no)(do_not_autoplace no)
+			(at 259.32 260.54 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 218.19 257.0 0)
+			(at 256.92 260.54 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "8b53563d-5fa9-403a-8094-4d455c91a6da")
+			(uuid "3481e1e0-573d-4c2f-8170-517f4bb7b4c8")
 		)
 		(instances
 			(project "EFurnace-Controller"
@@ -5795,287 +5967,31 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 218.19 277.0 0)
+		(at 244.0 270.54 0)
 		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "737eb1dd-ff40-4d60-ad23-10927f830985")
+		(uuid "3d3984b5-f6fe-48d7-96ed-8e14d8582971")
 		(property "Reference" "#PWR30"
-			(at 218.19 277.0 0)
+			(at 244.0 270.54 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "GND"
-			(at 218.19 280.6 0)
+			(at 244.0 274.14000000000004 0)
 			(show_name no)(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
-			(at 218.19 277.0 0)
+			(at 244.0 270.54 0)
 			(show_name no)(do_not_autoplace no)(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "0ff12533-0bc1-4658-a512-1ba4ffd06bcb")
+			(uuid "0b7ba1e6-fa21-4c29-912a-83e2951cb3ad")
 		)
 		(instances
 			(project "EFurnace-Controller"
 				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
 					(reference "#PWR30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 256.92 231.92 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "7d3d954c-643d-4f30-9f9d-e39f9b0762e4")
-		(property "Reference" "#PWR31"
-			(at 256.92 231.92 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "+3.3V"
-			(at 259.32 231.92 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 256.92 231.92 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "8512a378-95bc-4bea-b6f0-eb479fb032b5")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 256.92 234.46 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "832d2f8b-c3e8-4f06-a1be-2dfdcb038c3d")
-		(property "Reference" "#PWR32"
-			(at 256.92 234.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "GND"
-			(at 259.32 234.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 256.92 234.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "1628f0ab-9174-4987-b3e0-79d800d6b875")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 256.92 254.46 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "ba42375d-c166-4bbe-bcfa-b1fc81af706b")
-		(property "Reference" "#PWR33"
-			(at 256.92 254.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "+3.3V"
-			(at 259.32 254.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 256.92 254.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "90c944bb-f91f-4f5a-be61-908358717bb7")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 256.92 257.0 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "92c57454-a8fc-4463-86a7-860842796828")
-		(property "Reference" "#PWR34"
-			(at 256.92 257.0 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "GND"
-			(at 259.32 257.0 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 256.92 257.0 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "c93ec1f2-c532-4322-9da0-9d58754f1ead")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 256.92 272.46 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "c8bdc17d-6044-44fd-a75a-afd05a4bad7f")
-		(property "Reference" "#PWR35"
-			(at 256.92 272.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "+3.3V"
-			(at 259.32 272.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 256.92 272.46 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "ed97414f-a403-439c-a5bd-bf1b4f4ad66a")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 256.92 277.54 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "c85cf876-44ac-4fe8-98cf-5da0ce10e1c0")
-		(property "Reference" "#PWR36"
-			(at 256.92 277.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "GND"
-			(at 259.32 277.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 256.92 277.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "79650b2a-cb6e-48e7-a9cd-c576674aa469")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 240.0 254.54 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "2fe5bad9-f449-443a-b785-6f377a685490")
-		(property "Reference" "#PWR37"
-			(at 240.0 254.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "GND"
-			(at 240.0 258.14 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 240.0 254.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "b1520f95-5d84-499e-8892-baf7e538fc09")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 240.0 269.54 0)
-		(unit 1)(body_style 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(fields_autoplaced yes)
-		(uuid "e10f4337-a040-4cfb-b984-019e9169c5d7")
-		(property "Reference" "#PWR38"
-			(at 240.0 269.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "GND"
-			(at 240.0 273.14000000000004 0)
-			(show_name no)(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" ""
-			(at 240.0 269.54 0)
-			(show_name no)(do_not_autoplace no)(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "77cdd887-467c-408c-9b40-33b1b365017e")
-		)
-		(instances
-			(project "EFurnace-Controller"
-				(path "/814b2c39-5b39-4809-bf79-e9775b8ddbae"
-					(reference "#PWR38")
 					(unit 1)
 				)
 			)
