@@ -10,8 +10,8 @@
 		(uuid "45438995-e50e-45f6-8da6-3ed38225c273")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.11)
+				(size 0.8 0.8)
+				(thickness 0.12)
 			)
 			(justify left bottom)
 		)
@@ -436,7 +436,7 @@
 	(pad "49" smd rect
 		(at -1.975 1.975)
 		(size 1.45 1.45)
-		(layers "F.Cu" "F.Paste")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c61212fd-3a3f-4d63-8b4b-70029dcfea11")
 	)
 	(pad "49" smd rect
@@ -454,7 +454,7 @@
 	(pad "49" smd rect
 		(at 0 1.975)
 		(size 1.45 1.45)
-		(layers "F.Cu" "F.Paste")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "51c10fde-3a4d-4b1f-ae93-a03f29087da7")
 	)
 	(pad "49" smd rect
@@ -472,7 +472,7 @@
 	(pad "49" smd rect
 		(at 1.975 1.975)
 		(size 1.45 1.45)
-		(layers "F.Cu" "F.Paste")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "45525816-915b-4dcd-b235-45c13ff46dde")
 	)
 	(pad "50" smd rect
