@@ -578,38 +578,7 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {
-      "+3.3V": [
-        "Power"
-      ],
-      "+5V": [
-        "HighCurrent"
-      ],
-      "/+5V_BUCK": [
-        "HighCurrent"
-      ],
-      "/MANUAL_SW_IN": [
-        "Power"
-      ],
-      "/SSR1_MINUS": [
-        "Power"
-      ],
-      "/SSR2_MINUS": [
-        "Power"
-      ],
-      "/SW": [
-        "HighCurrent"
-      ],
-      "GND": [
-        "GND"
-      ],
-      "VBUS": [
-        "Power"
-      ],
-      "VIN": [
-        "HighCurrent"
-      ]
-    },
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
